@@ -1,13 +1,15 @@
 {
- "updated": "2026-12-06T00:02:35.388Z",
- "errors": [],
+ "updated": "2026-12-06T07:30:45.691Z",
+ "errors": [
+  "k_vulkan: fetch failed"
+ ],
  "weather": {
   "now": {
    "date": "2026-12-06",
-   "h": 0,
-   "temp": 3,
+   "h": 8,
+   "temp": 0,
    "wind": 1,
-   "sym": "fair_night",
+   "sym": "clearsky_night",
    "rain": 0,
    "span": 1
   },
@@ -17,80 +19,8 @@
     "hours": [
      {
       "date": "2026-12-06",
-      "h": 0,
-      "temp": 3,
-      "wind": 1,
-      "sym": "fair_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
-      "h": 1,
-      "temp": 2,
-      "wind": 1,
-      "sym": "fair_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
-      "h": 2,
-      "temp": 2,
-      "wind": 2,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
-      "h": 3,
-      "temp": 2,
-      "wind": 1,
-      "sym": "clearsky_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
-      "h": 4,
-      "temp": 2,
-      "wind": 1,
-      "sym": "clearsky_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
-      "h": 5,
-      "temp": 1,
-      "wind": 1,
-      "sym": "clearsky_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
-      "h": 6,
-      "temp": 1,
-      "wind": 1,
-      "sym": "clearsky_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
-      "h": 7,
-      "temp": 1,
-      "wind": 1,
-      "sym": "clearsky_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-06",
       "h": 8,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "clearsky_night",
       "rain": 0,
@@ -99,8 +29,8 @@
      {
       "date": "2026-12-06",
       "h": 9,
-      "temp": 1,
-      "wind": 2,
+      "temp": 0,
+      "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -108,7 +38,7 @@
      {
       "date": "2026-12-06",
       "h": 10,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
@@ -117,7 +47,7 @@
      {
       "date": "2026-12-06",
       "h": 11,
-      "temp": 2,
+      "temp": 1,
       "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
@@ -127,7 +57,7 @@
       "date": "2026-12-06",
       "h": 12,
       "temp": 2,
-      "wind": 1,
+      "wind": 0,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -135,8 +65,8 @@
      {
       "date": "2026-12-06",
       "h": 13,
-      "temp": 3,
-      "wind": 0,
+      "temp": 2,
+      "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -144,8 +74,8 @@
      {
       "date": "2026-12-06",
       "h": 14,
-      "temp": 3,
-      "wind": 0,
+      "temp": 2,
+      "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -153,8 +83,8 @@
      {
       "date": "2026-12-06",
       "h": 15,
-      "temp": 2,
-      "wind": 1,
+      "temp": 1,
+      "wind": 0,
       "sym": "clearsky_night",
       "rain": 0,
       "span": 1
@@ -171,7 +101,7 @@
      {
       "date": "2026-12-06",
       "h": 17,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "clearsky_night",
       "rain": 0,
@@ -189,7 +119,7 @@
      {
       "date": "2026-12-06",
       "h": 19,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "clearsky_night",
       "rain": 0,
@@ -198,7 +128,7 @@
      {
       "date": "2026-12-06",
       "h": 20,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "clearsky_night",
       "rain": 0,
@@ -207,7 +137,7 @@
      {
       "date": "2026-12-06",
       "h": 21,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "fair_night",
       "rain": 0,
@@ -216,7 +146,7 @@
      {
       "date": "2026-12-06",
       "h": 22,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -225,15 +155,15 @@
      {
       "date": "2026-12-06",
       "h": 23,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      }
     ],
-    "max": 3,
-    "min": 0,
+    "max": 2,
+    "min": -1,
     "rain": 0,
     "sym": "clearsky_day"
    },
@@ -243,7 +173,7 @@
      {
       "date": "2026-12-07",
       "h": 0,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -270,16 +200,16 @@
      {
       "date": "2026-12-07",
       "h": 3,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-07",
       "h": 4,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -288,7 +218,7 @@
      {
       "date": "2026-12-07",
       "h": 5,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -297,7 +227,7 @@
      {
       "date": "2026-12-07",
       "h": 6,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -324,25 +254,25 @@
      {
       "date": "2026-12-07",
       "h": 9,
-      "temp": 2,
-      "wind": 1,
-      "sym": "cloudy",
+      "temp": 1,
+      "wind": 0,
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-07",
       "h": 10,
-      "temp": 2,
+      "temp": 1,
       "wind": 1,
-      "sym": "fair_day",
+      "sym": "clearsky_day",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-07",
       "h": 11,
-      "temp": 2,
+      "temp": 1,
       "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
@@ -351,8 +281,8 @@
      {
       "date": "2026-12-07",
       "h": 12,
-      "temp": 3,
-      "wind": 2,
+      "temp": 2,
+      "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -361,7 +291,7 @@
       "date": "2026-12-07",
       "h": 13,
       "temp": 3,
-      "wind": 2,
+      "wind": 1,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -397,7 +327,7 @@
       "date": "2026-12-07",
       "h": 17,
       "temp": 1,
-      "wind": 1,
+      "wind": 2,
       "sym": "clearsky_night",
       "rain": 0,
       "span": 1
@@ -415,7 +345,7 @@
       "date": "2026-12-07",
       "h": 19,
       "temp": 0,
-      "wind": 1,
+      "wind": 2,
       "sym": "fair_night",
       "rain": 0,
       "span": 1
@@ -423,7 +353,7 @@
      {
       "date": "2026-12-07",
       "h": 20,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "clearsky_night",
       "rain": 0,
@@ -432,7 +362,7 @@
      {
       "date": "2026-12-07",
       "h": 21,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "clearsky_night",
       "rain": 0,
@@ -441,7 +371,7 @@
      {
       "date": "2026-12-07",
       "h": 22,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "clearsky_night",
       "rain": 0,
@@ -450,7 +380,7 @@
      {
       "date": "2026-12-07",
       "h": 23,
-      "temp": 1,
+      "temp": 0,
       "wind": 2,
       "sym": "clearsky_night",
       "rain": 0,
@@ -458,7 +388,7 @@
      }
     ],
     "max": 3,
-    "min": 0,
+    "min": -1,
     "rain": 0,
     "sym": "clearsky_day"
    },
@@ -513,7 +443,7 @@
      {
       "date": "2026-12-08",
       "h": 5,
-      "temp": -1,
+      "temp": -2,
       "wind": 2,
       "sym": "clearsky_night",
       "rain": 0,
@@ -532,15 +462,60 @@
       "date": "2026-12-08",
       "h": 7,
       "temp": -2,
-      "wind": 0,
-      "sym": "clearsky_day",
+      "wind": 1,
+      "sym": "clearsky_night",
       "rain": 0,
-      "span": 6
+      "span": 1
+     },
+     {
+      "date": "2026-12-08",
+      "h": 8,
+      "temp": -2,
+      "wind": 2,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-08",
+      "h": 9,
+      "temp": -3,
+      "wind": 1,
+      "sym": "fair_day",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-08",
+      "h": 10,
+      "temp": -2,
+      "wind": 1,
+      "sym": "partlycloudy_day",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-08",
+      "h": 11,
+      "temp": -1,
+      "wind": 1,
+      "sym": "partlycloudy_day",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-08",
+      "h": 12,
+      "temp": 0,
+      "wind": 1,
+      "sym": "partlycloudy_day",
+      "rain": 0,
+      "span": 1
      },
      {
       "date": "2026-12-08",
       "h": 13,
-      "temp": 1,
+      "temp": 0,
       "wind": 1,
       "sym": "fair_day",
       "rain": 0,
@@ -556,8 +531,8 @@
       "span": 6
      }
     ],
-    "max": 1,
-    "min": -2,
+    "max": 0,
+    "min": -3,
     "rain": 0,
     "sym": "fair_day"
    },
@@ -3696,15 +3671,7 @@
      "t": "12:30",
      "c": "Colosseum",
      "r": "4",
-     "v": "2D, Norsk tekst, Kinoklubb",
-     "u": "https://www.nfkino.no/screening/1002/2d593bc7-40d7-4cf9-877a-7c46453ff78f"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "12:30",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "2D, Norsk tekst, Seniorkino",
+     "v": "2D, Norsk tekst, Seniorkino, Kinoklubb",
      "u": "https://www.nfkino.no/screening/1002/2d593bc7-40d7-4cf9-877a-7c46453ff78f"
     },
     {
@@ -9797,19 +9764,6 @@
    "city": "Trondheim"
   },
   {
-   "title": "Jul i Teatergata",
-   "venue": "Trøndelag Teater",
-   "url": "https://www.trondelag-teater.no/forestillinger/jul-i-teatergata-2",
-   "img": "https://www.trondelag-teater.no/app/uploads/2026/11/JUL-I-TEATERGATA-2026-forside.jpg",
-   "from": "2026-12-05",
-   "to": null,
-   "about": "",
-   "hint": "Les mer Les merSpilles fra 05.12.2026Jul i Teatergata",
-   "imgAlt": [],
-   "imgSrc": "nettleser3",
-   "city": "Trondheim"
-  },
-  {
    "title": "Knutsen & Ludvigsens nyttårskonsert",
    "venue": "Trøndelag Teater",
    "url": "https://www.trondelag-teater.no/forestillinger/knutsen-ludvigsens-nyttarskonsert",
@@ -10273,42 +10227,6 @@
   "place": "Grünerløkka Rode 5",
   "hours": [
    {
-    "date": "2026-12-05",
-    "h": 19,
-    "aqi": 1.5,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-05",
-    "h": 20,
-    "aqi": 1.5,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-05",
-    "h": 21,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-05",
-    "h": 22,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-05",
-    "h": 23,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-06",
-    "h": 0,
-    "aqi": 1.6,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
     "date": "2026-12-06",
     "h": 1,
     "aqi": 1.9,
@@ -10323,26 +10241,26 @@
    {
     "date": "2026-12-06",
     "h": 3,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 4,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 5,
     "aqi": 1.3,
-    "main": "ozon"
+    "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 6,
-    "aqi": 1.4,
-    "main": "ozon"
+    "aqi": 1.3,
+    "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
@@ -10360,13 +10278,13 @@
     "date": "2026-12-06",
     "h": 9,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-06",
     "h": 10,
-    "aqi": 1.6,
-    "main": "fint svevestøv (PM2,5)"
+    "aqi": 1.5,
+    "main": "ozon"
    },
    {
     "date": "2026-12-06",
@@ -10377,7 +10295,7 @@
    {
     "date": "2026-12-06",
     "h": 12,
-    "aqi": 1.5,
+    "aqi": 1.6,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -10389,7 +10307,7 @@
    {
     "date": "2026-12-06",
     "h": 14,
-    "aqi": 1.7,
+    "aqi": 1.9,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -10401,7 +10319,7 @@
    {
     "date": "2026-12-06",
     "h": 16,
-    "aqi": 2,
+    "aqi": 1.7,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -10413,55 +10331,55 @@
    {
     "date": "2026-12-06",
     "h": 18,
-    "aqi": 1.9,
+    "aqi": 2.1,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 19,
-    "aqi": 2.4,
+    "aqi": 2.3,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 20,
-    "aqi": 2.5,
+    "aqi": 2.3,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 21,
-    "aqi": 2.6,
+    "aqi": 2.3,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 22,
-    "aqi": 2.2,
+    "aqi": 2.6,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-06",
     "h": 23,
-    "aqi": 2,
+    "aqi": 2.7,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 0,
-    "aqi": 2.1,
+    "aqi": 2.5,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 1,
-    "aqi": 2,
+    "aqi": 2.1,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 2,
-    "aqi": 1.7,
+    "aqi": 1.8,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -10491,14 +10409,14 @@
    {
     "date": "2026-12-07",
     "h": 7,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 8,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-07",
@@ -10521,20 +10439,20 @@
    {
     "date": "2026-12-07",
     "h": 12,
-    "aqi": 1.4,
+    "aqi": 1.3,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 13,
     "aqi": 1.4,
-    "main": "NO₂ (eksos)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-07",
     "h": 14,
     "aqi": 1.4,
-    "main": "NO₂ (eksos)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-07",
@@ -10557,37 +10475,37 @@
    {
     "date": "2026-12-07",
     "h": 18,
-    "aqi": 1.5,
-    "main": "NO₂ (eksos)"
+    "aqi": 1.6,
+    "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 19,
-    "aqi": 1.8,
+    "aqi": 1.9,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 20,
-    "aqi": 2,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-07",
-    "h": 21,
     "aqi": 2.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
+    "h": 21,
+    "aqi": 2.5,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-07",
     "h": 22,
-    "aqi": 2.7,
+    "aqi": 2.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-07",
     "h": 23,
-    "aqi": 2.3,
+    "aqi": 1.8,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -10599,14 +10517,44 @@
    {
     "date": "2026-12-08",
     "h": 1,
-    "aqi": 1.9,
+    "aqi": 2,
     "main": "fint svevestøv (PM2,5)"
    },
    {
-    "date": "2026-12-06",
-    "h": 0,
-    "aqi": 2.7,
-    "main": "fint svevestøv (PM2,5)"
+    "date": "2026-12-08",
+    "h": 2,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-08",
+    "h": 3,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-08",
+    "h": 4,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-08",
+    "h": 5,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-08",
+    "h": 6,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-08",
+    "h": 7,
+    "aqi": 1.8,
+    "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-07",
@@ -11585,7 +11533,7 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": null,
-  "time": "2026-12-06T00:00:00.000Z"
+  "time": "2026-12-06T07:21:00.000Z"
  },
  "loppis": [
   {
@@ -12084,6 +12032,72 @@
   }
  ],
  "grieghallen": [
+  {
+   "title": "Beyond the Gates XV - Grieghallen Wednesday",
+   "venue": "Grieghallen, Griegsalen",
+   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-wednesday-tickets/811901603?language=en-us",
+   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
+   "times": [
+    "2027-07-28T17:30"
+   ],
+   "hint": "Music",
+   "city": "Bergen"
+  },
+  {
+   "title": "Beyond the Gates XV - 4 Day Festival Pass SILVER",
+   "venue": "Grieghallen, Griegsalen",
+   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-4-day-festival-pass-silver-tickets/1610392042?language=en-us",
+   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
+   "times": [
+    "2027-07-28T19:00"
+   ],
+   "hint": "Music",
+   "city": "Bergen"
+  },
+  {
+   "title": "Beyond the Gates XV - 4 Day Festival Pass GOLD",
+   "venue": "Grieghallen, Griegsalen",
+   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-4-day-festival-pass-gold-tickets/1758961517?language=en-us",
+   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
+   "times": [
+    "2027-07-28T19:00"
+   ],
+   "hint": "Music",
+   "city": "Bergen"
+  },
+  {
+   "title": "Beyond the Gates XV - Grieghallen Thursday",
+   "venue": "Grieghallen, Griegsalen",
+   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-thursday-tickets/1750948998?language=en-us",
+   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
+   "times": [
+    "2027-07-29T17:30"
+   ],
+   "hint": "Music",
+   "city": "Bergen"
+  },
+  {
+   "title": "Beyond the Gates XV - Grieghallen Friday",
+   "venue": "Grieghallen, Griegsalen",
+   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-friday-tickets/1757908723?language=en-us",
+   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
+   "times": [
+    "2027-07-30T17:30"
+   ],
+   "hint": "Music Rock",
+   "city": "Bergen"
+  },
+  {
+   "title": "Beyond the Gates XV - Grieghallen Saturday",
+   "venue": "Grieghallen, Griegsalen",
+   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-saturday-tickets/207659191?language=en-us",
+   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
+   "times": [
+    "2027-07-31T17:30"
+   ],
+   "hint": "Music",
+   "city": "Bergen"
+  },
   {
    "title": "Bjørnis redder julen!",
    "venue": "Grieghallen",
