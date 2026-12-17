@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17T16:33:55.019Z",
+ "updated": "2026-12-17T21:12:27.588Z",
  "errors": [],
  "weather": {
   "now": {
    "date": "2026-12-17",
-   "h": 17,
+   "h": 21,
    "temp": 0,
-   "wind": 1,
-   "sym": "fog",
+   "wind": 0,
+   "sym": "cloudy",
    "rain": 0,
    "span": 1
   },
@@ -15,42 +15,6 @@
    {
     "date": "2026-12-17",
     "hours": [
-     {
-      "date": "2026-12-17",
-      "h": 17,
-      "temp": 0,
-      "wind": 1,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-17",
-      "h": 18,
-      "temp": 0,
-      "wind": 1,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-17",
-      "h": 19,
-      "temp": 0,
-      "wind": 0,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-17",
-      "h": 20,
-      "temp": 0,
-      "wind": 0,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
      {
       "date": "2026-12-17",
       "h": 21,
@@ -65,7 +29,7 @@
       "h": 22,
       "temp": 0,
       "wind": 1,
-      "sym": "fog",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -82,7 +46,7 @@
     "max": 0,
     "min": 0,
     "rain": 0,
-    "sym": "fog"
+    "sym": "cloudy"
    },
    {
     "date": "2026-12-18",
@@ -91,7 +55,7 @@
       "date": "2026-12-18",
       "h": 0,
       "temp": 0,
-      "wind": 0,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -117,8 +81,8 @@
      {
       "date": "2026-12-18",
       "h": 3,
-      "temp": 1,
-      "wind": 0,
+      "temp": 0,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -135,7 +99,7 @@
      {
       "date": "2026-12-18",
       "h": 5,
-      "temp": 2,
+      "temp": 1,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -153,7 +117,7 @@
      {
       "date": "2026-12-18",
       "h": 7,
-      "temp": 3,
+      "temp": 2,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -162,8 +126,8 @@
      {
       "date": "2026-12-18",
       "h": 8,
-      "temp": 3,
-      "wind": 1,
+      "temp": 2,
+      "wind": 0,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -172,7 +136,7 @@
       "date": "2026-12-18",
       "h": 9,
       "temp": 3,
-      "wind": 0,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -180,16 +144,16 @@
      {
       "date": "2026-12-18",
       "h": 10,
-      "temp": 4,
+      "temp": 3,
       "wind": 0,
-      "sym": "fog",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-18",
       "h": 11,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -198,17 +162,17 @@
      {
       "date": "2026-12-18",
       "h": 12,
-      "temp": 5,
+      "temp": 4,
       "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "lightrain",
+      "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-18",
       "h": 13,
-      "temp": 5,
-      "wind": 2,
+      "temp": 4,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -216,7 +180,7 @@
      {
       "date": "2026-12-18",
       "h": 14,
-      "temp": 5,
+      "temp": 4,
       "wind": 3,
       "sym": "cloudy",
       "rain": 0,
@@ -225,8 +189,8 @@
      {
       "date": "2026-12-18",
       "h": 15,
-      "temp": 5,
-      "wind": 3,
+      "temp": 4,
+      "wind": 4,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -235,7 +199,7 @@
       "date": "2026-12-18",
       "h": 16,
       "temp": 4,
-      "wind": 2,
+      "wind": 3,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -245,8 +209,8 @@
       "h": 17,
       "temp": 4,
       "wind": 3,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "lightrain",
+      "rain": 0.2,
       "span": 1
      },
      {
@@ -254,8 +218,8 @@
       "h": 18,
       "temp": 4,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      },
      {
@@ -264,7 +228,7 @@
       "temp": 3,
       "wind": 4,
       "sym": "heavyrain",
-      "rain": 1.8,
+      "rain": 1.5,
       "span": 1
      },
      {
@@ -273,14 +237,14 @@
       "temp": 3,
       "wind": 2,
       "sym": "heavyrain",
-      "rain": 2.1,
+      "rain": 2.2,
       "span": 1
      },
      {
       "date": "2026-12-18",
       "h": 21,
-      "temp": 3,
-      "wind": 2,
+      "temp": 2,
+      "wind": 3,
       "sym": "heavyrain",
       "rain": 1.9,
       "span": 1
@@ -297,16 +261,16 @@
      {
       "date": "2026-12-18",
       "h": 23,
-      "temp": 3,
+      "temp": 2,
       "wind": 3,
       "sym": "heavyrain",
       "rain": 1.2,
       "span": 1
      }
     ],
-    "max": 5,
+    "max": 4,
     "min": 0,
-    "rain": 8.5,
+    "rain": 9,
     "sym": "cloudy"
    },
    {
@@ -317,7 +281,7 @@
       "h": 0,
       "temp": 3,
       "wind": 3,
-      "sym": "rain",
+      "sym": "heavyrain",
       "rain": 1,
       "span": 1
      },
@@ -333,10 +297,10 @@
      {
       "date": "2026-12-19",
       "h": 2,
-      "temp": 4,
-      "wind": 3,
-      "sym": "rain",
-      "rain": 1,
+      "temp": 3,
+      "wind": 4,
+      "sym": "heavyrain",
+      "rain": 1.1,
       "span": 1
      },
      {
@@ -360,7 +324,7 @@
      {
       "date": "2026-12-19",
       "h": 5,
-      "temp": 5,
+      "temp": 4,
       "wind": 3,
       "sym": "heavyrain",
       "rain": 1.4,
@@ -378,7 +342,7 @@
      {
       "date": "2026-12-19",
       "h": 7,
-      "temp": 6,
+      "temp": 5,
       "wind": 3,
       "sym": "rain",
       "rain": 0.6,
@@ -387,7 +351,7 @@
      {
       "date": "2026-12-19",
       "h": 8,
-      "temp": 6,
+      "temp": 5,
       "wind": 3,
       "sym": "rain",
       "rain": 0.5,
@@ -396,7 +360,7 @@
      {
       "date": "2026-12-19",
       "h": 9,
-      "temp": 6,
+      "temp": 5,
       "wind": 3,
       "sym": "lightrain",
       "rain": 0.4,
@@ -405,25 +369,25 @@
      {
       "date": "2026-12-19",
       "h": 10,
-      "temp": 6,
+      "temp": 5,
       "wind": 3,
       "sym": "lightrain",
-      "rain": 0.3,
+      "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 11,
-      "temp": 6,
+      "temp": 5,
       "wind": 3,
       "sym": "lightrain",
-      "rain": 0.3,
+      "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 12,
-      "temp": 6,
+      "temp": 5,
       "wind": 3,
       "sym": "lightrain",
       "rain": 0.2,
@@ -432,7 +396,7 @@
      {
       "date": "2026-12-19",
       "h": 13,
-      "temp": 6,
+      "temp": 5,
       "wind": 3,
       "sym": "lightrain",
       "rain": 0.1,
@@ -444,7 +408,7 @@
       "temp": 5,
       "wind": 3,
       "sym": "lightrain",
-      "rain": 0.1,
+      "rain": 0.2,
       "span": 1
      },
      {
@@ -452,8 +416,8 @@
       "h": 15,
       "temp": 5,
       "wind": 3,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "lightrain",
+      "rain": 0.1,
       "span": 1
      },
      {
@@ -461,17 +425,17 @@
       "h": 16,
       "temp": 5,
       "wind": 4,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "lightrain",
+      "rain": 0.1,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 17,
-      "temp": 5,
+      "temp": 4,
       "wind": 4,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "lightrain",
+      "rain": 0.1,
       "span": 1
      },
      {
@@ -479,15 +443,15 @@
       "h": 18,
       "temp": 4,
       "wind": 4,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "lightrain",
+      "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 19,
       "temp": 4,
-      "wind": 4,
+      "wind": 3,
       "sym": "lightrain",
       "rain": 0.2,
       "span": 1
@@ -507,7 +471,7 @@
       "temp": 4,
       "wind": 3,
       "sym": "rain",
-      "rain": 0.5,
+      "rain": 0.6,
       "span": 1
      },
      {
@@ -529,9 +493,9 @@
       "span": 1
      }
     ],
-    "max": 6,
+    "max": 5,
     "min": 3,
-    "rain": 12.5,
+    "rain": 13.1,
     "sym": "lightrain"
    },
    {
@@ -543,7 +507,7 @@
       "temp": 4,
       "wind": 4,
       "sym": "lightrain",
-      "rain": 0.3,
+      "rain": 0.2,
       "span": 1
      },
      {
@@ -585,7 +549,7 @@
     ],
     "max": 4,
     "min": 3,
-    "rain": 6.6,
+    "rain": 6.5,
     "sym": "rain"
    },
    {
@@ -1064,14 +1028,917 @@
  ],
  "films": [
   {
-   "title": "Julenissens verksted",
-   "url": "https://www.nfkino.no/film/julenissens-verksted",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1071483-1000036012.jpg?itok=k6GouHSJ",
+   "title": "Dune: Part Three",
+   "url": "https://www.nfkino.no/film/dune-part-three",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001531-1000035135.jpg?itok=WNywGZF9",
    "genres": [
-    "Familiefilm"
+    "Drama",
+    "Action",
+    "Sci-fi"
    ],
-   "len": "1 time 13 min",
-   "age": "Alle",
+   "len": "2 timer 30 min",
+   "age": "12 år",
+   "cinemas": [
+    "Colosseum",
+    "Gimle",
+    "Ringen",
+    "Saga",
+    "Symra",
+    "Vika"
+   ],
+   "shows": [
+    {
+     "d": "2026-12-18",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/7c4631ca-a98c-4d6e-9955-51bbdd92700a"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "10:15",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/c9ce7670-e4d4-4327-96a0-36e6e5155563"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "12:15",
+     "c": "Symra",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/9ab4fb6c-250f-4481-b6a4-1b9a021f9c38"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "13:00",
+     "c": "Saga",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/9d13080d-75f7-43dd-8c7a-c3321494e864"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "13:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/262afd4c-ebcc-480d-969e-9a624f13e911"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "13:45",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/b0fad763-21ed-4c83-aa71-83bd1592f848"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "14:00",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/9068cbf2-9656-43da-afa2-41a5bc9ecc09"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "15:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/0b6784ab-14fa-4b00-a215-209328bf8462"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "16:30",
+     "c": "Saga",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/b9a59281-b603-4f68-adeb-4771cf0d843c"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/51b61008-c2a2-4354-8882-c6eaa3e5215e"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/ccc472e7-35e1-4736-a163-e4cf76d8f113"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/3357cbd3-a15c-43ee-9dca-d230ab8a48bf"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "18:30",
+     "c": "Gimle",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2581/dc6f685c-2bcd-47a8-8e01-a62dc0f32d65"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "19:00",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/d1c8ee9a-f326-4d6a-8545-2fbf3f8d2f31"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:15",
+     "c": "Saga",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d3e00c9a-d3f0-4da1-acbc-2fe48e82602d"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/5c03916e-54e2-4063-9b55-a97b86737b06"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:30",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/5f7b388d-7fe8-409f-971a-32d0a92a9ee6"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "21:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/706774dc-47b8-4479-be82-4feac54259c3"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/9a952171-bda7-457c-8877-e2065c4ecc4f"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "10:15",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/67a77672-5ad0-43e2-a047-0608ffc51379"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "10:15",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/ae8b9c03-ddb6-49fb-a500-685a5168ffe4"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "12:00",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/6b46a418-aaed-4d69-a7eb-c8feb18762a2"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "13:10",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d61786bc-ef8d-46a2-8f2f-f3d734d648dc"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "13:30",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/eb83f702-9f0c-440b-8155-17982daaac1d"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "13:45",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/4419cb4c-98a4-476f-bed9-818f15843ef9"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "14:00",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/a73ed371-422e-45c6-b5a8-e984fb17809c"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "15:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/0568cfae-b69f-4cdb-8fcd-9022d5b70b66"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "16:45",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/3a8107c9-0926-4236-b6e2-5c1bb2136ba2"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/f3456e63-4fd2-43d3-a224-f8cffb1d6e6d"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:15",
+     "c": "Symra",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/d86f93a9-833d-4d80-b025-fbfa359cf0d9"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:30",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/1997fc7f-1645-474d-bcee-30b3905a9548"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/1f1d0d62-49b6-4b6c-8cd9-0d6d4650596a"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "19:00",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/24d7c995-c3c8-4d60-ada2-6d1f9126090f"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:15",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/55979d4f-1adb-4908-9799-6925fca75f16"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:20",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/e9f9f0ca-b801-4b4f-805c-ebb2f3f06e93"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/cdd4f4e1-6edc-4e86-a8a4-f14f2191496b"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:45",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/c8ddd03b-4e18-466a-ae24-8940554e085a"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/af20389a-144d-4144-bec6-d5af247ee86f"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/db07d1f4-7c98-4c52-b00a-f7a362f14324"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "10:15",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/050ce6cb-a7a4-4538-baca-dfc1f6e79c6e"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "13:10",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/3aaec3de-2ac9-4a2c-aeb8-0daeaf187770"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "13:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/cb7d345d-68f3-47b1-bd32-5df5244f555f"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "13:45",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/946c4537-1327-4eb2-b7cc-e93c5c8253da"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "14:00",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/534d4113-1572-4ad0-98ca-10f9abfc56fc"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "15:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/6d393dbb-2e33-4c3b-b596-8ea53dfae934"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "16:45",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/3fb33575-a8cf-4965-970b-308c3f7c442d"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "16:45",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/da7eada8-f3fc-4cad-819d-b523e193fac7"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/6a0a8285-cc5f-4e7e-a664-79e29a10a34a"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/4bda86d8-bea0-4a84-bf9c-064444a89894"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/0bd03f23-7441-4f45-b88c-c946464f8078"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "19:00",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/eb5eb438-e7ce-47e4-9be0-b5814ab6b5a8"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "19:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/a3da2aa8-5953-45c8-ac62-c197d2e8cff5"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:20",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/86976e06-37d6-4458-a6cf-026109cf7052"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/ed7e074c-8fdc-4aad-9313-e99a499e6ec0"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "21:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/68a419d8-f866-4185-b108-ae6f74fb74fc"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/445c4de0-968b-410b-b708-6ef5b5c98258"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/57950df1-6140-4be5-a416-ac9118461c1c"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "13:10",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6818228a-1ce3-4778-9dff-1077e1c213cf"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "13:30",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/06f87f63-161f-44a7-96e2-78d930ca2a82"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "13:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/7221708f-8583-4671-ab46-f1522dd1023f"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "15:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/4e7ae8f6-b010-433a-9131-908ded706d96"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "16:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/dafa7767-e562-48e3-a8d5-d999de390e5d"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "16:45",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/4d17fdcb-e551-4591-b532-d0eb4df17b2e"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/8d67934b-fe98-4319-8d38-a9b902ce8d49"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:30",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/e6f96149-7a97-41ee-8cd3-8bc7229e728c"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "18:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/1683ea65-f64d-4658-a38e-48c445c0e597"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "19:00",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/1055606c-b1aa-4173-9938-e0d758998b5c"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:00",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/02e37ebb-2ab5-4fc9-9107-1cb4f8658573"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:20",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/ec91e8a3-4749-40d1-9913-8a3d1cfa1026"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:45",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/e433e9b4-ae30-4133-b61e-ee409b824c96"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/2aa1707d-ff1c-4df4-891e-33c4b8a13078"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/dffe624c-d5b7-41be-a721-f9a58b065e10"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/6a3c1d92-5905-4b59-9a74-8dea2bbf1b6f"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "13:10",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6b64fc01-6e27-47d1-8b2d-61ec898a0a97"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "13:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/06fb1112-95c1-4f66-9d21-9d0bac4c8f65"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "13:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/9f9d54fb-9484-40b3-9e00-8b5fc0bd62d8"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "15:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/010cf012-009f-447b-ac96-9374ed9d5811"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "16:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/55104f26-4ed1-493c-ae37-c265875d38b4"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "16:30",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/7c65e601-517e-470e-a0d9-36559cdc1f28"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "16:45",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d1ea613e-627e-40f1-aeb6-15ba95205139"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/50124981-f6d3-44f6-8fb7-848c253a4620"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/d237b7ce-c63b-4220-ab69-3c1a1c9839d3"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "19:00",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/01c23c2d-053e-4622-9434-6620355ff983"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "19:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/002c8fb8-81df-45e0-a0ea-801dd0a7ce83"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:20",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/97e5c552-c783-4f08-8827-aa15fcfa3d16"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/939468c1-9974-48bc-ae16-0e58a2e5ebb2"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/810fc67a-d220-4051-b802-343c5e883255"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "21:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/c0ef20ae-8f6d-424f-a43f-752b733c292c"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/0b34cc2a-96df-4203-8f2d-a2ae65cbf4fa"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "13:10",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/5cb44e10-bdb5-4224-b0a6-d5c9b9ea317c"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "13:30",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/cf28e6c1-d3bd-43f8-8c6c-4e8cec1b63b2"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "13:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/35dada1f-e4c6-41e6-9058-d38d56923117"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "15:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/c1877fdf-5ef4-4c82-8ed0-96cea6fd5521"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "16:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/070e788f-21fb-460b-b9f8-86c211778be9"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "16:45",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/7e58703c-5a28-4a42-8e6a-c9568a44be7d"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/852afe0d-feec-41e8-97d9-5c57637066be"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:30",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/566364bd-5eeb-4ad4-a6ab-910a17aeb2ed"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "19:00",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/99b08e69-f1b1-485f-812a-b96e6b160503"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "19:45",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/19afea31-fdc4-41f3-9cbb-3d3c48628856"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:20",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/be736533-651a-478d-a1bf-41c2f91cc561"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:45",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/03dd7cd8-28ef-46fe-a7f2-8b492caee79b"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/26e90d15-99e5-4a2a-a969-20d76ce04111"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/83309b18-f1e3-4647-8569-e8360b10b069"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "15:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/a45bd014-6b69-4d29-98b9-6ea568993d01"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/e8fe3132-fec0-4d79-ac60-65787482b5b9"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "19:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/67c8c399-feda-47d2-84d4-14582d29ec18"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "20:30",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/99bbab21-f5cc-4a3c-9bde-afdce59e2425"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "20:30",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/1fdab9ee-9a0d-415d-a1e7-7d46b292327a"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/d441ae25-561a-476e-823c-6359e989b7c8"
+    }
+   ],
+   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001531-1000035137.mp4",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "Dune: Part Three",
+   "year": "",
+   "rt": "",
+   "imdb": "",
+   "ratingsAt": "2026-12-17T02:24:30.206Z",
+   "city": "Oslo"
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "url": "https://www.nfkino.no/film/avengers-doomsday",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-410318-1000036870.jpg?itok=Qfml22qw",
+   "genres": [
+    "Action"
+   ],
+   "len": "2 timer 31 min",
+   "age": "12 år",
    "cinemas": [
     "Colosseum",
     "Klingenberg",
@@ -1082,13 +1949,1193 @@
    ],
    "shows": [
     {
-     "d": "2026-12-17",
-     "t": "17:45",
-     "c": "Klingenberg",
-     "r": "3",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/2583/1ac86ff7-59a9-4353-a11f-60b7ebc827ae"
+     "d": "2026-12-18",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/5f9d4637-3a9c-4658-a7bb-fba28e10d023"
     },
+    {
+     "d": "2026-12-18",
+     "t": "10:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/8149c660-96d7-486b-a16d-35c1779d68e6"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "11:45",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/bcbf003e-96ae-4dfc-bd7a-9aad04a36fd3"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/a339641b-a38b-4acd-b28d-e9f491a902dd"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "13:15",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/46665d03-46fe-4094-b468-ff415aaf7aa7"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/27d45190-7597-44be-993a-7178861ef0f4"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "13:45",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/e69a2c35-31cf-4a7e-b5e0-59f8b6641bfc"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "15:45",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/ed11450c-22b1-4b86-a8a4-d280e67faa69"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "16:30",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/6808d742-badc-4519-a63f-4fd0f1531544"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/fc049400-0c3e-47b3-8070-53701612186e"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/ea171313-4d68-4acb-b81d-130b872779ed"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/c8ce034b-f92d-4f6d-9361-ac1bc3622997"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/d28a3860-7163-4ee1-b105-e36dd9422c5c"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:15",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/281ae229-6170-44d4-a5ee-ba7e545fb4fc"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/5190a187-ac4e-4dc3-9b7d-96ef80daf76b"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "19:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/fb959735-38f8-401a-a9c2-abcbbba6cc26"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "19:30",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/1d4529ff-3dc3-437e-a012-8bbe144c2436"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:00",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/29c76804-18bc-46c2-a107-0518971416f7"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/fdd9c6ee-2218-41db-8fff-f53352d1cf25"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/264dcdbb-c79d-4f0d-8252-ea732e68fc6a"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/5d52eae3-78eb-410b-b578-dbe421525e2f"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:50",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/527739f4-5ddd-491d-b9d0-c9c79daf056c"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/1a939813-e5ae-4211-80a6-18a099f9a1ab"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "09:45",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/ca6d8c04-952e-4968-923c-1b14eee485c1"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "10:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/ebe5ed30-1b8f-43be-9cc9-57b2f5044a86"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/1152718d-9400-417a-8279-a227578578cb"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "13:10",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/3e7b046e-2e01-4526-8543-c3d388feeffd"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/e6d968fb-1bf8-4674-9dec-5d2c2f79c138"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "13:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/4313bc7e-ed1b-4a75-a7a7-1cde5fffc935"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "13:45",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/16c002c7-cfbd-4083-9e78-e75d6ac2b57b"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "15:45",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/218f16a5-f9e6-43d9-a37d-17c973d5e743"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "16:00",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/6ad4598d-6e34-43cb-8bf7-6a62005be221"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "16:30",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/948bf40a-1585-4065-822e-4e1cd5f8da31"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/00c85518-6076-4117-ad5e-7f63b9cf1646"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:00",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/6f7d3836-51d6-4869-b206-015e416d2bf9"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/0efc2899-d981-4ea2-aca5-a8c9541bba34"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/4dc13f38-1344-497f-a4e1-47e36430a26c"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/58876092-2b3b-40fd-91c3-3dc7f0025e01"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "19:30",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/adfda812-cb73-4216-a733-35b60c3926fa"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "19:30",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/772b1811-ba4a-4cfa-9f31-c43fef3035fe"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:00",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/1f116fab-1646-4291-a014-2fb5d9a7c192"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/13f2103f-e8e5-413e-9c52-b7219cc6a9c1"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/324d2a08-3984-4884-ace1-5846e5b795b8"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:50",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/48e8dd0f-a6cf-4a83-a2c3-6b0c4b762b70"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "21:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/72d7de67-e353-4a7d-9535-371649588f50"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/d343a001-3f1d-441d-8132-e86a7614f733"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/41b7bcaa-4d14-4623-a3fd-b008ed18eb4e"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "10:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/fecda384-4a3d-4491-b8d5-3ee720cecf9d"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/740da186-8ff6-4aa6-8978-8d2d29da6365"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "13:00",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/d57fe038-09e5-4c9a-aeac-3cc28324862a"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "13:15",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/604823e1-18b7-43f9-8d09-1a42b4e5929a"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/df752d89-bc3e-406b-aec7-aa504ddd7050"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "13:45",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/70e0371f-9c4f-4f25-8ab9-8f81bf4574ad"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "14:00",
+     "c": "Vika",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/56af5831-1b09-49ab-86f0-92266e65bb8e"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "15:45",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/1de8ab40-55fd-4474-8f40-1a3cef96e8c8"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "16:00",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/1f51cfcf-843a-41e8-bee4-e59514675e31"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "16:15",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/b88cd1cf-c5ca-45bc-a044-886279c5b8eb"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "16:30",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/f47fb6f2-d294-472d-9129-9df070735e9c"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6a1a606e-c1d8-46ec-8720-eef5f213f99c"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/759a5213-4a1e-4b7b-aa96-9c554d6d7ab4"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/360ff0e7-4307-4a27-8a23-ad08e5569147"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/b8fded4f-a0e5-4c57-b614-738a090fda33"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "19:30",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/94760e36-4582-4bcb-a4e2-df83ac48e3cb"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "19:30",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/b3d2bc4c-99ce-4c8e-bf1e-95efebea92af"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:00",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/895df7e6-523d-42cf-89a7-9d20829855dd"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:00",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/e8cf6dff-25a2-461c-a8d2-ae5637363ef6"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/ed9a58e3-a98d-423b-ba5e-9cff8c9152a3"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/688a8b84-f33d-494f-9dc4-b4e4db561f90"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:50",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/d7737f34-c4a3-421a-a080-94763562d32c"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/361670ea-a856-4096-ae41-841d8f614de5"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/f6b24f48-dad8-4b70-b619-b8ea393e49b8"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/701899e2-b917-4101-ad24-e4a16879de4b"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "12:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/72fbdf4f-1908-412b-8aae-ba0abd5430a8"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d8d9adb0-a257-4e8c-8eb4-06f93360c2d4"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "13:30",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/9be74d32-eea2-4998-b13a-48f11d8333db"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "13:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/d3a5079b-42ea-442c-96c8-ad0bd866aeaf"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "15:45",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/f1656e83-3a2c-4e19-b117-533309955e89"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "16:30",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/6c738a79-27c0-4f4f-a057-0902b8498604"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "16:45",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/21cb02e6-29a4-4c4a-af73-f053b296abcc"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/3e2b7862-a506-4071-8e86-fddb70306490"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/c4309ac0-0f28-4028-bc0a-edc212fb9ff3"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/b99bdd2c-4eae-40bb-b20d-c1e772b1134b"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/67dfd386-234d-46ba-904a-f50658cf0332"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/05e25598-b91e-426c-951d-dc5c76383c66"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "19:30",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/b0365f6b-dc33-44bc-9c2f-828c1bfefd4f"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/310f810b-a83b-4ca8-ae97-4a1fc1003f21"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:00",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/270e89b1-df5b-4871-8195-339d5410e014"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/e1e17793-f0db-4e6d-9e7c-8aae80728c62"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/71216b62-84fc-4598-a4af-04ab9b31b5d0"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d04157a3-bae8-4382-ab6e-e6bf9cbc5df2"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "21:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/c21b10bc-1586-49c1-a7f0-8ac8b0197c65"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/16a4a61d-2a8d-4eca-8467-45979b0553d3"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/63d1eeb6-db9a-4462-87c9-b82504561382"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "12:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/26793e4a-2279-4224-9b3d-bafc659ff8e0"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "13:15",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/74d27993-c5f0-492b-946f-4902c8392a96"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d6b0f0f9-7eef-42ab-af93-dbfb6e54e49b"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "14:00",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/c7a73bf3-b5e1-4d9e-9e9a-3c8b2d3eb12b"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "15:45",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/0fc043bf-ded5-4b60-8720-b0ea8b80519f"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "16:30",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/605d3de3-e72b-45b9-85d1-e70545bd1432"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/d1dd8366-62f8-4e3d-b71f-54728133ca22"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d06108c6-7eeb-415a-bd72-03ced90ced43"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/ec98d172-f2ef-4859-9429-9766fcd57c40"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/7c18bb31-1a73-49a8-a3af-c0820340863a"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/020ee632-8570-4cc5-b0f1-27faefe9dc8b"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "19:30",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/2a2ee5e5-2201-4354-a691-09c56ffe925b"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "19:45",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/f23e20d3-97a3-47ff-834e-a9d1c71f2d17"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/fa5726dc-d5b1-4bed-8d05-dfe114003e94"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:00",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/2a86d2ff-cce5-4174-8cb2-d0c90a7c39c5"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/52813c51-eff6-4651-9e8c-bf1df99ab4c2"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/012d4df6-0141-40e2-a5ab-54997094054e"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/c2bb1df3-5160-42a1-8d41-0cb2dba84b33"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/7cda76b4-d8e4-46dc-8a61-d96b7e4ef7d5"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "10:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/25181d7e-c6f2-49a2-8e8e-b272184201b7"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/0cb48e52-fe44-439a-aaad-1cfaa7c1a96d"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "12:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/6336a94b-2530-4f0d-8999-236cdc929faf"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "13:15",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/d1852931-201c-4008-b649-5dc781b00a8b"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/c7633e9f-75ac-4779-b56b-0a2dcb5eac83"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "13:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/48f1f2dc-b984-47c8-a125-267504761766"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "15:45",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/ba490f60-787e-4b8d-b263-9e7a3e863392"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "16:30",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/ce6b55a9-8e2a-43a3-a2b9-d20821c02055"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "16:30",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/9d20525a-fdde-4c8a-9d42-7f241fab76ba"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/c0f300f4-9e2f-4f54-8044-1bf42bf94ab1"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/810e917f-f7e2-4f07-85ff-07227b7d9e60"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/2d6cdd2f-052b-4b0c-96cc-6638b7a67519"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/d61bdc46-ff3e-4dc1-9cf4-8a423b13d5fe"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/9d29db7b-8663-4f7e-adf8-3fd13b54ceb7"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "19:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/2eb55e53-9c7b-48f3-bb56-b03c39a00ca0"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "19:30",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/0656cf49-6e1f-4574-b1fc-7bea0b6e44af"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/706fa4d5-47d7-4b15-8c6e-f65c0d0cdf7c"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:00",
+     "c": "Vika",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/87f0974f-a0d8-4ba8-8aab-a8b2e8947398"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/20e5e297-5eb9-404b-a8b6-d350452e31f9"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/331ebf75-06e9-4315-8b59-40f8b1a914c6"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/918562b6-55e6-4b9e-b5e7-308a5544a440"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "21:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/1002/6c49e4d8-edd7-47e5-8514-8141e9979efe"
+    },
+    {
+     "d": "2026-12-24",
+     "t": "12:30",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/d95aab2a-1c33-4704-bfba-dfb892dd92d3"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/80bc2874-0c8f-48c5-bcb0-e1272a4993b7"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "14:00",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/e22dec1f-3d86-4bd8-8da2-ed18cbe45acb"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "15:45",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/216d0ffc-b736-403f-905f-6877ac9afcf9"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "16:50",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/ce2b064a-175b-4ccd-95b1-d5f2b6e3f745"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "17:15",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/749a8cd0-4daf-4fcd-a4b0-380cfe351fc9"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "17:40",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/cb461ddc-e1c8-40d2-bab6-7cd569bf68c1"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "19:30",
+     "c": "Klingenberg",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/0b7ea66e-cfb0-4ab8-b564-617a4576f164"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "20:10",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/801aae70-a9f2-45df-b478-55c98905e4e0"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/239beb31-17a6-47d2-b76a-e3870ee82d1a"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/6fb314fc-e89a-4bca-9cfa-7d2d2f62883b"
+    }
+   ],
+   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-410318-1000036576.mp4",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "Avengers: Doomsday",
+   "year": "",
+   "rt": "",
+   "imdb": "",
+   "ratingsAt": "2026-12-17T02:24:30.277Z",
+   "city": "Oslo"
+  },
+  {
+   "title": "Julenissens verksted",
+   "url": "https://www.nfkino.no/film/julenissens-verksted",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1071483-1000036012.jpg?itok=k6GouHSJ",
+   "genres": [
+    "Familiefilm"
+   ],
+   "len": "1 time 13 min",
+   "age": "Alle",
+   "cinemas": [
+    "Colosseum",
+    "Ringen",
+    "Saga",
+    "Symra",
+    "Vika"
+   ],
+   "shows": [
     {
      "d": "2026-12-18",
      "t": "10:00",
@@ -1797,2242 +3844,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Dune: Part Three",
-   "url": "https://www.nfkino.no/film/dune-part-three",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001531-1000035135.jpg?itok=WNywGZF9",
-   "genres": [
-    "Drama",
-    "Action",
-    "Sci-fi"
-   ],
-   "len": "2 timer 30 min",
-   "age": "12 år",
-   "cinemas": [
-    "Colosseum",
-    "Gimle",
-    "Ringen",
-    "Saga",
-    "Symra",
-    "Vika"
-   ],
-   "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/c93c6cbb-95f3-4e8d-bbb3-8d8a17c17d00"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "19:45",
-     "c": "Gimle",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2581/c6317fad-ac1b-4338-891d-c8b15de6b4cc"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/a20692b8-a8b6-471d-809c-470e077e9287"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:30",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/55800787-3f3c-4892-b9e7-c68685ae7d1c"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:45",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/975fa053-6199-420a-b5d2-e218d3f34c1e"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/a4f8e7bc-55e0-46ce-9259-af3ebcf27b58"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "21:05",
-     "c": "Saga",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/715a423e-0c0c-45a2-b1f1-3a23e7e6e3b9"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/7c4631ca-a98c-4d6e-9955-51bbdd92700a"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "10:15",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/c9ce7670-e4d4-4327-96a0-36e6e5155563"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "12:15",
-     "c": "Symra",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/9ab4fb6c-250f-4481-b6a4-1b9a021f9c38"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "13:00",
-     "c": "Saga",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/9d13080d-75f7-43dd-8c7a-c3321494e864"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "13:45",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/b0fad763-21ed-4c83-aa71-83bd1592f848"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "13:45",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/262afd4c-ebcc-480d-969e-9a624f13e911"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "14:00",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/9068cbf2-9656-43da-afa2-41a5bc9ecc09"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "15:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/0b6784ab-14fa-4b00-a215-209328bf8462"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "16:30",
-     "c": "Saga",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/b9a59281-b603-4f68-adeb-4771cf0d843c"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/51b61008-c2a2-4354-8882-c6eaa3e5215e"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/ccc472e7-35e1-4736-a163-e4cf76d8f113"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:30",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/3357cbd3-a15c-43ee-9dca-d230ab8a48bf"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "18:30",
-     "c": "Gimle",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2581/dc6f685c-2bcd-47a8-8e01-a62dc0f32d65"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/d1c8ee9a-f326-4d6a-8545-2fbf3f8d2f31"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:15",
-     "c": "Saga",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d3e00c9a-d3f0-4da1-acbc-2fe48e82602d"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/5c03916e-54e2-4063-9b55-a97b86737b06"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:30",
-     "c": "Symra",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/5f7b388d-7fe8-409f-971a-32d0a92a9ee6"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/9a952171-bda7-457c-8877-e2065c4ecc4f"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "21:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/706774dc-47b8-4479-be82-4feac54259c3"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "10:15",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/ae8b9c03-ddb6-49fb-a500-685a5168ffe4"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "10:15",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/67a77672-5ad0-43e2-a047-0608ffc51379"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "12:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/6b46a418-aaed-4d69-a7eb-c8feb18762a2"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "13:10",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d61786bc-ef8d-46a2-8f2f-f3d734d648dc"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "13:30",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/eb83f702-9f0c-440b-8155-17982daaac1d"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "13:45",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/4419cb4c-98a4-476f-bed9-818f15843ef9"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "14:00",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/a73ed371-422e-45c6-b5a8-e984fb17809c"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "15:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/0568cfae-b69f-4cdb-8fcd-9022d5b70b66"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "16:45",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/3a8107c9-0926-4236-b6e2-5c1bb2136ba2"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/f3456e63-4fd2-43d3-a224-f8cffb1d6e6d"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:15",
-     "c": "Symra",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/d86f93a9-833d-4d80-b025-fbfa359cf0d9"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/1f1d0d62-49b6-4b6c-8cd9-0d6d4650596a"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:30",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/1997fc7f-1645-474d-bcee-30b3905a9548"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/24d7c995-c3c8-4d60-ada2-6d1f9126090f"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:15",
-     "c": "Symra",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/55979d4f-1adb-4908-9799-6925fca75f16"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:20",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/e9f9f0ca-b801-4b4f-805c-ebb2f3f06e93"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/cdd4f4e1-6edc-4e86-a8a4-f14f2191496b"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:45",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/c8ddd03b-4e18-466a-ae24-8940554e085a"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/af20389a-144d-4144-bec6-d5af247ee86f"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/db07d1f4-7c98-4c52-b00a-f7a362f14324"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "10:15",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/050ce6cb-a7a4-4538-baca-dfc1f6e79c6e"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "13:10",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/3aaec3de-2ac9-4a2c-aeb8-0daeaf187770"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "13:45",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/946c4537-1327-4eb2-b7cc-e93c5c8253da"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "13:45",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/cb7d345d-68f3-47b1-bd32-5df5244f555f"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "14:00",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/534d4113-1572-4ad0-98ca-10f9abfc56fc"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "15:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/6d393dbb-2e33-4c3b-b596-8ea53dfae934"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "16:45",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/da7eada8-f3fc-4cad-819d-b523e193fac7"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "16:45",
-     "c": "Symra",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/3fb33575-a8cf-4965-970b-308c3f7c442d"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/6a0a8285-cc5f-4e7e-a664-79e29a10a34a"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/4bda86d8-bea0-4a84-bf9c-064444a89894"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:30",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/0bd03f23-7441-4f45-b88c-c946464f8078"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/eb5eb438-e7ce-47e4-9be0-b5814ab6b5a8"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "19:30",
-     "c": "Symra",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/a3da2aa8-5953-45c8-ac62-c197d2e8cff5"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:20",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/86976e06-37d6-4458-a6cf-026109cf7052"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/ed7e074c-8fdc-4aad-9313-e99a499e6ec0"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/445c4de0-968b-410b-b708-6ef5b5c98258"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "21:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/68a419d8-f866-4185-b108-ae6f74fb74fc"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/57950df1-6140-4be5-a416-ac9118461c1c"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "13:10",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/6818228a-1ce3-4778-9dff-1077e1c213cf"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "13:30",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/7221708f-8583-4671-ab46-f1522dd1023f"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "13:30",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/06f87f63-161f-44a7-96e2-78d930ca2a82"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "15:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/4e7ae8f6-b010-433a-9131-908ded706d96"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "16:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/dafa7767-e562-48e3-a8d5-d999de390e5d"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "16:45",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/4d17fdcb-e551-4591-b532-d0eb4df17b2e"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/8d67934b-fe98-4319-8d38-a9b902ce8d49"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:30",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/e6f96149-7a97-41ee-8cd3-8bc7229e728c"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "18:30",
-     "c": "Symra",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/1683ea65-f64d-4658-a38e-48c445c0e597"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/1055606c-b1aa-4173-9938-e0d758998b5c"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:00",
-     "c": "Symra",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/02e37ebb-2ab5-4fc9-9107-1cb4f8658573"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:20",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/ec91e8a3-4749-40d1-9913-8a3d1cfa1026"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/2aa1707d-ff1c-4df4-891e-33c4b8a13078"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/dffe624c-d5b7-41be-a721-f9a58b065e10"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:45",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/e433e9b4-ae30-4133-b61e-ee409b824c96"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/6a3c1d92-5905-4b59-9a74-8dea2bbf1b6f"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "13:10",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/6b64fc01-6e27-47d1-8b2d-61ec898a0a97"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "13:30",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/06fb1112-95c1-4f66-9d21-9d0bac4c8f65"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "13:45",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/9f9d54fb-9484-40b3-9e00-8b5fc0bd62d8"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "15:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/010cf012-009f-447b-ac96-9374ed9d5811"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "16:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/55104f26-4ed1-493c-ae37-c265875d38b4"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "16:30",
-     "c": "Symra",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/7c65e601-517e-470e-a0d9-36559cdc1f28"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "16:45",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d1ea613e-627e-40f1-aeb6-15ba95205139"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/d237b7ce-c63b-4220-ab69-3c1a1c9839d3"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/50124981-f6d3-44f6-8fb7-848c253a4620"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/01c23c2d-053e-4622-9434-6620355ff983"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "19:30",
-     "c": "Symra",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/002c8fb8-81df-45e0-a0ea-801dd0a7ce83"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:20",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/97e5c552-c783-4f08-8827-aa15fcfa3d16"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/939468c1-9974-48bc-ae16-0e58a2e5ebb2"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/810fc67a-d220-4051-b802-343c5e883255"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "21:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/c0ef20ae-8f6d-424f-a43f-752b733c292c"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/0b34cc2a-96df-4203-8f2d-a2ae65cbf4fa"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "13:10",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/5cb44e10-bdb5-4224-b0a6-d5c9b9ea317c"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "13:30",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/35dada1f-e4c6-41e6-9058-d38d56923117"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "13:30",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/cf28e6c1-d3bd-43f8-8c6c-4e8cec1b63b2"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "15:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/c1877fdf-5ef4-4c82-8ed0-96cea6fd5521"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "16:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/070e788f-21fb-460b-b9f8-86c211778be9"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "16:45",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/7e58703c-5a28-4a42-8e6a-c9568a44be7d"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/852afe0d-feec-41e8-97d9-5c57637066be"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:30",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/566364bd-5eeb-4ad4-a6ab-910a17aeb2ed"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/99b08e69-f1b1-485f-812a-b96e6b160503"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "19:45",
-     "c": "Symra",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/19afea31-fdc4-41f3-9cbb-3d3c48628856"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:20",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/be736533-651a-478d-a1bf-41c2f91cc561"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/26e90d15-99e5-4a2a-a969-20d76ce04111"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/83309b18-f1e3-4647-8569-e8360b10b069"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:45",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/03dd7cd8-28ef-46fe-a7f2-8b492caee79b"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "15:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/a45bd014-6b69-4d29-98b9-6ea568993d01"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "17:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/e8fe3132-fec0-4d79-ac60-65787482b5b9"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "19:30",
-     "c": "Vika",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/67c8c399-feda-47d2-84d4-14582d29ec18"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "20:30",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/99bbab21-f5cc-4a3c-9bde-afdce59e2425"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "20:30",
-     "c": "Symra",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/1fdab9ee-9a0d-415d-a1e7-7d46b292327a"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/d441ae25-561a-476e-823c-6359e989b7c8"
-    }
-   ],
-   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001531-1000035137.mp4",
-   "trailerChecked": true,
-   "origChecked": true,
-   "orig": "Dune: Part Three",
-   "year": "",
-   "rt": "",
-   "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.206Z",
-   "city": "Oslo"
-  },
-  {
-   "title": "Avengers: Doomsday",
-   "url": "https://www.nfkino.no/film/avengers-doomsday",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-410318-1000036870.jpg?itok=Qfml22qw",
-   "genres": [
-    "Action"
-   ],
-   "len": "2 timer 31 min",
-   "age": "12 år",
-   "cinemas": [
-    "Colosseum",
-    "Klingenberg",
-    "Ringen",
-    "Saga",
-    "Symra",
-    "Vika"
-   ],
-   "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "19:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2583/dbc5237c-eb72-4c4b-a809-9450a7bf5e48"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "19:00",
-     "c": "Vika",
-     "r": "4",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/53078c10-ca2f-474b-b307-d5f530f175e7"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:00",
-     "c": "Vika",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/e121afd4-8938-4ecb-9b4a-210a22528b38"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/1bf22bb7-8c27-4933-a8f4-6269bfc98abe"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:00",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/06fbf5a8-18d6-4f1e-8388-6cc7665a2a39"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/71e952b1-cc42-4dab-b024-c63155273f29"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:30",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/00857d67-f1d0-4e33-ac6f-3e139469dbe5"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/347c8d51-4c13-4ee7-b18b-e6dc9403e255"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/fcc0c592-c902-4a7e-b5cf-42a6a4412a9d"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/634a776c-95f0-4426-88d2-247b6f52f38d"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "21:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/5b3d8077-f68c-43ad-8bb6-98c2fdbd7937"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "10:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/8149c660-96d7-486b-a16d-35c1779d68e6"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/5f9d4637-3a9c-4658-a7bb-fba28e10d023"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "11:45",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/bcbf003e-96ae-4dfc-bd7a-9aad04a36fd3"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/a339641b-a38b-4acd-b28d-e9f491a902dd"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "13:15",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/46665d03-46fe-4094-b468-ff415aaf7aa7"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "13:15",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/27d45190-7597-44be-993a-7178861ef0f4"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "13:45",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/e69a2c35-31cf-4a7e-b5e0-59f8b6641bfc"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "15:45",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/ed11450c-22b1-4b86-a8a4-d280e67faa69"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "16:30",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/6808d742-badc-4519-a63f-4fd0f1531544"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:00",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/fc049400-0c3e-47b3-8070-53701612186e"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/d28a3860-7163-4ee1-b105-e36dd9422c5c"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:15",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/281ae229-6170-44d4-a5ee-ba7e545fb4fc"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/ea171313-4d68-4acb-b81d-130b872779ed"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/c8ce034b-f92d-4f6d-9361-ac1bc3622997"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:30",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/5190a187-ac4e-4dc3-9b7d-96ef80daf76b"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "19:30",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/1d4529ff-3dc3-437e-a012-8bbe144c2436"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "19:30",
-     "c": "Symra",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/fb959735-38f8-401a-a9c2-abcbbba6cc26"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:00",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/29c76804-18bc-46c2-a107-0518971416f7"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/fdd9c6ee-2218-41db-8fff-f53352d1cf25"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/264dcdbb-c79d-4f0d-8252-ea732e68fc6a"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/5d52eae3-78eb-410b-b578-dbe421525e2f"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:50",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/527739f4-5ddd-491d-b9d0-c9c79daf056c"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/1a939813-e5ae-4211-80a6-18a099f9a1ab"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "09:45",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/ca6d8c04-952e-4968-923c-1b14eee485c1"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "10:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/ebe5ed30-1b8f-43be-9cc9-57b2f5044a86"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/1152718d-9400-417a-8279-a227578578cb"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "13:10",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/3e7b046e-2e01-4526-8543-c3d388feeffd"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "13:15",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/e6d968fb-1bf8-4674-9dec-5d2c2f79c138"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "13:45",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/16c002c7-cfbd-4083-9e78-e75d6ac2b57b"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "13:45",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/4313bc7e-ed1b-4a75-a7a7-1cde5fffc935"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "15:45",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/218f16a5-f9e6-43d9-a37d-17c973d5e743"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "16:00",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/6ad4598d-6e34-43cb-8bf7-6a62005be221"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "16:30",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/948bf40a-1585-4065-822e-4e1cd5f8da31"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:00",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/6f7d3836-51d6-4869-b206-015e416d2bf9"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/00c85518-6076-4117-ad5e-7f63b9cf1646"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:00",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/0efc2899-d981-4ea2-aca5-a8c9541bba34"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/4dc13f38-1344-497f-a4e1-47e36430a26c"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:30",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/58876092-2b3b-40fd-91c3-3dc7f0025e01"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "19:30",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/772b1811-ba4a-4cfa-9f31-c43fef3035fe"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "19:30",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/adfda812-cb73-4216-a733-35b60c3926fa"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:00",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/1f116fab-1646-4291-a014-2fb5d9a7c192"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:30",
-     "c": "Symra",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/13f2103f-e8e5-413e-9c52-b7219cc6a9c1"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/324d2a08-3984-4884-ace1-5846e5b795b8"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:50",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/48e8dd0f-a6cf-4a83-a2c3-6b0c4b762b70"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/d343a001-3f1d-441d-8132-e86a7614f733"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "21:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/72d7de67-e353-4a7d-9535-371649588f50"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "10:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/fecda384-4a3d-4491-b8d5-3ee720cecf9d"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/41b7bcaa-4d14-4623-a3fd-b008ed18eb4e"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/740da186-8ff6-4aa6-8978-8d2d29da6365"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "13:00",
-     "c": "Symra",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/d57fe038-09e5-4c9a-aeac-3cc28324862a"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "13:15",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/604823e1-18b7-43f9-8d09-1a42b4e5929a"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "13:15",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/df752d89-bc3e-406b-aec7-aa504ddd7050"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "13:45",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/70e0371f-9c4f-4f25-8ab9-8f81bf4574ad"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "14:00",
-     "c": "Vika",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/56af5831-1b09-49ab-86f0-92266e65bb8e"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "15:45",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/1de8ab40-55fd-4474-8f40-1a3cef96e8c8"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "16:00",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/1f51cfcf-843a-41e8-bee4-e59514675e31"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "16:15",
-     "c": "Symra",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/b88cd1cf-c5ca-45bc-a044-886279c5b8eb"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "16:30",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/f47fb6f2-d294-472d-9129-9df070735e9c"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:00",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/6a1a606e-c1d8-46ec-8720-eef5f213f99c"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/360ff0e7-4307-4a27-8a23-ad08e5569147"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/759a5213-4a1e-4b7b-aa96-9c554d6d7ab4"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:30",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/b8fded4f-a0e5-4c57-b614-738a090fda33"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "19:30",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/b3d2bc4c-99ce-4c8e-bf1e-95efebea92af"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "19:30",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/94760e36-4582-4bcb-a4e2-df83ac48e3cb"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:00",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/e8cf6dff-25a2-461c-a8d2-ae5637363ef6"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:00",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/895df7e6-523d-42cf-89a7-9d20829855dd"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/ed9a58e3-a98d-423b-ba5e-9cff8c9152a3"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/688a8b84-f33d-494f-9dc4-b4e4db561f90"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:50",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/d7737f34-c4a3-421a-a080-94763562d32c"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/361670ea-a856-4096-ae41-841d8f614de5"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/f6b24f48-dad8-4b70-b619-b8ea393e49b8"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/701899e2-b917-4101-ad24-e4a16879de4b"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "12:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/72fbdf4f-1908-412b-8aae-ba0abd5430a8"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "13:15",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d8d9adb0-a257-4e8c-8eb4-06f93360c2d4"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "13:30",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/9be74d32-eea2-4998-b13a-48f11d8333db"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "13:45",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/d3a5079b-42ea-442c-96c8-ad0bd866aeaf"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "15:45",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/f1656e83-3a2c-4e19-b117-533309955e89"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "16:30",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/6c738a79-27c0-4f4f-a057-0902b8498604"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "16:45",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/21cb02e6-29a4-4c4a-af73-f053b296abcc"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/c4309ac0-0f28-4028-bc0a-edc212fb9ff3"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/3e2b7862-a506-4071-8e86-fddb70306490"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:00",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/b99bdd2c-4eae-40bb-b20d-c1e772b1134b"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/05e25598-b91e-426c-951d-dc5c76383c66"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/67dfd386-234d-46ba-904a-f50658cf0332"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "19:30",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/b0365f6b-dc33-44bc-9c2f-828c1bfefd4f"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:00",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/270e89b1-df5b-4871-8195-339d5410e014"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/310f810b-a83b-4ca8-ae97-4a1fc1003f21"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/e1e17793-f0db-4e6d-9e7c-8aae80728c62"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/71216b62-84fc-4598-a4af-04ab9b31b5d0"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d04157a3-bae8-4382-ab6e-e6bf9cbc5df2"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "21:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/c21b10bc-1586-49c1-a7f0-8ac8b0197c65"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/16a4a61d-2a8d-4eca-8467-45979b0553d3"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/63d1eeb6-db9a-4462-87c9-b82504561382"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "12:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/26793e4a-2279-4224-9b3d-bafc659ff8e0"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "13:15",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/74d27993-c5f0-492b-946f-4902c8392a96"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "13:15",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d6b0f0f9-7eef-42ab-af93-dbfb6e54e49b"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "14:00",
-     "c": "Symra",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/c7a73bf3-b5e1-4d9e-9e9a-3c8b2d3eb12b"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "15:45",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/0fc043bf-ded5-4b60-8720-b0ea8b80519f"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "16:30",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/605d3de3-e72b-45b9-85d1-e70545bd1432"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/d1dd8366-62f8-4e3d-b71f-54728133ca22"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:00",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d06108c6-7eeb-415a-bd72-03ced90ced43"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/020ee632-8570-4cc5-b0f1-27faefe9dc8b"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/ec98d172-f2ef-4859-9429-9766fcd57c40"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/7c18bb31-1a73-49a8-a3af-c0820340863a"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "19:30",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/2a2ee5e5-2201-4354-a691-09c56ffe925b"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "19:45",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/f23e20d3-97a3-47ff-834e-a9d1c71f2d17"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:00",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/2a86d2ff-cce5-4174-8cb2-d0c90a7c39c5"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/fa5726dc-d5b1-4bed-8d05-dfe114003e94"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/52813c51-eff6-4651-9e8c-bf1df99ab4c2"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/012d4df6-0141-40e2-a5ab-54997094054e"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/c2bb1df3-5160-42a1-8d41-0cb2dba84b33"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/7cda76b4-d8e4-46dc-8a61-d96b7e4ef7d5"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "10:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/25181d7e-c6f2-49a2-8e8e-b272184201b7"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/0cb48e52-fe44-439a-aaad-1cfaa7c1a96d"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "12:30",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/6336a94b-2530-4f0d-8999-236cdc929faf"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "13:15",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/d1852931-201c-4008-b649-5dc781b00a8b"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "13:15",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/c7633e9f-75ac-4779-b56b-0a2dcb5eac83"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "13:45",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/48f1f2dc-b984-47c8-a125-267504761766"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "15:45",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/ba490f60-787e-4b8d-b263-9e7a3e863392"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "16:30",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/9d20525a-fdde-4c8a-9d42-7f241fab76ba"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "16:30",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/ce6b55a9-8e2a-43a3-a2b9-d20821c02055"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/810e917f-f7e2-4f07-85ff-07227b7d9e60"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:00",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/c0f300f4-9e2f-4f54-8044-1bf42bf94ab1"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:00",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/2d6cdd2f-052b-4b0c-96cc-6638b7a67519"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/9d29db7b-8663-4f7e-adf8-3fd13b54ceb7"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:15",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/d61bdc46-ff3e-4dc1-9cf4-8a423b13d5fe"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "19:30",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/0656cf49-6e1f-4574-b1fc-7bea0b6e44af"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "19:30",
-     "c": "Symra",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/2eb55e53-9c7b-48f3-bb56-b03c39a00ca0"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:00",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/87f0974f-a0d8-4ba8-8aab-a8b2e8947398"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/706fa4d5-47d7-4b15-8c6e-f65c0d0cdf7c"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "3",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/20e5e297-5eb9-404b-a8b6-d350452e31f9"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/331ebf75-06e9-4315-8b59-40f8b1a914c6"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/918562b6-55e6-4b9e-b5e7-308a5544a440"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "21:00",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/1002/6c49e4d8-edd7-47e5-8514-8141e9979efe"
-    },
-    {
-     "d": "2026-12-24",
-     "t": "12:30",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/d95aab2a-1c33-4704-bfba-dfb892dd92d3"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/80bc2874-0c8f-48c5-bcb0-e1272a4993b7"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "14:00",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/e22dec1f-3d86-4bd8-8da2-ed18cbe45acb"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "15:45",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/216d0ffc-b736-403f-905f-6877ac9afcf9"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "16:50",
-     "c": "Colosseum",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/ce2b064a-175b-4ccd-95b1-d5f2b6e3f745"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "17:15",
-     "c": "Symra",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/749a8cd0-4daf-4fcd-a4b0-380cfe351fc9"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "17:40",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/cb461ddc-e1c8-40d2-bab6-7cd569bf68c1"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "19:30",
-     "c": "Klingenberg",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/0b7ea66e-cfb0-4ab8-b564-617a4576f164"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "20:10",
-     "c": "Colosseum",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/801aae70-a9f2-45df-b478-55c98905e4e0"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "6",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/239beb31-17a6-47d2-b76a-e3870ee82d1a"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/6fb314fc-e89a-4bca-9cfa-7d2d2f62883b"
-    }
-   ],
-   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-410318-1000036576.mp4",
-   "trailerChecked": true,
-   "origChecked": true,
-   "orig": "Avengers: Doomsday",
-   "year": "",
-   "rt": "",
-   "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.277Z",
-   "city": "Oslo"
-  },
-  {
    "title": "Bukkene Bruse drar til Syden",
    "url": "https://www.nfkino.no/film/bukkene-bruse-drar-til-syden",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1154739-1000033174.jpg?itok=LUGCCpEH",
@@ -4488,14 +4299,6 @@
    ],
    "shows": [
     {
-     "d": "2026-12-17",
-     "t": "17:45",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1001/87682fcc-4092-4c0c-8b5a-099a06a848db"
-    },
-    {
      "d": "2026-12-18",
      "t": "10:30",
      "c": "Saga",
@@ -4822,321 +4625,6 @@
    "orig": "Astérix: Le Royaume de Nubie",
    "year": "",
    "ratingsAt": "2026-12-17T02:24:30.669Z",
-   "city": "Oslo"
-  },
-  {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "url": "https://www.nfkino.no/film/hunger-games-sunrise-reaping",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001535-1000036416.jpg?itok=Dv_DU_d9",
-   "genres": [
-    "Action"
-   ],
-   "len": "2 timer 38 min",
-   "age": "12 år",
-   "cinemas": [
-    "Colosseum",
-    "Klingenberg",
-    "Ringen",
-    "Saga"
-   ],
-   "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "20:15",
-     "c": "Klingenberg",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/e9dc5d09-73ff-4656-9073-dd18755f2cd4"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:30",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/aa0ba031-7055-4d31-a673-62c62151ce45"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "13:20",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/4f5af3a2-0d58-47df-b89f-94212904744c"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:00",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/ac7f121f-edc4-47f3-b18e-cde22eaf1d39"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/368a07d0-4b3f-4c96-9590-d1e66881ae7f"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:15",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/30ef47a2-1c9b-4412-ab86-ec8f27d5698f"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/c289ab7c-ce9e-41e5-8a8c-81a6ed73f8f9"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/3058cd71-01b1-4ee1-acb2-f1821f35b4d4"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/daf7431f-02f5-4609-8e29-9b864b38083a"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "17:10",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/c7b7dbe9-e8b5-45d4-9be4-3e9565e55879"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/b70792e1-aa4e-403c-ad1a-79fd0dedd3ab"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/848df9e1-1518-4df9-9e87-0ac9e490d8ab"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "20:45",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/d482d58b-723d-4d47-b337-321a64bae27e"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:00",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/dcb682c1-6fd7-4f2f-a69a-e1e05807437a"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "17:10",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/8af3e962-ffe7-4fc3-a622-728abb0feaae"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/0ce7d6aa-cc23-4523-9fed-36117f621e97"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:40",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/9d5f2c24-0cb2-4980-bcb4-39085f62bfb0"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/13767dfc-c436-4277-8337-c891769a19fc"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:10",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/79a4f08a-8e67-414e-9d11-44a913c55f1c"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/62978843-8ec2-4c85-8be2-94699679a0e1"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/796aa058-cb41-4607-bf22-7ba7d9f2d8fe"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:15",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/d376adb0-74dc-4329-a71e-9b002c128e83"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/86a4f05f-193b-464b-b0ab-795680687d2b"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:10",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/bdb1be30-4a21-40b8-bfb5-ba3354af136d"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/e9c0411b-bbbb-4905-9002-b5d105153eee"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/9d60562c-fd1f-4839-8963-2242b4361efd"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:15",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/0755c1dd-5106-4fdb-8d62-1ac3f8da2a90"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/11e47401-5cf2-42d7-b44e-caf761b552e0"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:10",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/1e564da9-c96a-40c7-868e-09b3864a822f"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/24a68cb1-5458-4e62-9e96-067287d64a3f"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:00",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/fef3c60c-c638-430c-a2d2-b86ac0c9a501"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:15",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/35b29f6f-f053-4b51-8c92-c8b7347591a9"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "20:45",
-     "c": "Saga",
-     "r": "2",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/7ca6bb1a-608e-4c54-9e00-a2aa5caab7f7"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "17:15",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/f1eaf6e5-dc8d-4bdd-a3c7-7f5311ffe199"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "20:10",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1002/b2b17427-4f54-47f8-8ca4-58f21ac61511"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "20:30",
-     "c": "Ringen",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/25661f60-8de6-4964-9087-5a6460fc3787"
-    }
-   ],
-   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001535-1000032877.mp4",
-   "trailerChecked": true,
-   "origChecked": true,
-   "orig": "The Hunger Games: Sunrise on the Reaping",
-   "year": "",
-   "rt": "67%",
-   "imdb": "7.6",
-   "ratingsAt": "2026-12-13T02:54:05.655Z",
    "city": "Oslo"
   },
   {
@@ -5491,6 +4979,304 @@
    "city": "Oslo"
   },
   {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "url": "https://www.nfkino.no/film/hunger-games-sunrise-reaping",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001535-1000036416.jpg?itok=Dv_DU_d9",
+   "genres": [
+    "Action"
+   ],
+   "len": "2 timer 38 min",
+   "age": "12 år",
+   "cinemas": [
+    "Colosseum",
+    "Ringen",
+    "Saga"
+   ],
+   "shows": [
+    {
+     "d": "2026-12-18",
+     "t": "13:20",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/4f5af3a2-0d58-47df-b89f-94212904744c"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/ac7f121f-edc4-47f3-b18e-cde22eaf1d39"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/368a07d0-4b3f-4c96-9590-d1e66881ae7f"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:15",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/30ef47a2-1c9b-4412-ab86-ec8f27d5698f"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/c289ab7c-ce9e-41e5-8a8c-81a6ed73f8f9"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/3058cd71-01b1-4ee1-acb2-f1821f35b4d4"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/daf7431f-02f5-4609-8e29-9b864b38083a"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "17:10",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/c7b7dbe9-e8b5-45d4-9be4-3e9565e55879"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/b70792e1-aa4e-403c-ad1a-79fd0dedd3ab"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/848df9e1-1518-4df9-9e87-0ac9e490d8ab"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "20:45",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/d482d58b-723d-4d47-b337-321a64bae27e"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/dcb682c1-6fd7-4f2f-a69a-e1e05807437a"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "17:10",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/8af3e962-ffe7-4fc3-a622-728abb0feaae"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/0ce7d6aa-cc23-4523-9fed-36117f621e97"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:40",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/9d5f2c24-0cb2-4980-bcb4-39085f62bfb0"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/13767dfc-c436-4277-8337-c891769a19fc"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:10",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/79a4f08a-8e67-414e-9d11-44a913c55f1c"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/62978843-8ec2-4c85-8be2-94699679a0e1"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:00",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/796aa058-cb41-4607-bf22-7ba7d9f2d8fe"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:15",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/d376adb0-74dc-4329-a71e-9b002c128e83"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/86a4f05f-193b-464b-b0ab-795680687d2b"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:10",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/bdb1be30-4a21-40b8-bfb5-ba3354af136d"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/e9c0411b-bbbb-4905-9002-b5d105153eee"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:00",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/9d60562c-fd1f-4839-8963-2242b4361efd"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:15",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/0755c1dd-5106-4fdb-8d62-1ac3f8da2a90"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/11e47401-5cf2-42d7-b44e-caf761b552e0"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:10",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/1e564da9-c96a-40c7-868e-09b3864a822f"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/24a68cb1-5458-4e62-9e96-067287d64a3f"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:00",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/fef3c60c-c638-430c-a2d2-b86ac0c9a501"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:15",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/35b29f6f-f053-4b51-8c92-c8b7347591a9"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "20:45",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/7ca6bb1a-608e-4c54-9e00-a2aa5caab7f7"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/f1eaf6e5-dc8d-4bdd-a3c7-7f5311ffe199"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "20:10",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/b2b17427-4f54-47f8-8ca4-58f21ac61511"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/25661f60-8de6-4964-9087-5a6460fc3787"
+    }
+   ],
+   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001535-1000032877.mp4",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "The Hunger Games: Sunrise on the Reaping",
+   "year": "",
+   "rt": "67%",
+   "imdb": "7.6",
+   "ratingsAt": "2026-12-13T02:54:05.655Z",
+   "city": "Oslo"
+  },
+  {
    "title": "Hexe: det magiske riket",
    "url": "https://www.nfkino.no/film/hexe-det-magiske-riket",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001702-1000036810.jpg?itok=mWbGAlSx",
@@ -5678,14 +5464,6 @@
    ],
    "shows": [
     {
-     "d": "2026-12-17",
-     "t": "20:30",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Norsk tekst, Kinoklubb",
-     "u": "https://www.nfkino.no/screening/2583/eca5f8d7-dfe2-4d80-96c6-303b6b0d2d46"
-    },
-    {
      "d": "2026-12-18",
      "t": "17:30",
      "c": "Vika",
@@ -5840,14 +5618,6 @@
     "Saga"
    ],
    "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "17:45",
-     "c": "Saga",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/8c618695-28f4-47c9-abf7-a13b81c8de8a"
-    },
     {
      "d": "2026-12-18",
      "t": "12:00",
@@ -6296,14 +6066,6 @@
    ],
    "shows": [
     {
-     "d": "2026-12-17",
-     "t": "20:45",
-     "c": "Vika",
-     "r": "2",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/6271b1e2-de89-4efc-94fa-041aceb124d4"
-    },
-    {
      "d": "2026-12-18",
      "t": "20:30",
      "c": "Vika",
@@ -6512,22 +6274,6 @@
     "Saga"
    ],
    "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "20:00",
-     "c": "Klingenberg",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/709e7163-8233-411b-ad50-77cc8e4b4e8b"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:15",
-     "c": "Saga",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/399adbc0-9132-4645-9cec-b8af9c68956f"
-    },
     {
      "d": "2026-12-18",
      "t": "13:30",
@@ -6763,6 +6509,48 @@
    "city": "Oslo"
   },
   {
+   "title": "Fatherland",
+   "url": "https://www.nfkino.no/film/fatherland",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002897-1000034600.jpg?itok=c_v5EYTS",
+   "genres": [
+    "Drama",
+    "Biografi"
+   ],
+   "len": "1 time 22 min",
+   "age": "6 år",
+   "cinemas": [
+    "Gimle",
+    "Vika"
+   ],
+   "shows": [
+    {
+     "d": "2026-12-25",
+     "t": "17:30",
+     "c": "Gimle",
+     "r": "1",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2581/d5d87f74-f285-4106-8306-5295ccacff3f"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "18:00",
+     "c": "Vika",
+     "r": "3",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/8f50de70-2c7b-4a18-9201-68d8c95cce33"
+    }
+   ],
+   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002897-1000035967.mp4",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "Fatherland",
+   "year": "",
+   "rt": "50%",
+   "imdb": "6.4",
+   "ratingsAt": "2026-12-17T02:24:31.705Z",
+   "city": "Oslo"
+  },
+  {
    "title": "Markens grøde",
    "url": "https://www.nfkino.no/film/markens-grode",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-12/gmnt-169f91a1d2-176680-vst-6b1277ed91cb3.jpeg?itok=FeWAt8Z9",
@@ -6863,26 +6651,9 @@
    "age": "Alle",
    "cinemas": [
     "Ringen",
-    "Saga",
-    "Symra"
+    "Saga"
    ],
    "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "18:15",
-     "c": "Saga",
-     "r": "6",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/d693384d-1cad-482f-9602-0f8950d7cd26"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "20:30",
-     "c": "Symra",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2590/c4d7a8cd-8beb-4d39-bf27-76044c2b05bc"
-    },
     {
      "d": "2026-12-18",
      "t": "17:50",
@@ -6988,48 +6759,6 @@
    "rt": "38%",
    "imdb": "",
    "ratingsAt": "2026-12-17T02:24:31.633Z",
-   "city": "Oslo"
-  },
-  {
-   "title": "Fatherland",
-   "url": "https://www.nfkino.no/film/fatherland",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002897-1000034600.jpg?itok=c_v5EYTS",
-   "genres": [
-    "Drama",
-    "Biografi"
-   ],
-   "len": "1 time 22 min",
-   "age": "6 år",
-   "cinemas": [
-    "Gimle",
-    "Vika"
-   ],
-   "shows": [
-    {
-     "d": "2026-12-25",
-     "t": "17:30",
-     "c": "Gimle",
-     "r": "1",
-     "v": "Org. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2581/d5d87f74-f285-4106-8306-5295ccacff3f"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "18:00",
-     "c": "Vika",
-     "r": "3",
-     "v": "Org. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/8f50de70-2c7b-4a18-9201-68d8c95cce33"
-    }
-   ],
-   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002897-1000035967.mp4",
-   "trailerChecked": true,
-   "origChecked": true,
-   "orig": "Fatherland",
-   "year": "",
-   "rt": "50%",
-   "imdb": "6.4",
-   "ratingsAt": "2026-12-17T02:24:31.705Z",
    "city": "Oslo"
   },
   {
@@ -7313,14 +7042,6 @@
     "Saga"
    ],
    "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "20:15",
-     "c": "Saga",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/c0950be1-b6dd-4544-8fbd-f818a774f8c4"
-    },
     {
      "d": "2026-12-18",
      "t": "20:15",
@@ -7821,40 +7542,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Clayface",
-   "url": "https://www.nfkino.no/film/clayface",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1142799-1000033418.jpg?itok=0Mw1bDZ_",
-   "genres": [
-    "Drama",
-    "Action",
-    "Horror"
-   ],
-   "len": "1 time 48 min",
-   "age": "15 år",
-   "cinemas": [
-    "Saga"
-   ],
-   "shows": [
-    {
-     "d": "2026-12-17",
-     "t": "21:15",
-     "c": "Saga",
-     "r": "6",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/ca528835-8991-40b1-9381-a2a3f0eaac07"
-    }
-   ],
-   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-1142799-1000033534.mp4",
-   "trailerChecked": true,
-   "origChecked": true,
-   "orig": "Clayface",
-   "year": "",
-   "rt": "77%",
-   "imdb": "7.4",
-   "ratingsAt": "2026-12-13T02:54:07.522Z",
-   "city": "Oslo"
-  },
-  {
    "title": "Primetime",
    "url": "https://www.nfkino.no/film/primetime",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003305-1000034515.jpg?itok=udnRnitM",
@@ -8011,9 +7698,9 @@
    "url": "https://oslonye.no/forestillinger/drommen-om-en-hvit-jul/",
    "img": "https://oslonye.no/wp-content/uploads/2400x1350-Drommen_om_en_hvit_jul_RT_08994_Foto_Erika__Hebbert-scaled.jpg",
    "imgSrc": "og",
-   "from": "2026-12-17",
+   "from": "2026-12-18",
    "to": "2026-12-19",
-   "about": "3 forestillinger de neste ukene",
+   "about": "2 forestillinger de neste ukene",
    "hint": "Drømmen om en hvit jul",
    "city": "Oslo"
   },
@@ -8035,9 +7722,9 @@
    "url": "https://oslonye.no/forestillinger/jul-med-proysen-og-snekker-andersen-2/",
    "img": "https://oslonye.no/wp-content/uploads/SnekkerAndersen_Plakatbilde-2026-scaled.jpg",
    "imgSrc": "og",
-   "from": "2026-12-17",
+   "from": "2026-12-18",
    "to": "2026-12-29",
-   "about": "7 forestillinger de neste ukene",
+   "about": "6 forestillinger de neste ukene",
    "hint": "Jul med Prøysen og snekker Andersen",
    "city": "Oslo"
   },
@@ -8131,9 +7818,9 @@
    "url": "https://oslonye.no/forestillinger/snofall/",
    "img": "https://oslonye.no/wp-content/uploads/Snofall-2026-Arff-oppsett_Solveig-scaled.jpg",
    "imgSrc": "og",
-   "from": "2026-12-17",
+   "from": "2026-12-18",
    "to": "2027-03-00",
-   "about": "9 forestillinger de neste ukene",
+   "about": "8 forestillinger de neste ukene",
    "hint": "Snøfall",
    "city": "Oslo"
   },
@@ -8180,7 +7867,7 @@
    "venue": "Operaen",
    "url": "https://www.operaen.no/forestillinger/notteknekkeren-ballett/",
    "img": "https://www.operaen.no/globalassets/forestillinger/26-27/ballett/notteknekkeren/notteknekkeren-2019-foto-erik-berg-1714-operaen.no-1600x1200px.jpg",
-   "next": "2026-12-17T18:00",
+   "next": "2026-12-18T13:00",
    "genres": [
     "ballett"
    ],
@@ -8846,18 +8533,6 @@
  ],
  "chatnoir": [
   {
-   "title": "HØYT OG LAVT - EN STATUSRAPPORT FRA NORGES RIKESTE LAND",
-   "venue": "Chat Noir",
-   "url": "https://www.ticketmaster.no/event/2032841496",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_Fj1fx2hH_?tr=w-600",
-   "times": [
-    "2026-12-17T19:30"
-   ],
-   "hint": "BADESKEN RUNE NILSON comedy",
-   "about": "Ken André Ottesen/BAdesKen er totningen og avismannen som fikk utløp for sin interesse for lokalnyheter på Instagram. Han har en av Norges største følgerskarer i sosiale medier og de får daglig små gulldrypp fra alt som ",
-   "city": "Oslo"
-  },
-  {
    "title": "Magnus Grønneberg - Nært og personlig",
    "venue": "Chat Noir",
    "url": "https://www.ticketmaster.no/event/1488750121",
@@ -9444,7 +9119,6 @@
    "url": "https://kilden.com/program/42814-reisen-til-julestjernen/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F42814%2Fsquare.webp?version=0PaOm4qTk0nvNONut9J0eA==",
    "times": [
-    "2026-12-17T17:30",
     "2026-12-18T17:30",
     "2026-12-19T14:00",
     "2026-12-19T17:30",
@@ -9453,19 +9127,6 @@
    ],
    "hint": "Familie Jul Teater av Sverre Brandt / musikk av Johan Halvorsen / musikalske arrangement av Per Christian Revholt",
    "about": "av Sverre Brandt / musikk av Johan Halvorsen / musikalske arrangement av Per Christian Revholt",
-   "city": "Kristiansand"
-  },
-  {
-   "title": "Juleevangeliet",
-   "venue": "Kilden",
-   "url": "https://kilden.com/program/45961-juleevangeliet/",
-   "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F45961%2Fsquare.webp?version=P1jQ8wZcJ730IyBgsH1tMQ==",
-   "times": [
-    "2026-12-17T18:00",
-    "2026-12-17T20:00"
-   ],
-   "hint": "Kilden Dialog Klassisk Konsert med Kristiansand Symfoniorkester",
-   "about": "med Kristiansand Symfoniorkester",
    "city": "Kristiansand"
   },
   {
@@ -11628,42 +11289,6 @@
   "hours": [
    {
     "date": "2026-12-17",
-    "h": 13,
-    "aqi": 1.8,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 14,
-    "aqi": 1.7,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 15,
-    "aqi": 1.7,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 16,
-    "aqi": 1.8,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 17,
-    "aqi": 1.8,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 18,
-    "aqi": 1.8,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
     "h": 19,
     "aqi": 1.7,
     "main": "fint svevestøv (PM2,5)"
@@ -11671,7 +11296,7 @@
    {
     "date": "2026-12-17",
     "h": 20,
-    "aqi": 1.7,
+    "aqi": 1.6,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -11689,7 +11314,7 @@
    {
     "date": "2026-12-17",
     "h": 23,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -11731,19 +11356,19 @@
    {
     "date": "2026-12-18",
     "h": 6,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 7,
-    "aqi": 1.4,
+    "aqi": 1.3,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 8,
-    "aqi": 1.4,
+    "aqi": 1.6,
     "main": "NO₂ (eksos)"
    },
    {
@@ -11755,31 +11380,31 @@
    {
     "date": "2026-12-18",
     "h": 10,
-    "aqi": 1.5,
+    "aqi": 1.7,
     "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-18",
     "h": 11,
-    "aqi": 1.5,
-    "main": "ozon"
+    "aqi": 1.4,
+    "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-18",
     "h": 12,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 13,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 14,
-    "aqi": 1.5,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
@@ -11797,7 +11422,7 @@
    {
     "date": "2026-12-18",
     "h": 17,
-    "aqi": 1.4,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
@@ -11839,19 +11464,19 @@
    {
     "date": "2026-12-19",
     "h": 0,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 1,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 2,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
@@ -11905,13 +11530,13 @@
    {
     "date": "2026-12-19",
     "h": 11,
-    "aqi": 1.4,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 12,
-    "aqi": 1.4,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
@@ -11947,19 +11572,61 @@
    {
     "date": "2026-12-19",
     "h": 18,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-19",
     "h": 19,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-19",
+    "h": 20,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-19",
+    "h": 21,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-19",
+    "h": 22,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-19",
+    "h": 23,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-20",
+    "h": 0,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-20",
+    "h": 1,
+    "aqi": 1.4,
+    "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 0,
-    "aqi": 1.6,
+    "aqi": 1.7,
+    "main": "NO₂ (eksos)"
+   },
+   {
+    "date": "2026-12-19",
+    "h": 0,
+    "aqi": 1.5,
     "main": "ozon"
    }
   ]
@@ -11992,7 +11659,7 @@
    "venue": "Latter",
    "url": "https://latter.no/forestillinger/finn-tre-feil",
    "img": "https://latter.no/assets/_coverImage/2160x2160_2026-06-16-075021_xptl.jpg",
-   "from": "2026-12-17",
+   "from": "2026-12-18",
    "to": "2027-01-23",
    "about": "Pernille Sørensen, Live Nelvik & Kristine Riis · Ledige plasser",
    "hint": "stand-up humor",
@@ -12025,7 +11692,7 @@
    "venue": "Latter",
    "url": "https://latter.no/forestillinger/stand-up-p%C3%A5-klubbscenen-3",
    "img": "https://latter.no/assets/_coverImage/2160x2160-10_2026-01-22-113924_eaff.jpg",
-   "from": "2026-12-17",
+   "from": "2026-12-18",
    "to": "2026-12-31",
    "about": "5 nye komikere hver uke - tirsdag til lørdag! · Ledige plasser",
    "hint": "stand-up humor",
@@ -12890,7 +12557,7 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": 9,
-  "time": "2026-12-17T16:26:00.000Z"
+  "time": "2026-12-17T21:01:00.000Z"
  },
  "loppis": [
   {
@@ -13254,7 +12921,7 @@
    "venue": "Den Nationale Scene, Lille DNS",
    "url": "https://dns.no/forestillinger/julekort-pa-lille-dns/",
    "img": "https://dns.no/wp-content/uploads/julekort-dns-no.jpg",
-   "from": "2026-12-17",
+   "from": "2026-12-18",
    "to": null,
    "about": "Spilles til og med 30. des",
    "hint": "Lille DNS Spilles til og med 30. des",
@@ -14166,42 +13833,6 @@
   }
  ],
  "k_rockefeller": [
-  {
-   "title": "B-lagets juleshow",
-   "venue": "Sentrum Scene",
-   "url": "https://www.ticketmaster.no/event/1573801419?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_B_lagets_juleshow_171226_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_B_lagets_juleshow_171226_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_ddAQyBWJ2?tr=w-600",
-   "times": [
-    "2026-12-17T19:00"
-   ],
-   "hint": "livepodcast comedy",
-   "about": "-- Bill. kr. 410,- + bill.avg. 18 års aldersgrense med legitimasjonsplikt. Ingen vergeordning. Gyldig legitimasjon er fysisk nasjonalt ID-kort, pass, fysisk førerkort eller bankkort med bilde. Digital legitimasjon (digit",
-   "city": "Oslo"
-  },
-  {
-   "title": "Jul med Franska Trion",
-   "venue": "John Dee",
-   "url": "https://www.ticketmaster.no/event/523087629?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Franska_Trion_171226_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Franska_Trion_171226_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_MBBTamP0Y?tr=w-600",
-   "times": [
-    "2026-12-17T19:00"
-   ],
-   "hint": "jazz rock indie",
-   "about": "Musikken er et kapittel for seg selv, og er vanskelig å sammenligne med noe annet. Er det rock, jazz, vise, blues, eller kanskje en salig blanding? Hvem vet. Det eneste som er sikkert, er at det er utrolig bra! Franska T",
-   "city": "Oslo"
-  },
-  {
-   "title": "AVHØRT – Juleshow",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1877314685",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_dmDV0tD2V?tr=w-600",
-   "times": [
-    "2026-12-17T19:00"
-   ],
-   "hint": "livepodcast show",
-   "about": "Legg julehandelen på vent og bli med på en kveld med AVHØRT live på scenen. Vi samler gjengen og publikum til et juleshow for deg som liker historiene litt mørkere enn juleeventyrene. AVHØRT tar for seg mørke historier f",
-   "city": "Oslo"
-  },
   {
    "title": "Juletrefest med Ronny Pøbel",
    "venue": "John Dee",
@@ -17506,10 +17137,6 @@
    "url": "https://billetter.okh.no/nb/buyingflow/tickets/46390/",
    "img": "https://cdn.mustasj.dev/okh/production/bilder/49138998/Feature_46390-v1792571083_2714657282f6038b708bd13864fd5f3f.jpg",
    "times": [
-    "2026-12-17T17:30",
-    "2026-12-17T18:30",
-    "2026-12-17T20:00",
-    "2026-12-17T21:00",
     "2026-12-18T17:30",
     "2026-12-18T18:30",
     "2026-12-18T20:00",
@@ -19565,23 +19192,42 @@
    "about": "",
    "hint": "Cosmopolite Scene Samba Kjøp billettRogê 21. mai Kjøp billett",
    "city": "Oslo"
+  },
+  {
+   "title": "Judith Hill",
+   "venue": "Cosmopolite",
+   "url": "https://cosmopolite.no/program/cosmopolite/2027/mai/judith-hill",
+   "img": "https://cosmopolite.no/sites/default/files/styles/event_overview/public/2026-12/4%20-%20Judith%20Hill%20-%20Ginger%20Sole%20Photography%20lores.jpg?itok=c-Vbex2q",
+   "from": "2027-05-22",
+   "to": "2027-05-22",
+   "about": "",
+   "hint": "Cosmopolite Scene Soul Funk Kjøp billettJudith Hill 22. mai Kjøp billett",
+   "city": "Oslo"
+  },
+  {
+   "title": "Josefine Visescene: Daniela Reyes",
+   "venue": "Cosmopolite, Belleville",
+   "url": "https://cosmopolite.no/program/belleville/2027/mai/josefine-visescene-daniela-reyes",
+   "img": "https://cosmopolite.no/sites/default/files/styles/event_overview/public/2026-12/Daniela-04705.jpg?itok=fBwpdI7L",
+   "from": "2027-05-26",
+   "to": "2027-05-26",
+   "about": "",
+   "hint": "Josefine Visescene Visesang Kjøp billettJosefine Visescene: Daniela Reyes26. mai Kjøp billett",
+   "city": "Oslo"
+  },
+  {
+   "title": "Mari Froes",
+   "venue": "Cosmopolite",
+   "url": "https://cosmopolite.no/program/cosmopolite/2027/september/mari-froes",
+   "img": "https://cosmopolite.no/sites/default/files/styles/event_overview/public/2026-12/DSC07571_0.jpeg?h=d0a08aa3&itok=bMZobMIP",
+   "from": "2027-09-15",
+   "to": "2027-09-15",
+   "about": "",
+   "hint": "Cosmopolite Scene MPB Samba Kjøp billettMari Froes 15. september Kjøp billett",
+   "city": "Oslo"
   }
  ],
  "nyehjorten": [
-  {
-   "title": "Nye Hjorten Teaters Spektakulære Juleshow 2026",
-   "venue": "Nye Hjorten Teater, Hovedscenen",
-   "url": "https://nyehjortenteater.no/program/juleshow-26",
-   "img": "https://cdn.sanity.io/images/w3qmm82w/production/a78bdafc2dd6b110d11d0de1a4500df98618636a-4500x4500.jpg?w=2100&fit=max&auto=format",
-   "times": [
-    "2026-12-17T21:00",
-    "2026-12-18T21:00",
-    "2026-12-19T18:30",
-    "2026-12-19T21:15"
-   ],
-   "hint": "Nye Hjorten Teaters Spektakulære Juleshow 2026",
-   "city": "Trondheim"
-  },
   {
    "title": "Nøtteknekkeren - en julemusikal",
    "venue": "Nye Hjorten Teater, Hovedscenen",
@@ -19599,6 +19245,19 @@
     "2026-12-30T13:00"
    ],
    "hint": "Nøtteknekkeren - en julemusikal",
+   "city": "Trondheim"
+  },
+  {
+   "title": "Nye Hjorten Teaters Spektakulære Juleshow 2026",
+   "venue": "Nye Hjorten Teater, Hovedscenen",
+   "url": "https://nyehjortenteater.no/program/juleshow-26",
+   "img": "https://cdn.sanity.io/images/w3qmm82w/production/a78bdafc2dd6b110d11d0de1a4500df98618636a-4500x4500.jpg?w=2100&fit=max&auto=format",
+   "times": [
+    "2026-12-18T21:00",
+    "2026-12-19T18:30",
+    "2026-12-19T21:15"
+   ],
+   "hint": "Nye Hjorten Teaters Spektakulære Juleshow 2026",
    "city": "Trondheim"
   },
   {
@@ -19998,6 +19657,23 @@
    "p": [],
    "at": 1797022449129
   },
+  "https://oslonye.no/forestillinger/fluffers-fluffy-christmas/": {
+   "p": [],
+   "at": 1797383591375
+  },
+  "https://latter.no/forestillinger/julelatter-2026": {
+   "p": [
+    {
+     "l": "Fra",
+     "kr": 400
+    }
+   ],
+   "at": 1797383591375
+  },
+  "https://christianiateaterscene.no/jul26": {
+   "p": [],
+   "at": 1797525385493
+  },
   "https://oslonye.no/forestillinger/drommen-om-en-hvit-jul/": {
    "p": [
     {
@@ -20028,21 +19704,12 @@
    ],
    "at": 1797022449129
   },
-  "https://oslonye.no/forestillinger/fluffers-fluffy-christmas/": {
+  "https://neuf.no/arrangementer/ferske-fjes-h26": {
    "p": [],
-   "at": 1797383591375
+   "at": 1796959730750
   },
   "https://latter.no/forestillinger/finn-tre-feil": {
    "p": [],
-   "at": 1797383591375
-  },
-  "https://latter.no/forestillinger/julelatter-2026": {
-   "p": [
-    {
-     "l": "Fra",
-     "kr": 400
-    }
-   ],
    "at": 1797383591375
   },
   "https://latter.no/forestillinger/stand-up-p%C3%A5-klubbscenen-3": {
@@ -20054,18 +19721,6 @@
    ],
    "at": 1797383591375
   },
-  "https://billetter.okh.no/nb/buyingflow/tickets/46390/": {
-   "p": [],
-   "at": 1797022449129
-  },
-  "https://christianiateaterscene.no/jul26": {
-   "p": [],
-   "at": 1797525385493
-  },
-  "https://neuf.no/arrangementer/ferske-fjes-h26": {
-   "p": [],
-   "at": 1796959730750
-  },
   "https://cosmopolite.no/program/cosmopolite/2026/desember/source-christmas": {
    "p": [
     {
@@ -20073,6 +19728,10 @@
      "kr": 660
     }
    ],
+   "at": 1797022449129
+  },
+  "https://billetter.okh.no/nb/buyingflow/tickets/46390/": {
+   "p": [],
    "at": 1797022449129
   },
   "https://cosmopolite.no/program/cosmopolite/2026/desember/source-christmas-0": {
@@ -20948,6 +20607,10 @@
    "p": [],
    "at": 1797457648152
   },
+  "https://cosmopolite.no/program/cosmopolite/2027/mai/judith-hill": {
+   "p": [],
+   "at": 1797542080178
+  },
   "https://billetter.okh.no/nb/buyingflow/tickets/49448/": {
    "p": [],
    "at": 1797183709282
@@ -20955,6 +20618,10 @@
   "https://billetter.okh.no/nb/buyingflow/tickets/47870/": {
    "p": [],
    "at": 1797183709282
+  },
+  "https://cosmopolite.no/program/belleville/2027/mai/josefine-visescene-daniela-reyes": {
+   "p": [],
+   "at": 1797542080178
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46238/": {
    "p": [],
@@ -21017,6 +20684,10 @@
   "https://christianiateaterscene.no/lampefeber": {
    "p": [],
    "at": 1797383591375
+  },
+  "https://cosmopolite.no/program/cosmopolite/2027/september/mari-froes": {
+   "p": [],
+   "at": 1797542080178
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52146/": {
    "p": [],
