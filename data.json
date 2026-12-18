@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T00:34:26.988Z",
+ "updated": "2026-12-18T06:34:30.177Z",
  "errors": [],
  "weather": {
   "now": {
    "date": "2026-12-18",
-   "h": 1,
-   "temp": 0,
+   "h": 7,
+   "temp": 1,
    "wind": 1,
    "sym": "cloudy",
    "rain": 0,
@@ -17,63 +17,9 @@
     "hours": [
      {
       "date": "2026-12-18",
-      "h": 1,
-      "temp": 0,
-      "wind": 1,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-18",
-      "h": 2,
-      "temp": 0,
-      "wind": 0,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-18",
-      "h": 3,
-      "temp": 0,
-      "wind": 1,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-18",
-      "h": 4,
-      "temp": 1,
-      "wind": 1,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-18",
-      "h": 5,
-      "temp": 1,
-      "wind": 1,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-18",
-      "h": 6,
-      "temp": 1,
-      "wind": 1,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-18",
       "h": 7,
-      "temp": 2,
-      "wind": 0,
+      "temp": 1,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -81,7 +27,7 @@
      {
       "date": "2026-12-18",
       "h": 8,
-      "temp": 2,
+      "temp": 1,
       "wind": 1,
       "sym": "fog",
       "rain": 0,
@@ -90,7 +36,7 @@
      {
       "date": "2026-12-18",
       "h": 9,
-      "temp": 3,
+      "temp": 1,
       "wind": 1,
       "sym": "fog",
       "rain": 0,
@@ -99,35 +45,35 @@
      {
       "date": "2026-12-18",
       "h": 10,
-      "temp": 3,
+      "temp": 2,
       "wind": 1,
-      "sym": "cloudy",
+      "sym": "fog",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-18",
       "h": 11,
-      "temp": 4,
+      "temp": 3,
       "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "rain",
+      "rain": 0.4,
       "span": 1
      },
      {
       "date": "2026-12-18",
       "h": 12,
-      "temp": 4,
-      "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
+      "temp": 3,
+      "wind": 1,
+      "sym": "lightrain",
+      "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-18",
       "h": 13,
       "temp": 4,
-      "wind": 4,
+      "wind": 3,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -136,7 +82,7 @@
       "date": "2026-12-18",
       "h": 14,
       "temp": 4,
-      "wind": 3,
+      "wind": 4,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -171,7 +117,16 @@
      {
       "date": "2026-12-18",
       "h": 18,
-      "temp": 4,
+      "temp": 3,
+      "wind": 3,
+      "sym": "lightrain",
+      "rain": 0.1,
+      "span": 1
+     },
+     {
+      "date": "2026-12-18",
+      "h": 19,
+      "temp": 3,
       "wind": 3,
       "sym": "lightrain",
       "rain": 0.3,
@@ -179,29 +134,20 @@
      },
      {
       "date": "2026-12-18",
-      "h": 19,
+      "h": 20,
       "temp": 3,
       "wind": 5,
       "sym": "heavyrain",
-      "rain": 1.1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-18",
-      "h": 20,
-      "temp": 3,
-      "wind": 4,
-      "sym": "heavyrain",
-      "rain": 2.4,
+      "rain": 1.7,
       "span": 1
      },
      {
       "date": "2026-12-18",
       "h": 21,
       "temp": 2,
-      "wind": 3,
+      "wind": 5,
       "sym": "heavyrain",
-      "rain": 1.7,
+      "rain": 1.8,
       "span": 1
      },
      {
@@ -210,7 +156,7 @@
       "temp": 2,
       "wind": 3,
       "sym": "heavyrain",
-      "rain": 1.8,
+      "rain": 1.3,
       "span": 1
      },
      {
@@ -219,13 +165,13 @@
       "temp": 2,
       "wind": 3,
       "sym": "heavyrain",
-      "rain": 2.2,
+      "rain": 1.3,
       "span": 1
      }
     ],
     "max": 4,
-    "min": 0,
-    "rain": 9.5,
+    "min": 1,
+    "rain": 7.1,
     "sym": "cloudy"
    },
    {
@@ -234,43 +180,7 @@
      {
       "date": "2026-12-19",
       "h": 0,
-      "temp": 3,
-      "wind": 3,
-      "sym": "heavyrain",
-      "rain": 1.8,
-      "span": 1
-     },
-     {
-      "date": "2026-12-19",
-      "h": 1,
-      "temp": 3,
-      "wind": 3,
-      "sym": "heavyrain",
-      "rain": 1.8,
-      "span": 1
-     },
-     {
-      "date": "2026-12-19",
-      "h": 2,
-      "temp": 4,
-      "wind": 2,
-      "sym": "heavyrain",
-      "rain": 1.5,
-      "span": 1
-     },
-     {
-      "date": "2026-12-19",
-      "h": 3,
-      "temp": 5,
-      "wind": 3,
-      "sym": "heavyrain",
-      "rain": 1.5,
-      "span": 1
-     },
-     {
-      "date": "2026-12-19",
-      "h": 4,
-      "temp": 5,
+      "temp": 2,
       "wind": 3,
       "sym": "heavyrain",
       "rain": 1.3,
@@ -278,8 +188,8 @@
      },
      {
       "date": "2026-12-19",
-      "h": 5,
-      "temp": 5,
+      "h": 1,
+      "temp": 2,
       "wind": 3,
       "sym": "heavyrain",
       "rain": 1.2,
@@ -287,7 +197,52 @@
      },
      {
       "date": "2026-12-19",
+      "h": 2,
+      "temp": 3,
+      "wind": 4,
+      "sym": "heavyrain",
+      "rain": 1.1,
+      "span": 1
+     },
+     {
+      "date": "2026-12-19",
+      "h": 3,
+      "temp": 3,
+      "wind": 4,
+      "sym": "heavyrain",
+      "rain": 1.1,
+      "span": 1
+     },
+     {
+      "date": "2026-12-19",
+      "h": 4,
+      "temp": 4,
+      "wind": 4,
+      "sym": "heavyrain",
+      "rain": 1.2,
+      "span": 1
+     },
+     {
+      "date": "2026-12-19",
+      "h": 5,
+      "temp": 4,
+      "wind": 3,
+      "sym": "heavyrain",
+      "rain": 1.1,
+      "span": 1
+     },
+     {
+      "date": "2026-12-19",
       "h": 6,
+      "temp": 4,
+      "wind": 3,
+      "sym": "heavyrain",
+      "rain": 1.4,
+      "span": 1
+     },
+     {
+      "date": "2026-12-19",
+      "h": 7,
       "temp": 5,
       "wind": 3,
       "sym": "heavyrain",
@@ -296,56 +251,47 @@
      },
      {
       "date": "2026-12-19",
-      "h": 7,
-      "temp": 5,
-      "wind": 3,
-      "sym": "rain",
-      "rain": 1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-19",
       "h": 8,
       "temp": 5,
       "wind": 3,
-      "sym": "heavyrain",
-      "rain": 1.2,
+      "sym": "rain",
+      "rain": 0.6,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 9,
-      "temp": 5,
+      "temp": 6,
       "wind": 3,
       "sym": "rain",
-      "rain": 0.8,
+      "rain": 0.5,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 10,
-      "temp": 5,
+      "temp": 6,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.3,
+      "sym": "rain",
+      "rain": 0.4,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 11,
-      "temp": 5,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.4,
+      "temp": 6,
+      "wind": 2,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 12,
-      "temp": 5,
+      "temp": 6,
       "wind": 2,
-      "sym": "lightrain",
-      "rain": 0.4,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      },
      {
@@ -363,7 +309,7 @@
       "temp": 5,
       "wind": 2,
       "sym": "lightrain",
-      "rain": 0.1,
+      "rain": 0.2,
       "span": 1
      },
      {
@@ -372,34 +318,34 @@
       "temp": 5,
       "wind": 2,
       "sym": "lightrain",
-      "rain": 0.1,
+      "rain": 0.4,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 16,
       "temp": 5,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "wind": 2,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 17,
-      "temp": 4,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "temp": 5,
+      "wind": 2,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 18,
-      "temp": 4,
+      "temp": 5,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "sym": "rain",
+      "rain": 0.6,
       "span": 1
      },
      {
@@ -417,7 +363,7 @@
       "temp": 4,
       "wind": 3,
       "sym": "lightrain",
-      "rain": 0.2,
+      "rain": 0.3,
       "span": 1
      },
      {
@@ -426,7 +372,7 @@
       "temp": 4,
       "wind": 3,
       "sym": "lightrain",
-      "rain": 0.3,
+      "rain": 0.2,
       "span": 1
      },
      {
@@ -434,23 +380,23 @@
       "h": 22,
       "temp": 4,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.3,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-19",
       "h": 23,
       "temp": 4,
-      "wind": 3,
+      "wind": 4,
       "sym": "lightrain",
-      "rain": 0.2,
+      "rain": 0.1,
       "span": 1
      }
     ],
-    "max": 5,
-    "min": 3,
-    "rain": 16.8,
+    "max": 6,
+    "min": 2,
+    "rain": 15.5,
     "sym": "lightrain"
    },
    {
@@ -460,34 +406,34 @@
       "date": "2026-12-20",
       "h": 0,
       "temp": 4,
-      "wind": 3,
+      "wind": 4,
       "sym": "lightrain",
-      "rain": 0.3,
+      "rain": 0.1,
       "span": 1
      },
      {
       "date": "2026-12-20",
       "h": 1,
       "temp": 4,
-      "wind": 3,
-      "sym": "rain",
-      "rain": 0.5,
+      "wind": 4,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-20",
       "h": 2,
       "temp": 4,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.3,
+      "wind": 4,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-20",
       "h": 3,
       "temp": 4,
-      "wind": 3,
+      "wind": 4,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -495,7 +441,7 @@
      {
       "date": "2026-12-20",
       "h": 4,
-      "temp": 4,
+      "temp": 3,
       "wind": 4,
       "sym": "cloudy",
       "rain": 0,
@@ -504,7 +450,7 @@
      {
       "date": "2026-12-20",
       "h": 5,
-      "temp": 4,
+      "temp": 3,
       "wind": 4,
       "sym": "lightrain",
       "rain": 0.2,
@@ -513,10 +459,10 @@
      {
       "date": "2026-12-20",
       "h": 6,
-      "temp": 4,
+      "temp": 3,
       "wind": 4,
-      "sym": "rain",
-      "rain": 0.4,
+      "sym": "lightrain",
+      "rain": 0.3,
       "span": 1
      },
      {
@@ -524,14 +470,59 @@
       "h": 7,
       "temp": 4,
       "wind": 4,
+      "sym": "heavyrain",
+      "rain": 1.2,
+      "span": 1
+     },
+     {
+      "date": "2026-12-20",
+      "h": 8,
+      "temp": 3,
+      "wind": 4,
+      "sym": "heavyrain",
+      "rain": 1,
+      "span": 1
+     },
+     {
+      "date": "2026-12-20",
+      "h": 9,
+      "temp": 3,
+      "wind": 5,
+      "sym": "rain",
+      "rain": 0.6,
+      "span": 1
+     },
+     {
+      "date": "2026-12-20",
+      "h": 10,
+      "temp": 4,
+      "wind": 5,
+      "sym": "rain",
+      "rain": 0.8,
+      "span": 1
+     },
+     {
+      "date": "2026-12-20",
+      "h": 11,
+      "temp": 4,
+      "wind": 3,
+      "sym": "rain",
+      "rain": 0.6,
+      "span": 1
+     },
+     {
+      "date": "2026-12-20",
+      "h": 12,
+      "temp": 4,
+      "wind": 2,
       "sym": "lightrain",
-      "rain": 2.4,
-      "span": 6
+      "rain": 0.3,
+      "span": 1
      },
      {
       "date": "2026-12-20",
       "h": 13,
-      "temp": 3,
+      "temp": 4,
       "wind": 3,
       "sym": "lightrain",
       "rain": 0,
@@ -549,7 +540,7 @@
     ],
     "max": 4,
     "min": 3,
-    "rain": 4.1,
+    "rain": 5.1,
     "sym": "lightrain"
    },
    {
@@ -2035,7 +2026,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.206Z",
+   "ratingsAt": "2026-12-18T06:34:35.737Z",
+   "imdbId": "tt31378509",
    "city": "Oslo"
   },
   {
@@ -3304,7 +3296,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.277Z",
+   "ratingsAt": "2026-12-18T06:34:35.806Z",
+   "imdbId": "tt21357150",
    "city": "Oslo"
   },
   {
@@ -4068,7 +4061,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.142Z",
+   "ratingsAt": "2026-12-18T06:34:35.858Z",
+   "imdbId": "tt41475646",
    "city": "Oslo"
   },
   {
@@ -4294,7 +4288,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.338Z",
+   "ratingsAt": "2026-12-18T06:34:35.913Z",
+   "imdbId": "tt37187878",
    "city": "Oslo"
   },
   {
@@ -4449,7 +4444,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.401Z",
+   "ratingsAt": "2026-12-18T06:34:35.993Z",
+   "imdbId": "tt38886307",
    "city": "Oslo"
   },
   {
@@ -5029,7 +5025,7 @@
    "origChecked": true,
    "orig": "Astérix: Le Royaume de Nubie",
    "year": "",
-   "ratingsAt": "2026-12-17T02:24:30.669Z",
+   "ratingsAt": "2026-12-18T06:34:36.262Z",
    "city": "Oslo"
   },
   {
@@ -5160,7 +5156,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.730Z",
+   "ratingsAt": "2026-12-18T06:34:36.314Z",
+   "imdbId": "tt26735127",
    "city": "Oslo"
   },
   {
@@ -5442,9 +5439,10 @@
    "origChecked": true,
    "orig": "Ebenezer",
    "year": "",
-   "rt": "",
-   "imdb": "5.6",
-   "ratingsAt": "2026-12-17T02:24:30.790Z",
+   "rt": "55%",
+   "imdb": "7.2",
+   "ratingsAt": "2026-12-18T06:34:36.361Z",
+   "imdbId": "tt38773219",
    "city": "Oslo"
   },
   {
@@ -6116,7 +6114,8 @@
    "year": "",
    "rt": "93%",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:30.858Z",
+   "ratingsAt": "2026-12-18T06:34:36.412Z",
+   "imdbId": "tt15799564",
    "city": "Oslo"
   },
   {
@@ -6367,7 +6366,8 @@
    "year": "",
    "rt": "",
    "imdb": "7.6",
-   "ratingsAt": "2026-12-17T02:24:30.921Z",
+   "ratingsAt": "2026-12-18T06:34:36.462Z",
+   "imdbId": "tt6041174",
    "city": "Oslo"
   },
   {
@@ -6479,7 +6479,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:31.218Z",
+   "ratingsAt": "2026-12-18T06:34:36.513Z",
+   "imdbId": "tt32557122",
    "city": "Oslo"
   },
   {
@@ -6620,7 +6621,7 @@
    "origChecked": true,
    "orig": "Mysteriepakken",
    "year": "",
-   "ratingsAt": "2026-12-17T02:24:31.144Z",
+   "ratingsAt": "2026-12-18T06:34:36.747Z",
    "city": "Oslo"
   },
   {
@@ -6710,7 +6711,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:31.283Z",
+   "ratingsAt": "2026-12-18T06:34:36.819Z",
+   "imdbId": "tt39453840",
    "city": "Oslo"
   },
   {
@@ -6900,7 +6902,8 @@
    "year": "",
    "rt": "88%",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:31.481Z",
+   "ratingsAt": "2026-12-18T06:34:36.868Z",
+   "imdbId": "tt11995650",
    "city": "Oslo"
   },
   {
@@ -7158,7 +7161,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:31.541Z",
+   "ratingsAt": "2026-12-18T06:34:36.920Z",
+   "imdbId": "tt22148456",
    "city": "Oslo"
   },
   {
@@ -7314,7 +7318,8 @@
    "year": "",
    "rt": "",
    "imdb": "6.5",
-   "ratingsAt": "2026-12-17T02:24:31.350Z",
+   "ratingsAt": "2026-12-18T06:34:36.976Z",
+   "imdbId": "tt0011440",
    "city": "Oslo"
   },
   {
@@ -7435,7 +7440,8 @@
    "year": "",
    "rt": "38%",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:31.633Z",
+   "ratingsAt": "2026-12-18T06:34:37.046Z",
+   "imdbId": "tt34966140",
    "city": "Oslo"
   },
   {
@@ -7662,7 +7668,7 @@
    "origChecked": true,
    "orig": "Stargate - en julefortelling",
    "year": "",
-   "ratingsAt": "2026-12-17T02:24:31.943Z",
+   "ratingsAt": "2026-12-18T06:34:37.273Z",
    "city": "Oslo"
   },
   {
@@ -7718,7 +7724,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:31.999Z",
+   "ratingsAt": "2026-12-18T06:34:37.324Z",
+   "imdbId": "tt32888226",
    "city": "Oslo"
   },
   {
@@ -7791,7 +7798,8 @@
    "year": "",
    "rt": "",
    "imdb": "4.9",
-   "ratingsAt": "2026-12-17T02:24:32.057Z",
+   "ratingsAt": "2026-12-18T06:34:37.383Z",
+   "imdbId": "tt10284944",
    "city": "Oslo"
   },
   {
@@ -7881,7 +7889,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:32.120Z",
+   "ratingsAt": "2026-12-18T06:34:37.457Z",
+   "imdbId": "tt32429174",
    "city": "Oslo"
   },
   {
@@ -8107,7 +8116,7 @@
    "origChecked": true,
    "orig": "Le chant des forêts",
    "year": "",
-   "ratingsAt": "2026-12-17T02:24:32.350Z",
+   "ratingsAt": "2026-12-18T06:34:37.656Z",
    "city": "Oslo"
   },
   {
@@ -8146,7 +8155,7 @@
    "origChecked": true,
    "orig": "Reisen til Julestjernen",
    "year": "",
-   "ratingsAt": "2026-12-17T02:24:32.576Z",
+   "ratingsAt": "2026-12-18T06:34:37.887Z",
    "city": "Oslo"
   },
   {
@@ -8216,7 +8225,8 @@
    "year": "",
    "rt": "",
    "imdb": "5.8",
-   "ratingsAt": "2026-12-17T02:24:32.646Z",
+   "ratingsAt": "2026-12-18T06:34:37.944Z",
+   "imdbId": "tt0073511",
    "city": "Oslo"
   },
   {
@@ -8247,7 +8257,7 @@
    "origChecked": true,
    "orig": "Suser avgårde",
    "year": "",
-   "ratingsAt": "2026-12-17T02:24:32.890Z",
+   "ratingsAt": "2026-12-18T06:34:38.160Z",
    "city": "Oslo"
   },
   {
@@ -8358,7 +8368,7 @@
    "origChecked": true,
    "orig": "Ramayana: Rise of a Legend",
    "year": "",
-   "ratingsAt": "2026-12-17T02:24:33.121Z",
+   "ratingsAt": "2026-12-18T06:34:38.376Z",
    "city": "Oslo"
   },
   {
@@ -8400,7 +8410,8 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-17T02:24:33.185Z",
+   "ratingsAt": "2026-12-18T06:34:38.428Z",
+   "imdbId": "tt37539458",
    "city": "Oslo"
   }
  ],
@@ -12013,46 +12024,10 @@
   "place": "Grünerløkka Rode 5",
   "hours": [
    {
-    "date": "2026-12-17",
-    "h": 19,
-    "aqi": 1.7,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 20,
-    "aqi": 1.6,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 21,
-    "aqi": 1.6,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 22,
-    "aqi": 1.5,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-17",
-    "h": 23,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-18",
-    "h": 0,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
     "date": "2026-12-18",
     "h": 1,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-18",
@@ -12069,26 +12044,26 @@
    {
     "date": "2026-12-18",
     "h": 4,
-    "aqi": 1.4,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 5,
-    "aqi": 1.4,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 6,
-    "aqi": 1.4,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 7,
-    "aqi": 1.3,
-    "main": "ozon"
+    "aqi": 1.5,
+    "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-18",
@@ -12105,31 +12080,31 @@
    {
     "date": "2026-12-18",
     "h": 10,
-    "aqi": 1.7,
-    "main": "NO₂ (eksos)"
+    "aqi": 1.4,
+    "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 11,
-    "aqi": 1.4,
-    "main": "NO₂ (eksos)"
+    "aqi": 1.5,
+    "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 12,
-    "aqi": 1.5,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 13,
-    "aqi": 1.5,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
     "date": "2026-12-18",
     "h": 14,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
@@ -12141,7 +12116,7 @@
    {
     "date": "2026-12-18",
     "h": 16,
-    "aqi": 1.4,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
@@ -12292,43 +12267,43 @@
     "date": "2026-12-19",
     "h": 17,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 18,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 19,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 20,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 21,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 22,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-19",
     "h": 23,
     "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-20",
@@ -12343,10 +12318,40 @@
     "main": "ozon"
    },
    {
-    "date": "2026-12-18",
-    "h": 0,
-    "aqi": 1.7,
-    "main": "NO₂ (eksos)"
+    "date": "2026-12-20",
+    "h": 2,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-20",
+    "h": 3,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-20",
+    "h": 4,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-20",
+    "h": 5,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-20",
+    "h": 6,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-20",
+    "h": 7,
+    "aqi": 1.4,
+    "main": "ozon"
    },
    {
     "date": "2026-12-19",
@@ -12395,7 +12400,7 @@
    "venue": "Latter",
    "url": "https://latter.no/forestillinger/julelatter-2026",
    "img": "https://latter.no/assets/_coverImage/2160x2160-21_2026-08-14-065423_hlsu.jpg",
-   "from": "2026-12-17",
+   "from": "2026-12-18",
    "to": "2026-12-19",
    "about": "Ledige plasser",
    "hint": "stand-up humor",
@@ -13282,7 +13287,7 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": 9,
-  "time": "2026-12-18T00:31:00.000Z"
+  "time": "2026-12-18T06:31:00.000Z"
  },
  "loppis": [
   {
@@ -20355,40 +20360,31 @@
  "prices": {
   "https://www.nationaltheatret.no/forestillinger/lykke-til-cathrine-frost": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://www.nationaltheatret.no/forestillinger/hold-kjeft-det-er-ibsen": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://www.nationaltheatret.no/forestillinger/en-julefortelling": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://www.nationaltheatret.no/forestillinger/affekt": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://www.nationaltheatret.no/forestillinger/hostsonaten": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://www.nationaltheatret.no/forestillinger/little-women": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://www.nationaltheatret.no/forestillinger/nationaltheatrets-julekonsert": {
    "p": [],
    "at": 1797022449129
-  },
-  "https://latter.no/forestillinger/julelatter-2026": {
-   "p": [
-    {
-     "l": "Fra",
-     "kr": 400
-    }
-   ],
-   "at": 1797383591375
   },
   "https://oslonye.no/forestillinger/drommen-om-en-hvit-jul/": {
    "p": [
@@ -20426,10 +20422,19 @@
   },
   "https://neuf.no/arrangementer/ferske-fjes-h26": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://latter.no/forestillinger/finn-tre-feil": {
    "p": [],
+   "at": 1797383591375
+  },
+  "https://latter.no/forestillinger/julelatter-2026": {
+   "p": [
+    {
+     "l": "Fra",
+     "kr": 400
+    }
+   ],
    "at": 1797383591375
   },
   "https://latter.no/forestillinger/stand-up-p%C3%A5-klubbscenen-3": {
@@ -20559,7 +20564,7 @@
   },
   "https://oslo.rotary.no/no/musikkurset-2026-2027": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://latter.no/forestillinger/vinkurs-med-ingvild-tennfjord": {
    "p": [
@@ -20937,7 +20942,7 @@
   },
   "https://cosmopolite.no/program/cosmopolite/2027/februar/henrik-farley-alle-folelsene": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46226/": {
    "p": [],
@@ -21228,7 +21233,7 @@
   },
   "https://cosmopolite.no/program/belleville/2027/april/silver-lining-bygones-releasekonsert": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52530/": {
    "p": [],
@@ -21288,7 +21293,7 @@
   },
   "https://cosmopolite.no/program/cosmopolite/2027/mai/kurt-elling": {
    "p": [],
-   "at": 1796959730750
+   "at": 1797575822457
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52642/": {
    "p": [],
