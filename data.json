@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-24T02:37:55.993Z",
- "errors": [],
+ "updated": "2026-12-24T10:21:21.047Z",
+ "errors": [
+  "slm: fant ingen oppføringer"
+ ],
  "weather": {
   "now": {
    "date": "2026-12-24",
-   "h": 3,
+   "h": 10,
    "temp": 5,
-   "wind": 2,
-   "sym": "rain",
-   "rain": 0.5,
+   "wind": 3,
+   "sym": "cloudy",
+   "rain": 0,
    "span": 1
   },
   "days": [
@@ -17,98 +19,35 @@
     "hours": [
      {
       "date": "2026-12-24",
-      "h": 3,
-      "temp": 5,
-      "wind": 2,
-      "sym": "rain",
-      "rain": 0.5,
-      "span": 1
-     },
-     {
-      "date": "2026-12-24",
-      "h": 4,
-      "temp": 5,
-      "wind": 3,
-      "sym": "rain",
-      "rain": 0.4,
-      "span": 1
-     },
-     {
-      "date": "2026-12-24",
-      "h": 5,
-      "temp": 5,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.4,
-      "span": 1
-     },
-     {
-      "date": "2026-12-24",
-      "h": 6,
-      "temp": 4,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.3,
-      "span": 1
-     },
-     {
-      "date": "2026-12-24",
-      "h": 7,
-      "temp": 4,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
-      "span": 1
-     },
-     {
-      "date": "2026-12-24",
-      "h": 8,
-      "temp": 4,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-24",
-      "h": 9,
-      "temp": 4,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
-      "span": 1
-     },
-     {
-      "date": "2026-12-24",
       "h": 10,
-      "temp": 4,
+      "temp": 5,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-24",
       "h": 11,
-      "temp": 4,
+      "temp": 5,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-24",
       "h": 12,
-      "temp": 4,
+      "temp": 5,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.1,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-24",
       "h": 13,
-      "temp": 4,
+      "temp": 5,
       "wind": 3,
       "sym": "cloudy",
       "rain": 0,
@@ -117,8 +56,8 @@
      {
       "date": "2026-12-24",
       "h": 14,
-      "temp": 4,
-      "wind": 2,
+      "temp": 5,
+      "wind": 3,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -126,8 +65,8 @@
      {
       "date": "2026-12-24",
       "h": 15,
-      "temp": 4,
-      "wind": 2,
+      "temp": 5,
+      "wind": 3,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -136,7 +75,7 @@
       "date": "2026-12-24",
       "h": 16,
       "temp": 4,
-      "wind": 2,
+      "wind": 3,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -163,7 +102,7 @@
       "date": "2026-12-24",
       "h": 19,
       "temp": 4,
-      "wind": 2,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -172,7 +111,7 @@
       "date": "2026-12-24",
       "h": 20,
       "temp": 4,
-      "wind": 1,
+      "wind": 2,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -181,7 +120,7 @@
       "date": "2026-12-24",
       "h": 21,
       "temp": 4,
-      "wind": 1,
+      "wind": 2,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -207,7 +146,7 @@
     ],
     "max": 5,
     "min": 4,
-    "rain": 2.6,
+    "rain": 0,
     "sym": "cloudy"
    },
    {
@@ -271,18 +210,18 @@
       "date": "2026-12-25",
       "h": 6,
       "temp": 4,
-      "wind": 2,
-      "sym": "fog",
-      "rain": 0,
+      "wind": 1,
+      "sym": "lightrain",
+      "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-25",
       "h": 7,
       "temp": 5,
-      "wind": 3,
-      "sym": "fog",
-      "rain": 0,
+      "wind": 2,
+      "sym": "lightrain",
+      "rain": 0.2,
       "span": 1
      },
      {
@@ -290,24 +229,24 @@
       "h": 8,
       "temp": 5,
       "wind": 3,
-      "sym": "fog",
-      "rain": 0,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      },
      {
       "date": "2026-12-25",
       "h": 9,
       "temp": 5,
-      "wind": 3,
-      "sym": "fog",
-      "rain": 0,
+      "wind": 2,
+      "sym": "lightrain",
+      "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-25",
       "h": 10,
-      "temp": 6,
-      "wind": 3,
+      "temp": 5,
+      "wind": 2,
       "sym": "lightrain",
       "rain": 0.1,
       "span": 1
@@ -318,57 +257,12 @@
       "temp": 6,
       "wind": 3,
       "sym": "lightrain",
-      "rain": 0.3,
+      "rain": 0.1,
       "span": 1
      },
      {
       "date": "2026-12-25",
       "h": 12,
-      "temp": 6,
-      "wind": 2,
-      "sym": "rain",
-      "rain": 0.4,
-      "span": 1
-     },
-     {
-      "date": "2026-12-25",
-      "h": 13,
-      "temp": 6,
-      "wind": 2,
-      "sym": "rain",
-      "rain": 0.5,
-      "span": 1
-     },
-     {
-      "date": "2026-12-25",
-      "h": 14,
-      "temp": 6,
-      "wind": 2,
-      "sym": "rain",
-      "rain": 0.7,
-      "span": 1
-     },
-     {
-      "date": "2026-12-25",
-      "h": 15,
-      "temp": 7,
-      "wind": 2,
-      "sym": "heavyrain",
-      "rain": 1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-25",
-      "h": 16,
-      "temp": 6,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.3,
-      "span": 1
-     },
-     {
-      "date": "2026-12-25",
-      "h": 17,
       "temp": 6,
       "wind": 2,
       "sym": "fog",
@@ -377,9 +271,54 @@
      },
      {
       "date": "2026-12-25",
-      "h": 18,
-      "temp": 7,
+      "h": 13,
+      "temp": 6,
       "wind": 2,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-25",
+      "h": 14,
+      "temp": 6,
+      "wind": 1,
+      "sym": "lightrain",
+      "rain": 0.2,
+      "span": 1
+     },
+     {
+      "date": "2026-12-25",
+      "h": 15,
+      "temp": 6,
+      "wind": 1,
+      "sym": "rain",
+      "rain": 0.4,
+      "span": 1
+     },
+     {
+      "date": "2026-12-25",
+      "h": 16,
+      "temp": 6,
+      "wind": 1,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-25",
+      "h": 17,
+      "temp": 6,
+      "wind": 1,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-25",
+      "h": 18,
+      "temp": 6,
+      "wind": 1,
       "sym": "fog",
       "rain": 0,
       "span": 1
@@ -388,7 +327,7 @@
       "date": "2026-12-25",
       "h": 19,
       "temp": 6,
-      "wind": 2,
+      "wind": 1,
       "sym": "fog",
       "rain": 0,
       "span": 1
@@ -430,10 +369,10 @@
       "span": 1
      }
     ],
-    "max": 7,
+    "max": 6,
     "min": 4,
-    "rain": 3.3,
-    "sym": "rain"
+    "rain": 1.9,
+    "sym": "fog"
    },
    {
     "date": "2026-12-26",
@@ -469,7 +408,7 @@
       "date": "2026-12-26",
       "h": 3,
       "temp": 6,
-      "wind": 1,
+      "wind": 2,
       "sym": "fog",
       "rain": 0,
       "span": 1
@@ -478,7 +417,7 @@
       "date": "2026-12-26",
       "h": 4,
       "temp": 6,
-      "wind": 2,
+      "wind": 1,
       "sym": "fog",
       "rain": 0,
       "span": 1
@@ -487,7 +426,7 @@
       "date": "2026-12-26",
       "h": 5,
       "temp": 6,
-      "wind": 2,
+      "wind": 1,
       "sym": "fog",
       "rain": 0,
       "span": 1
@@ -496,7 +435,7 @@
       "date": "2026-12-26",
       "h": 6,
       "temp": 6,
-      "wind": 2,
+      "wind": 1,
       "sym": "fog",
       "rain": 0,
       "span": 1
@@ -505,34 +444,124 @@
       "date": "2026-12-26",
       "h": 7,
       "temp": 6,
-      "wind": 2,
+      "wind": 1,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 8,
+      "temp": 7,
+      "wind": 1,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 9,
+      "temp": 7,
+      "wind": 1,
       "sym": "lightrain",
-      "rain": 1.6,
-      "span": 6
+      "rain": 0.1,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 10,
+      "temp": 7,
+      "wind": 2,
+      "sym": "heavyrain",
+      "rain": 1.3,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 11,
+      "temp": 7,
+      "wind": 3,
+      "sym": "lightrain",
+      "rain": 0.1,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 12,
+      "temp": 7,
+      "wind": 6,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
      },
      {
       "date": "2026-12-26",
       "h": 13,
       "temp": 8,
-      "wind": 6,
-      "sym": "cloudy",
+      "wind": 7,
+      "sym": "fog",
       "rain": 0,
-      "span": 6
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 14,
+      "temp": 8,
+      "wind": 6,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 15,
+      "temp": 8,
+      "wind": 6,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 16,
+      "temp": 8,
+      "wind": 6,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 17,
+      "temp": 8,
+      "wind": 6,
+      "sym": "fog",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-26",
+      "h": 18,
+      "temp": 8,
+      "wind": 5,
+      "sym": "lightrain",
+      "rain": 0.1,
+      "span": 1
      },
      {
       "date": "2026-12-26",
       "h": 19,
       "temp": 8,
       "wind": 5,
-      "sym": "lightrain",
-      "rain": 1.7,
+      "sym": "rain",
+      "rain": 2.4,
       "span": 6
      }
     ],
     "max": 8,
     "min": 6,
-    "rain": 3.3,
-    "sym": "cloudy"
+    "rain": 4,
+    "sym": "fog"
    },
    {
     "date": "2026-12-27",
@@ -540,7 +569,7 @@
      {
       "date": "2026-12-27",
       "h": 1,
-      "temp": 6,
+      "temp": 7,
       "wind": 3,
       "sym": "cloudy",
       "rain": 0,
@@ -558,7 +587,7 @@
      {
       "date": "2026-12-27",
       "h": 13,
-      "temp": 4,
+      "temp": 3,
       "wind": 3,
       "sym": "cloudy",
       "rain": 0,
@@ -568,13 +597,13 @@
       "date": "2026-12-27",
       "h": 19,
       "temp": 5,
-      "wind": 5,
+      "wind": 6,
       "sym": "cloudy",
       "rain": 0,
       "span": 6
      }
     ],
-    "max": 6,
+    "max": 7,
     "min": 3,
     "rain": 0,
     "sym": "cloudy"
@@ -585,7 +614,7 @@
      {
       "date": "2026-12-28",
       "h": 1,
-      "temp": 4,
+      "temp": 5,
       "wind": 4,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -603,7 +632,7 @@
      {
       "date": "2026-12-28",
       "h": 13,
-      "temp": 6,
+      "temp": 5,
       "wind": 4,
       "sym": "partlycloudy_day",
       "rain": 0,
@@ -619,7 +648,7 @@
       "span": 6
      }
     ],
-    "max": 6,
+    "max": 5,
     "min": 4,
     "rain": 0,
     "sym": "partlycloudy_day"
@@ -630,8 +659,8 @@
      {
       "date": "2026-12-29",
       "h": 1,
-      "temp": 3,
-      "wind": 3,
+      "temp": 4,
+      "wind": 4,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 6
@@ -649,8 +678,8 @@
       "date": "2026-12-29",
       "h": 13,
       "temp": 4,
-      "wind": 3,
-      "sym": "fair_day",
+      "wind": 4,
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 6
      },
@@ -659,7 +688,7 @@
       "h": 19,
       "temp": 3,
       "wind": 3,
-      "sym": "fair_night",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 6
      }
@@ -667,7 +696,7 @@
     "max": 4,
     "min": 3,
     "rain": 0,
-    "sym": "fair_day"
+    "sym": "partlycloudy_day"
    },
    {
     "date": "2026-12-30",
@@ -684,9 +713,9 @@
      {
       "date": "2026-12-30",
       "h": 7,
-      "temp": 1,
+      "temp": 2,
       "wind": 2,
-      "sym": "partlycloudy_day",
+      "sym": "cloudy",
       "rain": 0,
       "span": 6
      },
@@ -695,7 +724,7 @@
       "h": 13,
       "temp": 2,
       "wind": 2,
-      "sym": "partlycloudy_day",
+      "sym": "cloudy",
       "rain": 0,
       "span": 6
      },
@@ -712,7 +741,7 @@
     "max": 2,
     "min": 1,
     "rain": 0,
-    "sym": "partlycloudy_day"
+    "sym": "cloudy"
    }
   ]
  },
@@ -1578,7 +1607,6 @@
    "rt": "88%",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:10.482Z",
-   "imdbId": "tt11995650",
    "city": "Oslo"
   },
   {
@@ -2041,7 +2069,6 @@
    "rt": "",
    "imdb": "7.9",
    "ratingsAt": "2026-12-24T02:38:10.536Z",
-   "imdbId": "tt31378509",
    "city": "Oslo"
   },
   {
@@ -2822,7 +2849,6 @@
    "rt": "",
    "imdb": "6.9",
    "ratingsAt": "2026-12-24T02:38:10.597Z",
-   "imdbId": "tt21357150",
    "city": "Oslo"
   },
   {
@@ -3299,7 +3325,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:10.659Z",
-   "imdbId": "tt38886307",
    "city": "Oslo"
   },
   {
@@ -4094,7 +4119,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:10.710Z",
-   "imdbId": "tt37187878",
    "city": "Oslo"
   },
   {
@@ -4528,7 +4552,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:10.765Z",
-   "imdbId": "tt32557122",
    "city": "Oslo"
   },
   {
@@ -5133,7 +5156,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:10.815Z",
-   "imdbId": "tt26735127",
    "city": "Oslo"
   },
   {
@@ -5562,7 +5584,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:10.865Z",
-   "imdbId": "tt41475646",
    "city": "Oslo"
   },
   {
@@ -6203,195 +6224,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:10.919Z",
-   "imdbId": "tt32888226",
-   "city": "Oslo"
-  },
-  {
-   "title": "Velkommen til familien",
-   "url": "https://www.nfkino.no/film/velkommen-til-familien",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002109-1000036116.jpg?itok=9Xyi5YXg",
-   "genres": [
-    "Drama",
-    "Komedie"
-   ],
-   "len": "1 time 35 min",
-   "age": "9 år",
-   "cinemas": [
-    "Gimle",
-    "Klingenberg",
-    "Saga"
-   ],
-   "shows": [
-    {
-     "d": "2026-12-25",
-     "t": "14:45",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/4a393e86-87ff-44c7-8345-084e7f38564b"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "17:30",
-     "c": "Klingenberg",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/0f632ab7-44ee-471c-b7af-01dba91c71f3"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "18:15",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/69ee3b44-0d8e-467f-9e75-bc26778f0adb"
-    },
-    {
-     "d": "2026-12-26",
-     "t": "14:45",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/de13108e-7296-4700-bc58-bfa4fa83a6e6"
-    },
-    {
-     "d": "2026-12-26",
-     "t": "17:30",
-     "c": "Klingenberg",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/585149b4-56d8-4d12-96cd-68ce564ae433"
-    },
-    {
-     "d": "2026-12-26",
-     "t": "18:15",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/379f5411-2804-4b39-9026-6547fac06a0a"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "14:45",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/46493496-de3a-449c-b652-0b5fac14b4a8"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "17:30",
-     "c": "Klingenberg",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/7e3d72c5-40f0-4d16-b299-9500b40a2ea8"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "18:15",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/2e42957a-0829-4d8c-bc44-e80a36367016"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "14:45",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/47cc4be8-fd16-48f0-ab17-7d283bcf7d72"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "17:30",
-     "c": "Klingenberg",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/cb147f0e-9bf3-4dcb-a63e-ed18356f6383"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "18:15",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/a2a01bed-5873-4a79-9944-cb404f0419a4"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "19:45",
-     "c": "Gimle",
-     "r": "1",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2581/d560c7b6-0ad5-450e-b455-e38bfb46bd52"
-    },
-    {
-     "d": "2026-12-29",
-     "t": "14:45",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/76550775-c62a-4802-8c50-b920debfd121"
-    },
-    {
-     "d": "2026-12-29",
-     "t": "17:30",
-     "c": "Klingenberg",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/4832fdeb-2a6b-4c4a-bfa7-ff9cdb5183a5"
-    },
-    {
-     "d": "2026-12-29",
-     "t": "18:15",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/88ca4895-6f12-4439-9530-86ca9624dbdf"
-    },
-    {
-     "d": "2026-12-30",
-     "t": "14:45",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/dd09987c-1366-49c2-aed2-00365af50c06"
-    },
-    {
-     "d": "2026-12-30",
-     "t": "17:30",
-     "c": "Klingenberg",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/5eb6405b-a2ec-4275-8eb0-2dfa6fb503eb"
-    },
-    {
-     "d": "2026-12-30",
-     "t": "18:15",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/e510440d-8df3-4abf-aeed-532e06d23a03"
-    },
-    {
-     "d": "2026-12-31",
-     "t": "10:40",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/112b0460-7e66-471b-b433-2ec73eb67528"
-    }
-   ],
-   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002109-1000034940.mp4",
-   "trailerChecked": true,
-   "origChecked": true,
-   "orig": "Small talk",
-   "year": "",
-   "rt": "",
-   "imdb": "7.6",
-   "ratingsAt": "2026-12-24T02:38:10.989Z",
-   "imdbId": "tt6041174",
    "city": "Oslo"
   },
   {
@@ -6828,7 +6660,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:11.263Z",
-   "imdbId": "tt39453840",
    "city": "Oslo"
   },
   {
@@ -6959,6 +6790,193 @@
    "orig": "Dar-E-Nijaat - The Movie",
    "year": "",
    "ratingsAt": "2026-12-24T02:38:11.463Z",
+   "city": "Oslo"
+  },
+  {
+   "title": "Velkommen til familien",
+   "url": "https://www.nfkino.no/film/velkommen-til-familien",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002109-1000036116.jpg?itok=9Xyi5YXg",
+   "genres": [
+    "Drama",
+    "Komedie"
+   ],
+   "len": "1 time 35 min",
+   "age": "9 år",
+   "cinemas": [
+    "Gimle",
+    "Klingenberg",
+    "Saga"
+   ],
+   "shows": [
+    {
+     "d": "2026-12-25",
+     "t": "14:45",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/4a393e86-87ff-44c7-8345-084e7f38564b"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "17:30",
+     "c": "Klingenberg",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/0f632ab7-44ee-471c-b7af-01dba91c71f3"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/69ee3b44-0d8e-467f-9e75-bc26778f0adb"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "14:45",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/de13108e-7296-4700-bc58-bfa4fa83a6e6"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "17:30",
+     "c": "Klingenberg",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/585149b4-56d8-4d12-96cd-68ce564ae433"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/379f5411-2804-4b39-9026-6547fac06a0a"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "14:45",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/46493496-de3a-449c-b652-0b5fac14b4a8"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "17:30",
+     "c": "Klingenberg",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/7e3d72c5-40f0-4d16-b299-9500b40a2ea8"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/2e42957a-0829-4d8c-bc44-e80a36367016"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "14:45",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/47cc4be8-fd16-48f0-ab17-7d283bcf7d72"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "17:30",
+     "c": "Klingenberg",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/cb147f0e-9bf3-4dcb-a63e-ed18356f6383"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/a2a01bed-5873-4a79-9944-cb404f0419a4"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "19:45",
+     "c": "Gimle",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2581/d560c7b6-0ad5-450e-b455-e38bfb46bd52"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "14:45",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/76550775-c62a-4802-8c50-b920debfd121"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "17:30",
+     "c": "Klingenberg",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/4832fdeb-2a6b-4c4a-bfa7-ff9cdb5183a5"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/88ca4895-6f12-4439-9530-86ca9624dbdf"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "14:45",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/dd09987c-1366-49c2-aed2-00365af50c06"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "17:30",
+     "c": "Klingenberg",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/5eb6405b-a2ec-4275-8eb0-2dfa6fb503eb"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/e510440d-8df3-4abf-aeed-532e06d23a03"
+    },
+    {
+     "d": "2026-12-31",
+     "t": "10:40",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/112b0460-7e66-471b-b433-2ec73eb67528"
+    }
+   ],
+   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002109-1000034940.mp4",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "Small talk",
+   "year": "",
+   "rt": "",
+   "imdb": "7.6",
+   "ratingsAt": "2026-12-24T02:38:10.989Z",
    "city": "Oslo"
   },
   {
@@ -7127,7 +7145,6 @@
    "rt": "38%",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:11.513Z",
-   "imdbId": "tt34966140",
    "city": "Oslo"
   },
   {
@@ -7266,7 +7283,6 @@
    "rt": "93%",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:11.568Z",
-   "imdbId": "tt15799564",
    "city": "Oslo"
   },
   {
@@ -7471,7 +7487,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:11.622Z",
-   "imdbId": "tt32429174",
    "city": "Oslo"
   },
   {
@@ -7553,7 +7568,6 @@
    "rt": "",
    "imdb": "6.5",
    "ratingsAt": "2026-12-24T02:38:11.673Z",
-   "imdbId": "tt0011440",
    "city": "Oslo"
   },
   {
@@ -7754,7 +7768,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:11.730Z",
-   "imdbId": "tt22148456",
    "city": "Oslo"
   },
   {
@@ -7952,7 +7965,6 @@
    "rt": "",
    "imdb": "",
    "ratingsAt": "2026-12-24T02:38:12.393Z",
-   "imdbId": "tt37539458",
    "city": "Oslo"
   }
  ],
@@ -10104,7 +10116,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "«FINN TRE FEIL»",
+   "title": "«FINN TRE FEIL» - med Pernille Sørensen, Live Nelvik og Kristine Riis",
    "venue": "Kilden",
    "url": "https://kilden.com/program/49038-finn-tre-feil/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F49038%2Fsquare.webp?version=+CvK67EBrgyJxYmvnN/vWg==",
@@ -10405,7 +10417,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Kort og klassisk: Skjebnesymfonien - med Kristiansand Symfoniorkester",
+   "title": "Kort og klassisk: Skjebnesymfonien",
    "venue": "Kilden",
    "url": "https://kilden.com/program/47216-kort-og-klassisk-skjebnesymfonien/",
    "img": "https://kilden.com/wp-content/uploads/2026/12/1080x1080-KK-Skjebnesymfonien-2-.jpg",
@@ -11426,42 +11438,6 @@
   "hours": [
    {
     "date": "2026-12-24",
-    "h": 1,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-24",
-    "h": 2,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-24",
-    "h": 3,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-24",
-    "h": 4,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-24",
-    "h": 5,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-24",
-    "h": 6,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-24",
     "h": 7,
     "aqi": 1.3,
     "main": "ozon"
@@ -11476,13 +11452,13 @@
     "date": "2026-12-24",
     "h": 9,
     "aqi": 1.2,
-    "main": "NO₂ (eksos)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-24",
     "h": 10,
     "aqi": 1.2,
-    "main": "NO₂ (eksos)"
+    "main": "ozon"
    },
    {
     "date": "2026-12-24",
@@ -11494,7 +11470,7 @@
     "date": "2026-12-24",
     "h": 12,
     "aqi": 1.2,
-    "main": "fint svevestøv (PM2,5)"
+    "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-24",
@@ -11505,13 +11481,13 @@
    {
     "date": "2026-12-24",
     "h": 14,
-    "aqi": 1.3,
+    "aqi": 1.2,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-24",
     "h": 15,
-    "aqi": 1.3,
+    "aqi": 1.2,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -11523,7 +11499,7 @@
    {
     "date": "2026-12-24",
     "h": 17,
-    "aqi": 1.4,
+    "aqi": 1.3,
     "main": "fint svevestøv (PM2,5)"
    },
    {
@@ -11535,230 +11511,266 @@
    {
     "date": "2026-12-24",
     "h": 19,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-24",
     "h": 20,
-    "aqi": 1.6,
+    "aqi": 1.5,
     "main": "fint svevestøv (PM2,5)"
    },
    {
     "date": "2026-12-24",
     "h": 21,
+    "aqi": 1.5,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-24",
+    "h": 22,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-24",
+    "h": 23,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 0,
+    "aqi": 1.6,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 1,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 2,
+    "aqi": 1.4,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 3,
+    "aqi": 1.2,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 4,
+    "aqi": 1.2,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 5,
+    "aqi": 1.2,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 6,
+    "aqi": 1.2,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 7,
+    "aqi": 1.2,
+    "main": "NO₂ (eksos)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 8,
+    "aqi": 1.2,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 9,
+    "aqi": 1.2,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 10,
+    "aqi": 1.2,
+    "main": "NO₂ (eksos)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 11,
+    "aqi": 1.3,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 12,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 13,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 14,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 15,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 16,
+    "aqi": 1.4,
+    "main": "NO₂ (eksos)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 17,
+    "aqi": 1.5,
+    "main": "NO₂ (eksos)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 18,
+    "aqi": 1.6,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 19,
+    "aqi": 1.6,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 20,
+    "aqi": 1.9,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 21,
+    "aqi": 2.3,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 22,
+    "aqi": 2.5,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 23,
+    "aqi": 2.6,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 0,
+    "aqi": 2.5,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 1,
+    "aqi": 2,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 2,
     "aqi": 1.7,
     "main": "fint svevestøv (PM2,5)"
    },
    {
-    "date": "2026-12-24",
-    "h": 22,
+    "date": "2026-12-26",
+    "h": 3,
     "aqi": 1.6,
     "main": "fint svevestøv (PM2,5)"
    },
    {
-    "date": "2026-12-24",
-    "h": 23,
+    "date": "2026-12-26",
+    "h": 4,
     "aqi": 1.5,
     "main": "fint svevestøv (PM2,5)"
    },
    {
-    "date": "2026-12-25",
-    "h": 0,
+    "date": "2026-12-26",
+    "h": 5,
     "aqi": 1.4,
     "main": "fint svevestøv (PM2,5)"
    },
    {
-    "date": "2026-12-25",
-    "h": 1,
-    "aqi": 1.5,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 2,
-    "aqi": 1.3,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 3,
-    "aqi": 1.3,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 4,
-    "aqi": 1.3,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 5,
-    "aqi": 1.2,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "h": 6,
-    "aqi": 1.2,
-    "main": "ozon"
+    "aqi": 1.3,
+    "main": "fint svevestøv (PM2,5)"
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "h": 7,
     "aqi": 1.3,
     "main": "ozon"
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "h": 8,
-    "aqi": 1.3,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "h": 9,
     "aqi": 1.4,
     "main": "ozon"
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "h": 10,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "h": 11,
     "aqi": 1.4,
     "main": "ozon"
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "h": 12,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 13,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 14,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 15,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 16,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 17,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 18,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 19,
-    "aqi": 1.3,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 20,
-    "aqi": 1.3,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 21,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 22,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 23,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 0,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 1,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 2,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 3,
-    "aqi": 1.3,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 4,
-    "aqi": 1.3,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 5,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 6,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 7,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 0,
     "aqi": 1.5,
     "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 13,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-25",
+    "h": 0,
+    "aqi": 1.9,
+    "main": "fint svevestøv (PM2,5)"
    }
   ]
  },
@@ -12670,7 +12682,7 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": 7,
-  "time": "2026-12-24T02:32:00.000Z"
+  "time": "2026-12-24T10:11:00.000Z"
  },
  "loppis": [
   {
@@ -20357,7 +20369,7 @@
   },
   "https://www.nationaltheatret.no/forestillinger/majestetsfornaermelse": {
    "p": [],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://cosmopolite.no/program/cosmopolite/2027/februar/candura": {
    "p": [],
@@ -20672,7 +20684,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52530/": {
    "p": [],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46762/": {
    "p": [],
@@ -20901,7 +20913,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52528/": {
    "p": [],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/51826/": {
    "p": [],
@@ -20929,7 +20941,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52759/": {
    "p": [],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52529/": {
    "p": [],
@@ -21049,7 +21061,7 @@
   },
   "https://oslonye.no/forestillinger/jeg-tror-jeg-elsker-deg-nora/": {
    "p": [],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://oslonye.no/forestillinger/dracula/": {
    "p": [
@@ -21080,7 +21092,7 @@
   },
   "https://www.operaen.no/forestillinger/lordagsdans-27/": {
    "p": [],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://www.operaen.no/forestillinger/operamysteriet-formidling/": {
    "p": [
@@ -21089,7 +21101,7 @@
      "kr": 100
     }
    ],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://www.operaen.no/forestillinger/ragnhild-hemsing-vetra-konsert/": {
    "p": [
@@ -21219,7 +21231,7 @@
      "kr": 150
     }
    ],
-   "at": 1797501070668
+   "at": 1798107807286
   },
   "https://www.operaen.no/forestillinger/staysman-i-operaen-konsert/": {
    "p": [
