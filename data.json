@@ -1,65 +1,20 @@
 {
- "updated": "2026-12-25T22:53:49.334Z",
+ "updated": "2026-12-26T02:59:22.224Z",
  "errors": [],
  "weather": {
   "now": {
-   "date": "2026-12-25",
-   "h": 23,
-   "temp": 6,
-   "wind": 1,
+   "date": "2026-12-26",
+   "h": 3,
+   "temp": 5,
+   "wind": 0,
    "sym": "fog",
    "rain": 0,
    "span": 1
   },
   "days": [
    {
-    "date": "2026-12-25",
-    "hours": [
-     {
-      "date": "2026-12-25",
-      "h": 23,
-      "temp": 6,
-      "wind": 1,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     }
-    ],
-    "max": 6,
-    "min": 6,
-    "rain": 0,
-    "sym": "fog"
-   },
-   {
     "date": "2026-12-26",
     "hours": [
-     {
-      "date": "2026-12-26",
-      "h": 0,
-      "temp": 5,
-      "wind": 1,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-26",
-      "h": 1,
-      "temp": 5,
-      "wind": 1,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-26",
-      "h": 2,
-      "temp": 5,
-      "wind": 0,
-      "sym": "fog",
-      "rain": 0,
-      "span": 1
-     },
      {
       "date": "2026-12-26",
       "h": 3,
@@ -117,7 +72,7 @@
      {
       "date": "2026-12-26",
       "h": 9,
-      "temp": 5,
+      "temp": 6,
       "wind": 1,
       "sym": "fog",
       "rain": 0,
@@ -136,16 +91,16 @@
       "date": "2026-12-26",
       "h": 11,
       "temp": 6,
-      "wind": 2,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "wind": 1,
+      "sym": "rain",
+      "rain": 0.4,
       "span": 1
      },
      {
       "date": "2026-12-26",
       "h": 12,
       "temp": 7,
-      "wind": 2,
+      "wind": 3,
       "sym": "heavyrain",
       "rain": 2,
       "span": 1
@@ -155,8 +110,8 @@
       "h": 13,
       "temp": 7,
       "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.3,
+      "sym": "rain",
+      "rain": 0.4,
       "span": 1
      },
      {
@@ -173,8 +128,8 @@
       "h": 15,
       "temp": 8,
       "wind": 7,
-      "sym": "lightrain",
-      "rain": 0.1,
+      "sym": "fog",
+      "rain": 0,
       "span": 1
      },
      {
@@ -252,8 +207,8 @@
     ],
     "max": 8,
     "min": 5,
-    "rain": 4.7,
-    "sym": "lightrain"
+    "rain": 4.9,
+    "sym": "rain"
    },
    {
     "date": "2026-12-27",
@@ -261,8 +216,8 @@
      {
       "date": "2026-12-27",
       "h": 0,
-      "temp": 7,
-      "wind": 7,
+      "temp": 8,
+      "wind": 6,
       "sym": "heavyrain",
       "rain": 1.2,
       "span": 1
@@ -307,7 +262,7 @@
       "date": "2026-12-27",
       "h": 5,
       "temp": 7,
-      "wind": 2,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -324,7 +279,7 @@
      {
       "date": "2026-12-27",
       "h": 7,
-      "temp": 5,
+      "temp": 6,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -333,7 +288,7 @@
      {
       "date": "2026-12-27",
       "h": 8,
-      "temp": 4,
+      "temp": 5,
       "wind": 2,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -379,7 +334,7 @@
       "date": "2026-12-27",
       "h": 13,
       "temp": 4,
-      "wind": 2,
+      "wind": 3,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -389,7 +344,7 @@
       "h": 14,
       "temp": 4,
       "wind": 2,
-      "sym": "clearsky_day",
+      "sym": "fair_day",
       "rain": 0,
       "span": 1
      },
@@ -398,7 +353,7 @@
       "h": 15,
       "temp": 3,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "fair_night",
       "rain": 0,
       "span": 1
      },
@@ -432,7 +387,7 @@
      {
       "date": "2026-12-27",
       "h": 19,
-      "temp": 3,
+      "temp": 2,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -461,8 +416,8 @@
       "h": 22,
       "temp": 3,
       "wind": 1,
-      "sym": "partlycloudy_night",
-      "rain": 0,
+      "sym": "lightrainshowers_night",
+      "rain": 0.2,
       "span": 1
      },
      {
@@ -470,14 +425,14 @@
       "h": 23,
       "temp": 3,
       "wind": 1,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      }
     ],
-    "max": 7,
-    "min": 3,
-    "rain": 4.3,
+    "max": 8,
+    "min": 2,
+    "rain": 5,
     "sym": "clearsky_day"
    },
    {
@@ -486,7 +441,7 @@
      {
       "date": "2026-12-28",
       "h": 0,
-      "temp": 3,
+      "temp": 4,
       "wind": 1,
       "sym": "lightrain",
       "rain": 0.2,
@@ -497,8 +452,8 @@
       "h": 1,
       "temp": 4,
       "wind": 1,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "rain",
+      "rain": 0.6,
       "span": 1
      },
      {
@@ -506,14 +461,14 @@
       "h": 2,
       "temp": 4,
       "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "rain",
+      "rain": 0.5,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 3,
-      "temp": 3,
+      "temp": 4,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -531,8 +486,8 @@
      {
       "date": "2026-12-28",
       "h": 5,
-      "temp": 3,
-      "wind": 1,
+      "temp": 4,
+      "wind": 2,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -540,7 +495,7 @@
      {
       "date": "2026-12-28",
       "h": 6,
-      "temp": 3,
+      "temp": 4,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -576,7 +531,7 @@
     ],
     "max": 4,
     "min": 3,
-    "rain": 0.2,
+    "rain": 1.3,
     "sym": "partlycloudy_day"
    },
    {
@@ -712,6 +667,51 @@
     "max": 2,
     "min": 1,
     "rain": 3.9,
+    "sym": "cloudy"
+   },
+   {
+    "date": "2027-01-01",
+    "hours": [
+     {
+      "date": "2027-01-01",
+      "h": 1,
+      "temp": 1,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-01",
+      "h": 7,
+      "temp": 0,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-01",
+      "h": 13,
+      "temp": 0,
+      "wind": 1,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-01",
+      "h": 19,
+      "temp": -1,
+      "wind": 1,
+      "sym": "partlycloudy_night",
+      "rain": 0,
+      "span": 6
+     }
+    ],
+    "max": 1,
+    "min": -1,
+    "rain": 0,
     "sym": "cloudy"
    }
   ]
@@ -1045,7 +1045,7 @@
  "films": [
   {
    "title": "Wicker",
-   "url": "https://www.nfkino.no/film/wicker?city=oslo",
+   "url": "https://www.nfkino.no/film/wicker",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001524-1000038108.png?itok=Om7Xwanw",
    "genres": [
     "Komedie",
@@ -1131,14 +1131,6 @@
      "r": "3",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/f57552ab-755e-4291-8c40-a90fe6cc67c8"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "20:45",
-     "c": "Vika",
-     "r": "4",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2612/033cb403-7755-4ca7-b567-4db918857e00"
     },
     {
      "d": "2026-12-28",
@@ -1275,6 +1267,30 @@
      "r": "3",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/665a0737-d2ac-44d0-b4bb-4ae015b68a71"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:20",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/4cb93ccb-d820-4508-9165-0f73347fb29b"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/b7643e27-8cdb-4860-8491-a65bce2c960f"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/32bccff5-9af8-4ef4-bb43-aeebf262f37e"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001524-1000030841.mp4",
@@ -1285,12 +1301,12 @@
    "rt": "94%",
    "imdb": "7.4",
    "imdbId": "tt29611136",
-   "ratingsAt": "2026-12-25T22:54:20.577Z",
+   "ratingsAt": "2026-12-26T03:00:02.018Z",
    "city": "Oslo"
   },
   {
    "title": "I Play Rocky",
-   "url": "https://www.nfkino.no/film/i-play-rocky?city=oslo",
+   "url": "https://www.nfkino.no/film/i-play-rocky",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-12/gmnt-ba36778afb-176680-vst-6b1277a37977e.jpeg?itok=wBjjtkez",
    "genres": [
     "Drama",
@@ -1329,14 +1345,6 @@
      "r": "4",
      "v": "Eng. tale, Norsk tekst, Kinoklubb",
      "u": "https://www.nfkino.no/screening/2439/1747936e-2661-4380-9915-ea082e1cfc4f"
-    },
-    {
-     "d": "2026-12-26",
-     "t": "20:30",
-     "c": "Vika",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst, Kinoklubb",
-     "u": "https://www.nfkino.no/screening/2612/fb468263-d899-4d29-8e88-da780b79ecf0"
     },
     {
      "d": "2026-12-26",
@@ -1537,6 +1545,30 @@
      "r": "4",
      "v": "Eng. tale, Norsk tekst, Kinoklubb",
      "u": "https://www.nfkino.no/screening/1001/4601b9da-f285-4db7-ab0e-3c4ffbe4b6a6"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst, Kinoklubb",
+     "u": "https://www.nfkino.no/screening/2439/f54a75ad-87f5-410f-baf8-35497c890f3d"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst, Kinoklubb",
+     "u": "https://www.nfkino.no/screening/2590/5cb3b587-c731-48d1-847d-7b05dfaf4db3"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:30",
+     "c": "Saga",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst, Kinoklubb",
+     "u": "https://www.nfkino.no/screening/1001/1d1275c0-b0e5-470a-afee-40d1fce1a775"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100003125-1000034816.mp4",
@@ -1547,12 +1579,12 @@
    "rt": "88%",
    "imdb": "",
    "imdbId": "tt11995650",
-   "ratingsAt": "2026-12-25T22:54:20.629Z",
+   "ratingsAt": "2026-12-26T03:00:02.070Z",
    "city": "Oslo"
   },
   {
    "title": "Dune: Part Three",
-   "url": "https://www.nfkino.no/film/dune-part-three?city=oslo",
+   "url": "https://www.nfkino.no/film/dune-part-three",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001531-1000035135.jpg?itok=WNywGZF9",
    "genres": [
     "Drama",
@@ -1960,6 +1992,38 @@
      "r": "1",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/f7e3943d-3926-4d19-9644-a5aecdab7eb2"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:20",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/2a5bb1c4-e2c6-4e67-8f80-45c46292d491"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:00",
+     "c": "Symra",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/260a7049-aaf4-43d0-98b9-38019c486492"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:20",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/bd377a4a-7665-4076-ab05-056265352313"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/9122dd94-dbcc-469c-97f6-2582e7692e97"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001531-1000035137.mp4",
@@ -1970,12 +2034,12 @@
    "rt": "",
    "imdb": "7.9",
    "imdbId": "tt31378509",
-   "ratingsAt": "2026-12-25T22:54:20.675Z",
+   "ratingsAt": "2026-12-26T03:00:02.123Z",
    "city": "Oslo"
   },
   {
    "title": "Avengers: Doomsday",
-   "url": "https://www.nfkino.no/film/avengers-doomsday?city=oslo",
+   "url": "https://www.nfkino.no/film/avengers-doomsday",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-410318-1000036870.jpg?itok=Qfml22qw",
    "genres": [
     "Action"
@@ -2701,6 +2765,86 @@
      "r": "2",
      "v": "Norsk tekst",
      "u": "https://www.nfkino.no/screening/1002/3f3b361c-351f-4718-8c5d-fc457b62e5b1"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:00",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/ef21afa1-f7a6-4e0c-8899-9d1399fe43ff"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:00",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/05a4e6fb-1f6d-4b30-b144-7e08008f8020"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "16:45",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/76a2fed1-992a-4da9-9983-e0b59a882382"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "16:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/e19b321b-7416-44c6-90af-81f5c5473f58"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/5e9d9a83-4db6-44a1-a90e-147f06799d93"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:00",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst, Infinity Vision",
+     "u": "https://www.nfkino.no/screening/2439/00378d5b-5689-42fb-a6dc-c6aba3c5e9a2"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:15",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/56329273-826a-45a6-b81b-292217eb5b6e"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/775c9f69-e654-4de5-8f0a-fcbce3a73d3d"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:30",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/08c4b780-66e5-4733-ae4c-d463af32e2e2"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/d28a3d1f-ed47-431a-a2a7-0b40d42cf6c9"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-410318-1000036576.mp4",
@@ -2711,12 +2855,12 @@
    "rt": "",
    "imdb": "6.9",
    "imdbId": "tt21357150",
-   "ratingsAt": "2026-12-25T22:54:20.717Z",
+   "ratingsAt": "2026-12-26T03:00:02.175Z",
    "city": "Oslo"
   },
   {
    "title": "ViQueens",
-   "url": "https://www.nfkino.no/film/viqueens?city=oslo",
+   "url": "https://www.nfkino.no/film/viqueens",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000158-1000038170.jpg?itok=cGpw_Hh7",
    "genres": [
     "Familiefilm"
@@ -2948,14 +3092,6 @@
      "u": "https://www.nfkino.no/screening/2590/fc695349-bf4f-4a7c-af56-a26325a98865"
     },
     {
-     "d": "2026-12-29",
-     "t": "18:30",
-     "c": "Saga",
-     "r": "6",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1001/dae8238d-f021-448a-90b5-c6efeb2245c2"
-    },
-    {
      "d": "2026-12-30",
      "t": "12:00",
      "c": "Colosseum",
@@ -3154,6 +3290,78 @@
      "r": "6",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/60ae91ce-9f7d-47bb-add7-a1dc99541cad"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2439/9b4a2caa-e6ce-4e10-aa91-8d61814f6000"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "12:20",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/743a99be-2560-46d3-84c3-2572c458f049"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "13:10",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2590/6722d071-c011-49af-b996-738adc5b3828"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "13:45",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/c6fe0822-17ea-4dcc-a959-02d76069bb99"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:30",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2439/1fb763b2-02bd-409c-95a1-e33cfd9466b9"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:45",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/63c5486f-3295-4d3c-b826-819ca93c9207"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "15:20",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2590/90a18b57-b92a-47ee-8a38-f9b9b5d11156"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:40",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/e556a79b-ad45-4419-bfb6-c2735bddfc9a"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "18:20",
+     "c": "Saga",
+     "r": "6",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/9902b5b4-2e4a-438f-bfc6-c7b223effac7"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000158-1000038174.mp4",
@@ -3164,12 +3372,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt38886307",
-   "ratingsAt": "2026-12-25T22:54:20.763Z",
+   "ratingsAt": "2026-12-26T03:00:02.228Z",
    "city": "Oslo"
   },
   {
    "title": "Bukkene Bruse drar til Syden",
-   "url": "https://www.nfkino.no/film/bukkene-bruse-drar-til-syden?city=oslo",
+   "url": "https://www.nfkino.no/film/bukkene-bruse-drar-til-syden",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1154739-1000038063.jpg?itok=rbdVUxY3",
    "genres": [],
    "len": "1 time 14 min",
@@ -3941,6 +4149,102 @@
      "r": "3",
      "v": "Norsk tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/1002/f6ebe726-dc14-4982-afe4-dd1d8d801bd2"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "10:15",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/1abf22b9-3b24-48d3-b2ff-b9c7713d2f58"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:00",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/18b66e23-30ad-45ce-a37b-371e4db42761"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/695880ba-8b47-4ed8-8633-4e8c7f861727"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "12:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/0722950e-c211-4ddb-89a0-66c01a42acd9"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "12:30",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6ece55cf-eb4f-4a69-89ab-7c7c30fd7af1"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "12:55",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/7b61fbd5-db0f-4c20-bb7f-25e0eeb5d281"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "13:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/ee09d0a2-2b26-45ac-8576-c26ab76e0aba"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:00",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/c5b99757-e9ed-4e3d-80b9-e7a4b4bc1f6b"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:45",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/3ef15bf5-b03c-4ea9-abf6-d0ce0ab82307"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:50",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/b3f1b129-07d0-498a-9b4b-1ce10c0f102f"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "15:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/7160028f-0668-4838-8b68-1d46d2985e6c"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:15",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/082283cc-d243-4312-90c0-a7acff30df0e"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-1154739-1000035826.mp4",
@@ -3951,12 +4255,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt37187878",
-   "ratingsAt": "2026-12-25T22:54:20.823Z",
+   "ratingsAt": "2026-12-26T03:00:02.277Z",
    "city": "Oslo"
   },
   {
    "title": "Angry Birds 3",
-   "url": "https://www.nfkino.no/film/angry-birds-3?city=oslo",
+   "url": "https://www.nfkino.no/film/angry-birds-3",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000982-1000036093.jpg?itok=GXSqYQKo",
    "genres": [],
    "len": "1 time 37 min",
@@ -4023,14 +4327,6 @@
      "r": "2",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/2c4568e7-b0c2-4473-95b9-963c2e781c61"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "11:45",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/2439/4e429d09-528b-4f04-b3b9-0c8a7147ed47"
     },
     {
      "d": "2026-12-27",
@@ -4383,6 +4679,54 @@
      "r": "1",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/2590/a9654348-ad0d-4181-8909-03484da306ab"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:00",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/4e794bb4-5f39-45d6-8b7c-65801eb2bab9"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2439/674011f1-9fa7-4954-b955-bc17ac528d3f"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "12:20",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/a3f39be1-3bc2-4d12-ad14-3cd4b0b61f33"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "13:00",
+     "c": "Saga",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/5f6ef017-0253-435b-8754-cb4aed2a151f"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:45",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2439/7eb2831a-16c0-4653-b136-19cafb6a974f"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:45",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/bf53b424-dbc1-4a60-b2bb-3ec30d2ae4f9"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000982-1000035654.mp4",
@@ -4393,12 +4737,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt32557122",
-   "ratingsAt": "2026-12-25T22:54:20.862Z",
+   "ratingsAt": "2026-12-26T03:00:02.329Z",
    "city": "Oslo"
   },
   {
    "title": "Jumanji: Open World",
-   "url": "https://www.nfkino.no/film/jumanji-open-world?city=oslo",
+   "url": "https://www.nfkino.no/film/jumanji-open-world",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000577-1000038126.jpg?itok=IzfL93Dw",
    "genres": [
     "Komedie",
@@ -4988,6 +5332,86 @@
      "r": "6",
      "v": "Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/7fcb0e5f-e5cc-41f0-9e0f-6d679b89546b"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:30",
+     "c": "Ringen",
+     "r": "2",
+     "v": "4DX 2D, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/df9bcc81-6f97-4ac0-9ea0-9d6cc2ac493f"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/5f9cca2f-7d09-48e5-8172-b737236ff596"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:30",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/014fae4c-a375-49c9-96de-4f924a463ecf"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:10",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/bdfba28b-7d36-435e-8831-d88890917476"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/b649f522-83f5-4708-b4ae-a540d4977d20"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:30",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/40a628af-78d6-4641-9828-8d9c14d73974"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "19:45",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/001836df-729b-45a3-aba4-7e8a33bc0563"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:20",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/5c98827f-c52a-4996-89fc-f8096d927f59"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:30",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/ac6d9152-ec62-406b-842e-03983f4c5ebd"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:40",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6e00036a-a563-4b8c-9087-e4bbeec06be1"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000577-1000035201.mp4",
@@ -4998,12 +5422,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt26735127",
-   "ratingsAt": "2026-12-25T22:54:20.901Z",
+   "ratingsAt": "2026-12-26T03:00:02.394Z",
    "city": "Oslo"
   },
   {
    "title": "Julenissens verksted",
-   "url": "https://www.nfkino.no/film/julenissens-verksted?city=oslo",
+   "url": "https://www.nfkino.no/film/julenissens-verksted",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1071483-1000036012.jpg?itok=k6GouHSJ",
    "genres": [
     "Familiefilm"
@@ -5072,15 +5496,7 @@
      "c": "Colosseum",
      "r": "4",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1002/c7beea46-90c2-4fd2-93dc-e8f133079094"
-    },
-    {
-     "d": "2026-12-26",
-     "t": "16:15",
-     "c": "Saga",
-     "r": "6",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1001/0294ed8f-4a7c-4438-90a0-7ace570c12a5"
+     "u": "https://www.nfkino.no/screening/1002/ec0c7b64-6be9-4b18-aa59-333f70618b3f"
     },
     {
      "d": "2026-12-27",
@@ -5131,22 +5547,6 @@
      "u": "https://www.nfkino.no/screening/1001/34130770-a04b-42ef-9cb1-e4bbbb9ae881"
     },
     {
-     "d": "2026-12-27",
-     "t": "15:30",
-     "c": "Colosseum",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1002/0d82fee4-8e2c-4e2f-ad03-cca158e356a3"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "16:15",
-     "c": "Saga",
-     "r": "6",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1001/9ba69c4c-da54-48df-8256-6521e17ca582"
-    },
-    {
      "d": "2026-12-28",
      "t": "10:45",
      "c": "Saga",
@@ -5169,14 +5569,6 @@
      "r": "4",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/1002/6b18579c-ab28-4972-9b8c-3860762edcf1"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "15:30",
-     "c": "Saga",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1001/fcd75fc3-1299-43ea-bbd4-60b2247794eb"
     },
     {
      "d": "2026-12-28",
@@ -5257,14 +5649,6 @@
      "r": "4",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/1002/c9b8be1f-b361-4aa8-870b-670b7e44ee43"
-    },
-    {
-     "d": "2026-12-30",
-     "t": "15:30",
-     "c": "Saga",
-     "r": "4",
-     "v": "Norsk tale, Norsk tekst, Barnefilm",
-     "u": "https://www.nfkino.no/screening/1001/4b4e5a12-fe30-4abc-848c-c8a86a8e082c"
     },
     {
      "d": "2026-12-30",
@@ -5393,6 +5777,54 @@
      "r": "6",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/9a2cb53a-86c3-4c7e-af95-cf1e727aefdd"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "10:45",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/8e5bb644-18c1-4925-ba7d-60d12e02f5ee"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:15",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2590/f1aba14f-07a9-476b-9064-848b0dd81fd5"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "6",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2439/8788a3e6-69e9-446f-b952-994f91445515"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "12:20",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/652235ae-f97c-49f0-99a4-3c763e3e8f28"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "15:30",
+     "c": "Saga",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/e7bcbfaa-e6a4-498f-9fa5-68971538cf56"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "16:05",
+     "c": "Saga",
+     "r": "6",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/ce93d655-b680-4bf8-b20c-7fd0018a53b8"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-1071483-1000033195.mp4",
@@ -5403,12 +5835,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt41475646",
-   "ratingsAt": "2026-12-25T22:54:20.959Z",
+   "ratingsAt": "2026-12-26T03:00:02.442Z",
    "city": "Oslo"
   },
   {
    "title": "Fatherland",
-   "url": "https://www.nfkino.no/film/fatherland?city=oslo",
+   "url": "https://www.nfkino.no/film/fatherland",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002897-1000034600.jpg?itok=c_v5EYTS",
    "genres": [
     "Drama",
@@ -5417,7 +5849,10 @@
    "len": "1 time 22 min",
    "age": "6 år",
    "cinemas": [
+    "Colosseum",
     "Gimle",
+    "Ringen",
+    "Saga",
     "Vika"
    ],
    "shows": [
@@ -5431,11 +5866,51 @@
     },
     {
      "d": "2026-12-26",
+     "t": "16:15",
+     "c": "Saga",
+     "r": "6",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/06dbd365-b9e2-4016-8457-537738653701"
+    },
+    {
+     "d": "2026-12-26",
      "t": "18:00",
      "c": "Vika",
      "r": "3",
      "v": "Org. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2612/272f0b7d-3b06-4e1e-be19-76031db91254"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "20:30",
+     "c": "Vika",
+     "r": "3",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/910c41de-d6c4-479f-81a0-26a37d54a021"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/a9e86e37-7f8b-4129-aebd-022ad9b1f7fb"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "15:30",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/d04bd824-5427-4733-85e8-f3a2e3507573"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "16:15",
+     "c": "Saga",
+     "r": "6",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6295ecd9-fea4-4e91-8b75-a540e87eb374"
     },
     {
      "d": "2026-12-27",
@@ -5444,6 +5919,22 @@
      "r": "3",
      "v": "Org. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2612/8fd45bf6-c164-4e33-a417-650212b1ccc0"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "20:45",
+     "c": "Vika",
+     "r": "4",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2612/c8b3abf5-198f-4a85-825e-7b04370e85ac"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "15:30",
+     "c": "Saga",
+     "r": "4",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/ecb74a16-5734-4767-94d1-337e8fde4d05"
     },
     {
      "d": "2026-12-28",
@@ -5470,12 +5961,28 @@
      "u": "https://www.nfkino.no/screening/2612/1b6addd6-2212-4afc-9c3c-3e4e66699e5e"
     },
     {
+     "d": "2026-12-29",
+     "t": "18:30",
+     "c": "Saga",
+     "r": "6",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6b9061dc-6300-461f-9eb0-8f942415dbda"
+    },
+    {
      "d": "2026-12-30",
      "t": "13:30",
      "c": "Gimle",
      "r": "1",
      "v": "Org. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2581/9135385b-5413-466f-ab8e-650f32fa47d9"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "15:30",
+     "c": "Saga",
+     "r": "4",
+     "v": "Org. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/e6d09b4d-8bad-4a3a-b201-9e83c43108e8"
     },
     {
      "d": "2026-12-30",
@@ -5494,12 +6001,12 @@
    "rt": "50%",
    "imdb": "6.4",
    "imdbId": "tt0109779",
-   "ratingsAt": "2026-12-25T22:54:20.994Z",
+   "ratingsAt": "2026-12-26T03:00:02.496Z",
    "city": "Oslo"
   },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
-   "url": "https://www.nfkino.no/film/hunger-games-sunrise-reaping?city=oslo",
+   "url": "https://www.nfkino.no/film/hunger-games-sunrise-reaping",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001535-1000036416.jpg?itok=Dv_DU_d9",
    "genres": [
     "Action"
@@ -5767,6 +6274,38 @@
      "r": "4",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/f3be7d1f-5daf-4138-8ab1-1990ec9998ff"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "16:30",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/76f73256-2a8e-450a-9a95-56cc70d93045"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:00",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/499e1981-7471-4086-b563-cd3c72ddfe67"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:15",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/366b7683-9daa-4627-b37a-2b2e020f1e3c"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:15",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/b119b2a9-8522-4420-b81a-9570de4aecca"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001535-1000032877.mp4",
@@ -5777,12 +6316,45 @@
    "rt": "67%",
    "imdb": "7.6",
    "imdbId": "tt32558705",
-   "ratingsAt": "2026-12-25T22:54:21.034Z",
+   "ratingsAt": "2026-12-26T03:00:02.550Z",
+   "city": "Oslo"
+  },
+  {
+   "title": "Werwulf",
+   "url": "https://www.nfkino.no/film/werwulf",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000862-1000037957.jpg?itok=1Kr0vCcr",
+   "genres": [
+    "Horror"
+   ],
+   "len": "2 timer",
+   "age": "15 år",
+   "cinemas": [
+    "Ringen"
+   ],
+   "shows": [
+    {
+     "d": "2027-01-03",
+     "t": "17:30",
+     "c": "Ringen",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst, Førpremiere, Chikkflikk",
+     "u": "https://www.nfkino.no/screening/2439/f6d677e6-e8e1-4064-a9e1-cb361af9613c"
+    }
+   ],
+   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000862-1000033579.mp4",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "Werwulf",
+   "year": "",
+   "rt": "",
+   "imdb": "",
+   "imdbId": "tt35514120",
+   "ratingsAt": "2026-12-26T03:00:02.600Z",
    "city": "Oslo"
   },
   {
    "title": "Pensjonskuppet",
-   "url": "https://www.nfkino.no/film/pensjonskuppet?city=oslo",
+   "url": "https://www.nfkino.no/film/pensjonskuppet",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000896-1000035783.jpg?itok=HYDv97Ps",
    "genres": [
     "Komedie",
@@ -5874,6 +6446,14 @@
      "r": "5",
      "v": "Norsk tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/1001/facd278e-7caa-4f0e-b9fb-906b474f27c2"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/3a98562b-6c67-43bc-8e46-1ed5ea138de1"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000896-1000030483.mp4",
@@ -5884,12 +6464,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt39453840",
-   "ratingsAt": "2026-12-25T22:54:21.078Z",
+   "ratingsAt": "2026-12-26T03:00:02.649Z",
    "city": "Oslo"
   },
   {
    "title": "Frihetens Pris",
-   "url": "https://www.nfkino.no/film/frihetens-pris?city=oslo",
+   "url": "https://www.nfkino.no/film/frihetens-pris",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002621-1000030968.jpg?itok=T4ftH7i4",
    "genres": [
     "Drama"
@@ -5989,12 +6569,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt32888226",
-   "ratingsAt": "2026-12-25T22:54:21.119Z",
+   "ratingsAt": "2026-12-26T03:00:02.696Z",
    "city": "Oslo"
   },
   {
    "title": "Ebenezer",
-   "url": "https://www.nfkino.no/film/ebenezer?city=oslo",
+   "url": "https://www.nfkino.no/film/ebenezer",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002085-1000034652.jpg?itok=YCymVJAa",
    "genres": [
     "Drama",
@@ -6135,6 +6715,14 @@
      "r": "5",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/36b817cf-9cbc-46bb-a6f2-92f57db4597e"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:15",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/3efaa9eb-4373-48bb-a918-1b9380e30fe7"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002085-1000033842.mp4",
@@ -6145,12 +6733,12 @@
    "rt": "55%",
    "imdb": "7.2",
    "imdbId": "tt38773219",
-   "ratingsAt": "2026-12-25T22:54:21.162Z",
+   "ratingsAt": "2026-12-26T03:00:02.747Z",
    "city": "Oslo"
   },
   {
    "title": "Asterix: Kongeriket Nubia",
-   "url": "https://www.nfkino.no/film/asterix-kongeriket-nubia?city=oslo",
+   "url": "https://www.nfkino.no/film/asterix-kongeriket-nubia",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002810-1000030870.jpg?itok=a16plqZP",
    "genres": [
     "Familiefilm"
@@ -6410,6 +6998,38 @@
      "r": "5",
      "v": "Norsk tale, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/cf7aa1cc-be47-4916-86fd-4beeceba1a42"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "10:30",
+     "c": "Saga",
+     "r": "4",
+     "v": "Norsk tale, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/3d609fa8-d253-48bc-8ff4-149ebbf5f863"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/378cbc33-7447-40ed-aef1-6e4ff2bf91d5"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "14:45",
+     "c": "Ringen",
+     "r": "4",
+     "v": "Norsk tale, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2439/04502502-cecf-447e-ba47-6668d2f9d02b"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "15:45",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/e2920c17-83eb-4793-a843-1d760b898e7f"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002810-1000035729.mp4",
@@ -6417,12 +7037,12 @@
    "origChecked": true,
    "orig": "Astérix: Le Royaume de Nubie",
    "year": "",
-   "ratingsAt": "2026-12-25T22:54:21.372Z",
+   "ratingsAt": "2026-12-26T03:00:02.965Z",
    "city": "Oslo"
   },
   {
    "title": "King - Hindi",
-   "url": "https://www.nfkino.no/film/king-hindi?city=oslo",
+   "url": "https://www.nfkino.no/film/king-hindi",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003584-1000036857.jpg?itok=xk2WNIjo",
    "genres": [
     "Action",
@@ -6483,12 +7103,12 @@
    "rt": "94%",
    "imdb": "9.0",
    "imdbId": "tt0167260",
-   "ratingsAt": "2026-12-25T22:54:21.435Z",
+   "ratingsAt": "2026-12-26T03:00:03.036Z",
    "city": "Oslo"
   },
   {
    "title": "DAR-E-NIJAAT - The Movie (Final Conclusion)",
-   "url": "https://www.nfkino.no/film/dar-e-nijaat-movie-final-conclusion?city=oslo",
+   "url": "https://www.nfkino.no/film/dar-e-nijaat-movie-final-conclusion",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003645-1000037702.jpg?itok=Ttm-Ca9l",
    "genres": [
     "Drama",
@@ -6548,12 +7168,12 @@
    "origChecked": true,
    "orig": "Dar-E-Nijaat - The Movie",
    "year": "",
-   "ratingsAt": "2026-12-25T22:54:21.599Z",
+   "ratingsAt": "2026-12-26T03:00:03.230Z",
    "city": "Oslo"
   },
   {
    "title": "Velkommen til familien",
-   "url": "https://www.nfkino.no/film/velkommen-til-familien?city=oslo",
+   "url": "https://www.nfkino.no/film/velkommen-til-familien",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002109-1000036116.jpg?itok=9Xyi5YXg",
    "genres": [
     "Drama",
@@ -6712,12 +7332,12 @@
    "rt": "",
    "imdb": "7.6",
    "imdbId": "tt6041174",
-   "ratingsAt": "2026-12-25T22:54:21.638Z",
+   "ratingsAt": "2026-12-26T03:00:03.288Z",
    "city": "Oslo"
   },
   {
    "title": "Hexe: det magiske riket",
-   "url": "https://www.nfkino.no/film/hexe-det-magiske-riket?city=oslo",
+   "url": "https://www.nfkino.no/film/hexe-det-magiske-riket",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001702-1000036810.jpg?itok=mWbGAlSx",
    "genres": [
     "Familiefilm"
@@ -6783,6 +7403,14 @@
      "r": "6",
      "v": "Norsk tale, Norsk tekst, Familiefilm",
      "u": "https://www.nfkino.no/screening/1001/f4b6995d-14c4-47c7-8df4-55ee9e6ba225"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "10:30",
+     "c": "Saga",
+     "r": "6",
+     "v": "Norsk tale, Norsk tekst, Familiefilm",
+     "u": "https://www.nfkino.no/screening/1001/ed101c3b-7af4-4382-a812-cd9a9e6620e6"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001702-1000028841.mp4",
@@ -6793,12 +7421,12 @@
    "rt": "10%",
    "imdb": "5.5",
    "imdbId": "tt0107107",
-   "ratingsAt": "2026-12-25T22:54:21.699Z",
+   "ratingsAt": "2026-12-26T03:00:03.338Z",
    "city": "Oslo"
   },
   {
    "title": "Wild Horse Nine",
-   "url": "https://www.nfkino.no/film/wild-horse-nine?city=oslo",
+   "url": "https://www.nfkino.no/film/wild-horse-nine",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-10/gmnt-e9ae32721e-176680-vst-6adb411219e8f.jpeg?itok=vdWIe-OD",
    "genres": [
     "Drama",
@@ -6925,12 +7553,12 @@
    "rt": "93%",
    "imdb": "",
    "imdbId": "tt15799564",
-   "ratingsAt": "2026-12-25T22:54:21.736Z",
+   "ratingsAt": "2026-12-26T03:00:03.386Z",
    "city": "Oslo"
   },
   {
    "title": "Katten med hatten",
-   "url": "https://www.nfkino.no/film/katten-med-hatten?city=oslo",
+   "url": "https://www.nfkino.no/film/katten-med-hatten",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1117595-1000028340.jpg?itok=YBsWxZl5",
    "genres": [
     "Komedie",
@@ -6973,6 +7601,14 @@
      "r": "6",
      "v": "Norsk tale, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/b7f8c229-10b5-4842-ad3b-4f2a9ff35545"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "13:20",
+     "c": "Saga",
+     "r": "6",
+     "v": "Norsk tale, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/8f09da09-38d7-43d3-a942-6201098c0e4d"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-1117595-1000032676.mp4",
@@ -6983,12 +7619,12 @@
    "rt": "11%",
    "imdb": "4.2",
    "imdbId": "tt0312528",
-   "ratingsAt": "2026-12-25T22:54:21.793Z",
+   "ratingsAt": "2026-12-26T03:00:03.441Z",
    "city": "Oslo"
   },
   {
    "title": "You Can See Everything",
-   "url": "https://www.nfkino.no/film/you-can-see-everything?city=oslo",
+   "url": "https://www.nfkino.no/film/you-can-see-everything",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003489-1000036510.jpg?itok=lioxRD8E",
    "genres": [
     "Dokumentar",
@@ -7066,12 +7702,12 @@
    "rt": "97%",
    "imdb": "7.9",
    "imdbId": "tt45368240",
-   "ratingsAt": "2026-12-25T22:54:21.830Z",
+   "ratingsAt": "2026-12-26T03:00:03.490Z",
    "city": "Oslo"
   },
   {
    "title": "Focker In-Law",
-   "url": "https://www.nfkino.no/film/focker-law?city=oslo",
+   "url": "https://www.nfkino.no/film/focker-law",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001367-1000033786.jpg?itok=2Olpz6t-",
    "genres": [
     "Komedie"
@@ -7153,6 +7789,22 @@
      "r": "5",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/1001/8ba5b010-f8e3-495b-a309-52c54a319683"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "17:45",
+     "c": "Saga",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/34eafdc9-7edf-416e-a8ff-10c7b8105a04"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "21:00",
+     "c": "Saga",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/2c0ec4f9-640a-4277-a1cf-74862c4e8a9f"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001367-1000032010.mp4",
@@ -7163,12 +7815,12 @@
    "rt": "38%",
    "imdb": "",
    "imdbId": "tt34966140",
-   "ratingsAt": "2026-12-25T22:54:21.867Z",
+   "ratingsAt": "2026-12-26T03:00:03.537Z",
    "city": "Oslo"
   },
   {
    "title": "Everybody Digs Bill Evans",
-   "url": "https://www.nfkino.no/film/everybody-digs-bill-evans?city=oslo",
+   "url": "https://www.nfkino.no/film/everybody-digs-bill-evans",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002636-1000035809.jpg?itok=0u0zjGby",
    "genres": [
     "Drama"
@@ -7213,12 +7865,12 @@
    "rt": "97%",
    "imdb": "7.0",
    "imdbId": "tt34347792",
-   "ratingsAt": "2026-12-25T22:54:21.903Z",
+   "ratingsAt": "2026-12-26T03:00:03.589Z",
    "city": "Oslo"
   },
   {
    "title": "Málagagaten",
-   "url": "https://www.nfkino.no/film/malagagaten?city=oslo",
+   "url": "https://www.nfkino.no/film/malagagaten",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002184-1000034178.jpg?itok=dC5oReiU",
    "genres": [
     "Drama",
@@ -7255,12 +7907,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt32429174",
-   "ratingsAt": "2026-12-25T22:54:21.937Z",
+   "ratingsAt": "2026-12-26T03:00:03.642Z",
    "city": "Oslo"
   },
   {
    "title": "Markens grøde",
-   "url": "https://www.nfkino.no/film/markens-grode?city=oslo",
+   "url": "https://www.nfkino.no/film/markens-grode",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-12/gmnt-169f91a1d2-176680-vst-6b1277ed91cb3.jpeg?itok=FeWAt8Z9",
    "genres": [
     "Drama"
@@ -7329,12 +7981,12 @@
    "rt": "",
    "imdb": "6.5",
    "imdbId": "tt0011440",
-   "ratingsAt": "2026-12-25T22:54:21.981Z",
+   "ratingsAt": "2026-12-26T03:00:03.694Z",
    "city": "Oslo"
   },
   {
    "title": "Violent Night 2",
-   "url": "https://www.nfkino.no/film/violent-night-2?city=oslo",
+   "url": "https://www.nfkino.no/film/violent-night-2",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1158545-1000032917.jpg?itok=jnVnC55w",
    "genres": [
     "Komedie",
@@ -7403,12 +8055,12 @@
    "rt": "43%",
    "imdb": "6.4",
    "imdbId": "tt32432428",
-   "ratingsAt": "2026-12-25T22:54:22.023Z",
+   "ratingsAt": "2026-12-26T03:00:03.745Z",
    "city": "Oslo"
   },
   {
    "title": "Primetime",
-   "url": "https://www.nfkino.no/film/primetime?city=oslo",
+   "url": "https://www.nfkino.no/film/primetime",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003305-1000034515.jpg?itok=udnRnitM",
    "genres": [
     "Drama"
@@ -7459,6 +8111,14 @@
      "r": "6",
      "v": "Eng. tale, Utekstet",
      "u": "https://www.nfkino.no/screening/1001/401b7471-9835-493f-bd94-75ee15e72362"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "21:00",
+     "c": "Saga",
+     "r": "6",
+     "v": "Eng. tale, Utekstet",
+     "u": "https://www.nfkino.no/screening/1001/5b8ef9c0-b336-415d-8ca0-ebaee02ea573"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100003305-1000034517.mp4",
@@ -7469,12 +8129,12 @@
    "rt": "87%",
    "imdb": "7.0",
    "imdbId": "tt34206385",
-   "ratingsAt": "2026-12-25T22:54:22.060Z",
+   "ratingsAt": "2026-12-26T03:00:03.801Z",
    "city": "Oslo"
   },
   {
    "title": "Jul med Astrid Lindgren",
-   "url": "https://www.nfkino.no/film/jul-med-astrid-lindgren-0?city=oslo",
+   "url": "https://www.nfkino.no/film/jul-med-astrid-lindgren-0",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1149207-1000001999.png?itok=YJslNZsj",
    "genres": [],
    "len": "52 min",
@@ -7524,12 +8184,12 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt22148456",
-   "ratingsAt": "2026-12-25T22:54:22.100Z",
+   "ratingsAt": "2026-12-26T03:00:03.860Z",
    "city": "Oslo"
   },
   {
    "title": "Nyttårskonsert med Berliner Philharmoniker 2026",
-   "url": "https://www.nfkino.no/film/nyttarskonsert-med-berliner-philharmoniker-2026?city=oslo",
+   "url": "https://www.nfkino.no/film/nyttarskonsert-med-berliner-philharmoniker-2026",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-07/gmnt-3027f812b8-26-vst-6a4cf469c0523.jpeg?itok=v11vv7x-",
    "genres": [
     "Musikkfilm"
@@ -7554,12 +8214,12 @@
    "origChecked": true,
    "orig": "New Year’s Eve Concert with the Berliner Philharmoniker",
    "year": "",
-   "ratingsAt": "2026-12-25T22:54:22.274Z",
+   "ratingsAt": "2026-12-26T03:00:04.095Z",
    "city": "Oslo"
   },
   {
    "title": "Suser avgårde",
-   "url": "https://www.nfkino.no/film/suser-avgarde?city=oslo",
+   "url": "https://www.nfkino.no/film/suser-avgarde",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000645-1000034180.jpg?itok=GJm4lG7C",
    "genres": [
     "Drama",
@@ -7617,12 +8277,12 @@
    "origChecked": true,
    "orig": "Suser avgårde",
    "year": "",
-   "ratingsAt": "2026-12-25T22:54:22.430Z",
+   "ratingsAt": "2026-12-26T03:00:04.377Z",
    "city": "Oslo"
   },
   {
    "title": "Sangen fra skogene",
-   "url": "https://www.nfkino.no/film/sangen-fra-skogene?city=oslo",
+   "url": "https://www.nfkino.no/film/sangen-fra-skogene",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002619-1000031742.jpg?itok=kdA9ZJFm",
    "genres": [
     "Dokumentar"
@@ -7663,12 +8323,12 @@
    "origChecked": true,
    "orig": "Le chant des forêts",
    "year": "",
-   "ratingsAt": "2026-12-25T22:54:22.620Z",
+   "ratingsAt": "2026-12-26T03:00:04.710Z",
    "city": "Oslo"
   },
   {
    "title": "Athimanoharam - Malayalam",
-   "url": "https://www.nfkino.no/film/athimanoharam-malayalam?city=oslo",
+   "url": "https://www.nfkino.no/film/athimanoharam-malayalam",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003642-1000037748.jpg?itok=3pkmBKrc",
    "genres": [
     "Drama",
@@ -7706,7 +8366,45 @@
    "rt": "",
    "imdb": "",
    "imdbId": "tt37539458",
-   "ratingsAt": "2026-12-25T22:54:22.661Z",
+   "ratingsAt": "2026-12-26T03:00:04.759Z",
+   "city": "Oslo"
+  },
+  {
+   "title": "Pavalakkili – Ponkal hos Bestemor",
+   "url": "https://www.nfkino.no/film/pavalakkili-ponkal-hos-bestemor",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003619-1000037753.jpg?itok=M6uUUmx6",
+   "genres": [
+    "Familiefilm"
+   ],
+   "len": "1 time 20 min",
+   "age": "Alle",
+   "cinemas": [
+    "Vika"
+   ],
+   "shows": [
+    {
+     "d": "2027-01-03",
+     "t": "14:15",
+     "c": "Vika",
+     "r": "1",
+     "v": "Tamil tale, Eng. tekst",
+     "u": "https://www.nfkino.no/screening/2612/bb741374-e6ac-4458-aca9-66c059ec7fe0"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "16:15",
+     "c": "Vika",
+     "r": "1",
+     "v": "Tamil tale, Eng. tekst",
+     "u": "https://www.nfkino.no/screening/2612/0ec5ecd6-6e7a-4ee3-b8e6-3432ab13bc8a"
+    }
+   ],
+   "trailer": "yt:-lMIjq2AG-c",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "பவழக்கிளி – அம்மம்மா வீட்டுப் பொங்கல்",
+   "year": "",
+   "ratingsAt": "2026-12-26T03:00:04.947Z",
    "city": "Oslo"
   }
  ],
@@ -10525,7 +11223,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Kurt Nilsen - 2027",
+   "title": "Kurt Nilsen",
    "venue": "Kilden",
    "url": "https://kilden.com/program/52685-kurt-nilsen/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F52685%2Fsquare.webp?version=07mBELGpPRODLX64Ts/JWg==",
@@ -11179,355 +11877,344 @@
   "place": "Grünerløkka Rode 5",
   "hours": [
    {
-    "date": "2026-12-25",
-    "h": 19,
-    "aqi": 1.5,
-    "main": "NO₂ (eksos)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 20,
-    "aqi": 1.5,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 21,
-    "aqi": 1.7,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 22,
-    "aqi": 1.9,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-25",
-    "h": 23,
-    "aqi": 2.1,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
     "date": "2026-12-26",
-    "h": 0,
-    "aqi": 2,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 1,
-    "aqi": 1.9,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 2,
-    "aqi": 1.6,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 3,
-    "aqi": 1.4,
-    "main": "fint svevestøv (PM2,5)"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 4,
-    "aqi": 1.3,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 5,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 6,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 7,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 8,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 9,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 10,
-    "aqi": 1.3,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 11,
-    "aqi": 1.3,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 12,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 13,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 14,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 15,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 16,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 17,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 18,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 19,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 20,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 21,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 22,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 23,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 0,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 1,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 2,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 3,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 4,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 5,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 6,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 7,
-    "aqi": 1.3,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 8,
-    "aqi": 1.4,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 9,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 10,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 11,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 12,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 13,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 14,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 15,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 16,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 17,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 18,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 19,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 20,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 21,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 22,
-    "aqi": 1.7,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 23,
-    "aqi": 1.7,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-28",
-    "h": 0,
-    "aqi": 1.7,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-28",
     "h": 1,
     "aqi": 1.8,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 2,
+    "aqi": 1.7,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 3,
+    "aqi": 1.5,
+    "main": "fint svevestøv (PM2,5)"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 4,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
     "date": "2026-12-26",
-    "h": 0,
+    "h": 5,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 6,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 7,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 8,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 9,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 10,
+    "aqi": 1.3,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 11,
+    "aqi": 1.3,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 12,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 13,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 14,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 15,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 16,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 17,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 18,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 19,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 20,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 21,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 22,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-26",
+    "h": 23,
     "aqi": 1.6,
     "main": "ozon"
    },
    {
     "date": "2026-12-27",
     "h": 0,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 1,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 2,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 3,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 4,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 5,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 6,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 7,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 8,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 9,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 10,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 11,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 12,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 13,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 14,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 15,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 16,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 17,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 18,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 19,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 20,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 21,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 22,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 23,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 0,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 1,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 2,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 3,
     "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 4,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 5,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 6,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-28",
+    "h": 7,
+    "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-27",
+    "h": 0,
+    "aqi": 1.6,
     "main": "ozon"
    }
   ]
  },
  "sun": [
-  {
-   "date": "2026-12-24",
-   "rise": "2026-12-24T09:19+01:00",
-   "set": "2026-12-24T15:13+01:00"
-  },
   {
    "date": "2026-12-25",
    "rise": "2026-12-25T09:19+01:00",
@@ -11542,6 +12229,11 @@
    "date": "2026-12-27",
    "rise": "2026-12-27T09:19+01:00",
    "set": "2026-12-27T15:16+01:00"
+  },
+  {
+   "date": "2026-12-28",
+   "rise": "2026-12-28T09:19+01:00",
+   "set": "2026-12-28T15:17+01:00"
   }
  ],
  "latter": [
@@ -12430,7 +13122,7 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": 2,
-  "time": "2026-12-25T22:51:00.000Z"
+  "time": "2026-12-26T02:51:00.000Z"
  },
  "loppis": [
   {
@@ -16261,18 +16953,6 @@
   }
  ],
  "k_blaa": [
-  {
-   "title": "Mutual Intentions 'Julejazzen'",
-   "venue": "Blå",
-   "url": "https://www.ticketmaster.no/event/1551098221",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_bshyF00v6i?tr=w-600",
-   "times": [
-    "2026-12-25T23:00"
-   ],
-   "hint": "house techno acid",
-   "about": "Ta årets siste fredag sammen med dine nærmeste på dansegulvet mens Mutual Intentions DJ's leverer sin velkjente baleariske blend på tvers av house, hiphop, disco, boogie, jazz-funk, acid, techno, world, dub, reggae, stre",
-   "city": "Oslo"
-  },
   {
    "title": "Gundelach (DJ)",
    "venue": "Blå",
