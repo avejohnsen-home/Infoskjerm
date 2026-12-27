@@ -1,62 +1,19 @@
 {
- "updated": "2026-12-27T19:45:50.419Z",
- "errors": [],
+ "updated": "2026-12-27T23:52:18.075Z",
+ "errors": [
+  "slm: fant ingen oppføringer"
+ ],
  "weather": {
   "now": {
-   "date": "2026-12-27",
-   "h": 20,
+   "date": "2026-12-28",
+   "h": 0,
    "temp": 4,
-   "wind": 2,
+   "wind": 1,
    "sym": "cloudy",
    "rain": 0,
    "span": 1
   },
   "days": [
-   {
-    "date": "2026-12-27",
-    "hours": [
-     {
-      "date": "2026-12-27",
-      "h": 20,
-      "temp": 4,
-      "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 21,
-      "temp": 4,
-      "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 22,
-      "temp": 4,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 23,
-      "temp": 4,
-      "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     }
-    ],
-    "max": 4,
-    "min": 4,
-    "rain": 0.2,
-    "sym": "cloudy"
-   },
    {
     "date": "2026-12-28",
     "hours": [
@@ -82,6 +39,15 @@
       "date": "2026-12-28",
       "h": 2,
       "temp": 4,
+      "wind": 1,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-28",
+      "h": 3,
+      "temp": 3,
       "wind": 2,
       "sym": "lightrain",
       "rain": 0.1,
@@ -89,35 +55,26 @@
      },
      {
       "date": "2026-12-28",
-      "h": 3,
-      "temp": 4,
-      "wind": 1,
-      "sym": "lightrain",
-      "rain": 0.1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-28",
       "h": 4,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
       "sym": "lightrain",
-      "rain": 0.2,
+      "rain": 0.3,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 5,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 6,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -126,7 +83,7 @@
      {
       "date": "2026-12-28",
       "h": 7,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -135,8 +92,8 @@
      {
       "date": "2026-12-28",
       "h": 8,
-      "temp": 4,
-      "wind": 1,
+      "temp": 3,
+      "wind": 2,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -144,7 +101,7 @@
      {
       "date": "2026-12-28",
       "h": 9,
-      "temp": 4,
+      "temp": 3,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -155,7 +112,7 @@
       "h": 10,
       "temp": 3,
       "wind": 2,
-      "sym": "cloudy",
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
@@ -163,8 +120,8 @@
       "date": "2026-12-28",
       "h": 11,
       "temp": 3,
-      "wind": 2,
-      "sym": "cloudy",
+      "wind": 1,
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
@@ -173,7 +130,7 @@
       "h": 12,
       "temp": 3,
       "wind": 1,
-      "sym": "partlycloudy_day",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -189,34 +146,34 @@
      {
       "date": "2026-12-28",
       "h": 14,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
-      "sym": "partlycloudy_day",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 15,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 16,
-      "temp": 4,
-      "wind": 2,
-      "sym": "cloudy",
+      "temp": 3,
+      "wind": 1,
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 17,
-      "temp": 4,
+      "temp": 3,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -225,25 +182,25 @@
      {
       "date": "2026-12-28",
       "h": 18,
-      "temp": 5,
+      "temp": 3,
       "wind": 3,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 19,
-      "temp": 4,
+      "temp": 3,
       "wind": 3,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 20,
-      "temp": 4,
+      "temp": 3,
       "wind": 3,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -252,9 +209,9 @@
      {
       "date": "2026-12-28",
       "h": 21,
-      "temp": 4,
-      "wind": 4,
-      "sym": "partlycloudy_night",
+      "temp": 3,
+      "wind": 3,
+      "sym": "fair_night",
       "rain": 0,
       "span": 1
      },
@@ -272,14 +229,14 @@
       "h": 23,
       "temp": 3,
       "wind": 3,
-      "sym": "partlycloudy_night",
+      "sym": "fair_night",
       "rain": 0,
       "span": 1
      }
     ],
-    "max": 5,
+    "max": 4,
     "min": 3,
-    "rain": 0.6,
+    "rain": 0.4,
     "sym": "partlycloudy_day"
    },
    {
@@ -289,15 +246,15 @@
       "date": "2026-12-29",
       "h": 0,
       "temp": 3,
-      "wind": 4,
-      "sym": "partlycloudy_night",
+      "wind": 3,
+      "sym": "clearsky_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 1,
-      "temp": 3,
+      "temp": 2,
       "wind": 3,
       "sym": "fair_night",
       "rain": 0,
@@ -316,7 +273,7 @@
       "date": "2026-12-29",
       "h": 3,
       "temp": 2,
-      "wind": 3,
+      "wind": 2,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -324,8 +281,8 @@
      {
       "date": "2026-12-29",
       "h": 4,
-      "temp": 2,
-      "wind": 2,
+      "temp": 1,
+      "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -333,8 +290,8 @@
      {
       "date": "2026-12-29",
       "h": 5,
-      "temp": 2,
-      "wind": 2,
+      "temp": 1,
+      "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -342,8 +299,8 @@
      {
       "date": "2026-12-29",
       "h": 6,
-      "temp": 2,
-      "wind": 3,
+      "temp": 1,
+      "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -351,8 +308,8 @@
      {
       "date": "2026-12-29",
       "h": 7,
-      "temp": 2,
-      "wind": 3,
+      "temp": 1,
+      "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -360,8 +317,8 @@
      {
       "date": "2026-12-29",
       "h": 8,
-      "temp": 2,
-      "wind": 3,
+      "temp": 1,
+      "wind": 2,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -369,17 +326,17 @@
      {
       "date": "2026-12-29",
       "h": 9,
-      "temp": 2,
-      "wind": 3,
-      "sym": "partlycloudy_day",
+      "temp": 0,
+      "wind": 2,
+      "sym": "fair_day",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 10,
-      "temp": 2,
-      "wind": 3,
+      "temp": 0,
+      "wind": 1,
       "sym": "fair_day",
       "rain": 0,
       "span": 1
@@ -387,27 +344,27 @@
      {
       "date": "2026-12-29",
       "h": 11,
-      "temp": 2,
-      "wind": 2,
-      "sym": "clearsky_day",
+      "temp": 1,
+      "wind": 1,
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 12,
-      "temp": 3,
-      "wind": 2,
-      "sym": "fair_day",
+      "temp": 2,
+      "wind": 1,
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 13,
-      "temp": 3,
+      "temp": 2,
       "wind": 1,
-      "sym": "fair_day",
+      "sym": "clearsky_day",
       "rain": 0,
       "span": 1
      },
@@ -416,49 +373,22 @@
       "h": 14,
       "temp": 3,
       "wind": 1,
-      "sym": "fair_day",
+      "sym": "clearsky_day",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 15,
-      "temp": 3,
+      "temp": 2,
       "wind": 1,
-      "sym": "fair_night",
+      "sym": "clearsky_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 16,
-      "temp": 2,
-      "wind": 1,
-      "sym": "clearsky_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-29",
-      "h": 17,
-      "temp": 2,
-      "wind": 1,
-      "sym": "fair_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-29",
-      "h": 18,
-      "temp": 2,
-      "wind": 1,
-      "sym": "clearsky_night",
-      "rain": 0,
-      "span": 1
-     },
-     {
-      "date": "2026-12-29",
-      "h": 19,
       "temp": 1,
       "wind": 1,
       "sym": "clearsky_night",
@@ -467,10 +397,37 @@
      },
      {
       "date": "2026-12-29",
+      "h": 17,
+      "temp": 1,
+      "wind": 1,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 18,
+      "temp": 1,
+      "wind": 1,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 19,
+      "temp": 0,
+      "wind": 1,
+      "sym": "partlycloudy_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
       "h": 20,
       "temp": 0,
       "wind": 1,
-      "sym": "fair_night",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
@@ -486,7 +443,7 @@
      {
       "date": "2026-12-29",
       "h": 22,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -495,7 +452,7 @@
      {
       "date": "2026-12-29",
       "h": 23,
-      "temp": 0,
+      "temp": -1,
       "wind": 1,
       "sym": "fair_night",
       "rain": 0,
@@ -503,9 +460,9 @@
      }
     ],
     "max": 3,
-    "min": 0,
+    "min": -1,
     "rain": 0,
-    "sym": "fair_day"
+    "sym": "clearsky_day"
    },
    {
     "date": "2026-12-30",
@@ -513,7 +470,7 @@
      {
       "date": "2026-12-30",
       "h": 0,
-      "temp": 0,
+      "temp": -2,
       "wind": 1,
       "sym": "fair_night",
       "rain": 0,
@@ -522,19 +479,64 @@
      {
       "date": "2026-12-30",
       "h": 1,
-      "temp": 0,
+      "temp": -2,
       "wind": 1,
-      "sym": "partlycloudy_night",
+      "sym": "clearsky_night",
       "rain": 0,
-      "span": 6
+      "span": 1
+     },
+     {
+      "date": "2026-12-30",
+      "h": 2,
+      "temp": -2,
+      "wind": 1,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-30",
+      "h": 3,
+      "temp": -2,
+      "wind": 1,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-30",
+      "h": 4,
+      "temp": -1,
+      "wind": 2,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-30",
+      "h": 5,
+      "temp": -1,
+      "wind": 2,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-30",
+      "h": 6,
+      "temp": -1,
+      "wind": 2,
+      "sym": "fair_night",
+      "rain": 0,
+      "span": 1
      },
      {
       "date": "2026-12-30",
       "h": 7,
       "temp": 0,
       "wind": 1,
-      "sym": "cloudy",
-      "rain": 1.9,
+      "sym": "partlycloudy_day",
+      "rain": 0,
       "span": 6
      },
      {
@@ -543,7 +545,7 @@
       "temp": 2,
       "wind": 2,
       "sym": "sleet",
-      "rain": 2.2,
+      "rain": 2.8,
       "span": 6
      },
      {
@@ -557,8 +559,8 @@
      }
     ],
     "max": 2,
-    "min": 0,
-    "rain": 4.1,
+    "min": -2,
+    "rain": 2.8,
     "sym": "sleet"
    },
    {
@@ -567,25 +569,25 @@
      {
       "date": "2026-12-31",
       "h": 1,
-      "temp": 1,
+      "temp": 2,
       "wind": 1,
       "sym": "lightsleet",
-      "rain": 1.8,
+      "rain": 2.2,
       "span": 6
      },
      {
       "date": "2026-12-31",
       "h": 7,
-      "temp": 1,
+      "temp": 3,
       "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
+      "sym": "rain",
+      "rain": 2.5,
       "span": 6
      },
      {
       "date": "2026-12-31",
       "h": 13,
-      "temp": 2,
+      "temp": 3,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -594,16 +596,16 @@
      {
       "date": "2026-12-31",
       "h": 19,
-      "temp": 2,
+      "temp": 3,
       "wind": 2,
-      "sym": "lightrain",
-      "rain": 1.9,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 6
      }
     ],
-    "max": 2,
-    "min": 1,
-    "rain": 3.7,
+    "max": 3,
+    "min": 2,
+    "rain": 4.7,
     "sym": "cloudy"
    },
    {
@@ -614,7 +616,7 @@
       "h": 1,
       "temp": 2,
       "wind": 2,
-      "sym": "cloudy",
+      "sym": "lightrain",
       "rain": 0,
       "span": 6
      },
@@ -623,15 +625,15 @@
       "h": 7,
       "temp": 2,
       "wind": 2,
-      "sym": "cloudy",
+      "sym": "lightrain",
       "rain": 0,
       "span": 6
      },
      {
       "date": "2027-01-01",
       "h": 13,
-      "temp": 2,
-      "wind": 2,
+      "temp": 3,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 6
@@ -640,13 +642,13 @@
       "date": "2027-01-01",
       "h": 19,
       "temp": 2,
-      "wind": 2,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 6
      }
     ],
-    "max": 2,
+    "max": 3,
     "min": 2,
     "rain": 0,
     "sym": "cloudy"
@@ -658,7 +660,7 @@
       "date": "2027-01-02",
       "h": 1,
       "temp": 1,
-      "wind": 2,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 6
@@ -666,7 +668,7 @@
      {
       "date": "2027-01-02",
       "h": 7,
-      "temp": 1,
+      "temp": 0,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -675,7 +677,7 @@
      {
       "date": "2027-01-02",
       "h": 13,
-      "temp": 1,
+      "temp": 0,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -684,7 +686,7 @@
      {
       "date": "2027-01-02",
       "h": 19,
-      "temp": 1,
+      "temp": 0,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -692,7 +694,52 @@
      }
     ],
     "max": 1,
-    "min": 1,
+    "min": 0,
+    "rain": 0,
+    "sym": "cloudy"
+   },
+   {
+    "date": "2027-01-03",
+    "hours": [
+     {
+      "date": "2027-01-03",
+      "h": 1,
+      "temp": -2,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-03",
+      "h": 7,
+      "temp": -3,
+      "wind": 2,
+      "sym": "partlycloudy_day",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-03",
+      "h": 13,
+      "temp": -2,
+      "wind": 1,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-03",
+      "h": 19,
+      "temp": -3,
+      "wind": 1,
+      "sym": "fair_night",
+      "rain": 0,
+      "span": 6
+     }
+    ],
+    "max": -2,
+    "min": -3,
     "rain": 0,
     "sym": "cloudy"
    }
@@ -1027,7 +1074,7 @@
  "films": [
   {
    "title": "I Play Rocky",
-   "url": "https://www.nfkino.no/film/i-play-rocky",
+   "url": "https://www.nfkino.no/film/i-play-rocky?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-12/gmnt-ba36778afb-176680-vst-6b1277a37977e.jpeg?itok=wBjjtkez",
    "genres": [
     "Drama",
@@ -1252,12 +1299,13 @@
    "year": "",
    "rt": "88%",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.364Z",
+   "imdbId": "tt11995650",
+   "ratingsAt": "2026-12-27T23:52:54.241Z",
    "city": "Oslo"
   },
   {
    "title": "Dune: Part Three",
-   "url": "https://www.nfkino.no/film/dune-part-three",
+   "url": "https://www.nfkino.no/film/dune-part-three?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001531-1000035135.jpg?itok=WNywGZF9",
    "genres": [
     "Drama",
@@ -1274,14 +1322,6 @@
     "Vika"
    ],
    "shows": [
-    {
-     "d": "2026-12-27",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "1",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/cdbd3101-7b17-496c-b9f5-2ca59ce8212f"
-    },
     {
      "d": "2026-12-28",
      "t": "15:30",
@@ -1594,12 +1634,13 @@
    "year": "",
    "rt": "",
    "imdb": "7.9",
-   "ratingsAt": "2026-12-26T20:53:36.424Z",
+   "imdbId": "tt31378509",
+   "ratingsAt": "2026-12-27T23:52:54.286Z",
    "city": "Oslo"
   },
   {
    "title": "Avengers: Doomsday",
-   "url": "https://www.nfkino.no/film/avengers-doomsday",
+   "url": "https://www.nfkino.no/film/avengers-doomsday?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-410318-1000036870.jpg?itok=Qfml22qw",
    "genres": [
     "Action"
@@ -1614,22 +1655,6 @@
     "Symra"
    ],
    "shows": [
-    {
-     "d": "2026-12-27",
-     "t": "20:50",
-     "c": "Saga",
-     "r": "1",
-     "v": "Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/3fecd385-4110-4c1c-84a9-7b1b5f80b35e"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "2",
-     "v": "4DX 2D, Norsk tekst, Infinity Vision",
-     "u": "https://www.nfkino.no/screening/2439/f7f9a8ac-b5c5-4d83-be0a-7d3776842f43"
-    },
     {
      "d": "2026-12-28",
      "t": "11:00",
@@ -2254,12 +2279,13 @@
    "year": "",
    "rt": "",
    "imdb": "6.9",
-   "ratingsAt": "2026-12-26T20:53:36.478Z",
+   "imdbId": "tt21357150",
+   "ratingsAt": "2026-12-27T23:52:54.351Z",
    "city": "Oslo"
   },
   {
    "title": "Wicker",
-   "url": "https://www.nfkino.no/film/wicker",
+   "url": "https://www.nfkino.no/film/wicker?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001524-1000038108.png?itok=Om7Xwanw",
    "genres": [
     "Komedie",
@@ -2467,12 +2493,13 @@
    "year": "",
    "rt": "94%",
    "imdb": "7.4",
-   "ratingsAt": "2026-12-26T20:53:36.307Z",
+   "imdbId": "tt29611136",
+   "ratingsAt": "2026-12-27T23:52:54.408Z",
    "city": "Oslo"
   },
   {
    "title": "Bukkene Bruse drar til Syden",
-   "url": "https://www.nfkino.no/film/bukkene-bruse-drar-til-syden",
+   "url": "https://www.nfkino.no/film/bukkene-bruse-drar-til-syden?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1154739-1000038063.jpg?itok=rbdVUxY3",
    "genres": [],
    "len": "1 time 14 min",
@@ -3149,12 +3176,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.592Z",
+   "imdbId": "tt37187878",
+   "ratingsAt": "2026-12-27T23:52:54.457Z",
    "city": "Oslo"
   },
   {
    "title": "Angry Birds 3",
-   "url": "https://www.nfkino.no/film/angry-birds-3",
+   "url": "https://www.nfkino.no/film/angry-birds-3?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000982-1000036093.jpg?itok=GXSqYQKo",
    "genres": [],
    "len": "1 time 37 min",
@@ -3526,12 +3554,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.651Z",
+   "imdbId": "tt32557122",
+   "ratingsAt": "2026-12-27T23:52:54.508Z",
    "city": "Oslo"
   },
   {
    "title": "ViQueens",
-   "url": "https://www.nfkino.no/film/viqueens",
+   "url": "https://www.nfkino.no/film/viqueens?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000158-1000038170.jpg?itok=cGpw_Hh7",
    "genres": [
     "Familiefilm"
@@ -3945,12 +3974,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.538Z",
+   "imdbId": "tt38886307",
+   "ratingsAt": "2026-12-27T23:52:54.559Z",
    "city": "Oslo"
   },
   {
    "title": "Jumanji: Open World",
-   "url": "https://www.nfkino.no/film/jumanji-open-world",
+   "url": "https://www.nfkino.no/film/jumanji-open-world?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000577-1000038126.jpg?itok=IzfL93Dw",
    "genres": [
     "Komedie",
@@ -4541,12 +4571,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.705Z",
+   "imdbId": "tt26735127",
+   "ratingsAt": "2026-12-27T23:52:54.630Z",
    "city": "Oslo"
   },
   {
    "title": "Fatherland",
-   "url": "https://www.nfkino.no/film/fatherland",
+   "url": "https://www.nfkino.no/film/fatherland?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002897-1000034600.jpg?itok=c_v5EYTS",
    "genres": [
     "Drama",
@@ -4731,12 +4762,13 @@
    "year": "",
    "rt": "50%",
    "imdb": "6.4",
-   "ratingsAt": "2026-12-26T20:53:36.819Z",
+   "imdbId": "tt0109779",
+   "ratingsAt": "2026-12-27T23:52:54.676Z",
    "city": "Oslo"
   },
   {
    "title": "Julenissens verksted",
-   "url": "https://www.nfkino.no/film/julenissens-verksted",
+   "url": "https://www.nfkino.no/film/julenissens-verksted?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1071483-1000036012.jpg?itok=k6GouHSJ",
    "genres": [
     "Familiefilm"
@@ -5038,12 +5070,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.758Z",
+   "imdbId": "tt41475646",
+   "ratingsAt": "2026-12-27T23:52:54.722Z",
    "city": "Oslo"
   },
   {
    "title": "Pensjonskuppet",
-   "url": "https://www.nfkino.no/film/pensjonskuppet",
+   "url": "https://www.nfkino.no/film/pensjonskuppet?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000896-1000035783.jpg?itok=HYDv97Ps",
    "genres": [
     "Komedie",
@@ -5144,12 +5177,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.990Z",
+   "imdbId": "tt39453840",
+   "ratingsAt": "2026-12-27T23:52:54.768Z",
    "city": "Oslo"
   },
   {
    "title": "Frihetens Pris",
-   "url": "https://www.nfkino.no/film/frihetens-pris",
+   "url": "https://www.nfkino.no/film/frihetens-pris?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002621-1000030968.jpg?itok=T4ftH7i4",
    "genres": [
     "Drama"
@@ -5200,12 +5234,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:37.046Z",
+   "imdbId": "tt32888226",
+   "ratingsAt": "2026-12-27T23:52:54.821Z",
    "city": "Oslo"
   },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
-   "url": "https://www.nfkino.no/film/hunger-games-sunrise-reaping",
+   "url": "https://www.nfkino.no/film/hunger-games-sunrise-reaping?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001535-1000036416.jpg?itok=Dv_DU_d9",
    "genres": [
     "Action"
@@ -5474,12 +5509,13 @@
    "year": "",
    "rt": "67%",
    "imdb": "7.6",
-   "ratingsAt": "2026-12-26T20:53:36.877Z",
+   "imdbId": "tt32558705",
+   "ratingsAt": "2026-12-27T23:52:54.868Z",
    "city": "Oslo"
   },
   {
    "title": "Werwulf",
-   "url": "https://www.nfkino.no/film/werwulf",
+   "url": "https://www.nfkino.no/film/werwulf?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000862-1000037957.jpg?itok=1Kr0vCcr",
    "genres": [
     "Horror"
@@ -5506,127 +5542,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:36.934Z",
-   "city": "Oslo"
-  },
-  {
-   "title": "Ebenezer",
-   "url": "https://www.nfkino.no/film/ebenezer",
-   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002085-1000034652.jpg?itok=YCymVJAa",
-   "genres": [
-    "Drama",
-    "Komedie",
-    "Fantasy"
-   ],
-   "len": "1 time 55 min",
-   "age": "12 år",
-   "cinemas": [
-    "Klingenberg",
-    "Ringen"
-   ],
-   "shows": [
-    {
-     "d": "2026-12-28",
-     "t": "11:45",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/4377591e-75c7-4441-b994-8c9126af057f"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/46beb599-667a-4273-a68a-fa5b4c1db49a"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/8d6a6c28-645d-4c9e-8647-c4e2d81d9ba8"
-    },
-    {
-     "d": "2026-12-29",
-     "t": "11:45",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/e5bdf1c5-8404-4c84-8c95-36de7e6f1c6f"
-    },
-    {
-     "d": "2026-12-29",
-     "t": "12:00",
-     "c": "Klingenberg",
-     "r": "2",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2583/01c948d2-fe7f-4e36-94df-e486225dd265"
-    },
-    {
-     "d": "2026-12-29",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/01f581cc-09a5-4652-ab7a-1dac084876f1"
-    },
-    {
-     "d": "2026-12-30",
-     "t": "11:45",
-     "c": "Ringen",
-     "r": "3",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/93f3e5d6-3805-4ffa-982f-f01a952a3c41"
-    },
-    {
-     "d": "2026-12-30",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/c6cb6ff7-3468-45f5-b42e-813ebfa75ca3"
-    },
-    {
-     "d": "2027-01-01",
-     "t": "20:45",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/3582d2ff-44c2-4eaf-a590-0ca009733e62"
-    },
-    {
-     "d": "2027-01-02",
-     "t": "21:00",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/36b817cf-9cbc-46bb-a6f2-92f57db4597e"
-    },
-    {
-     "d": "2027-01-03",
-     "t": "20:15",
-     "c": "Ringen",
-     "r": "5",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/2439/3efaa9eb-4373-48bb-a918-1b9380e30fe7"
-    }
-   ],
-   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002085-1000033842.mp4",
-   "trailerChecked": true,
-   "origChecked": true,
-   "orig": "Ebenezer",
-   "year": "",
-   "rt": "55%",
-   "imdb": "7.2",
-   "ratingsAt": "2026-12-26T20:53:37.100Z",
+   "imdbId": "tt35514120",
+   "ratingsAt": "2026-12-27T23:52:54.914Z",
    "city": "Oslo"
   },
   {
    "title": "Asterix: Kongeriket Nubia",
-   "url": "https://www.nfkino.no/film/asterix-kongeriket-nubia",
+   "url": "https://www.nfkino.no/film/asterix-kongeriket-nubia?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002810-1000030870.jpg?itok=a16plqZP",
    "genres": [
     "Familiefilm"
@@ -5868,12 +5790,128 @@
    "origChecked": true,
    "orig": "Astérix: Le Royaume de Nubie",
    "year": "",
-   "ratingsAt": "2026-12-26T20:53:37.344Z",
+   "ratingsAt": "2026-12-27T23:52:55.157Z",
+   "city": "Oslo"
+  },
+  {
+   "title": "Ebenezer",
+   "url": "https://www.nfkino.no/film/ebenezer?city=oslo",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002085-1000034652.jpg?itok=YCymVJAa",
+   "genres": [
+    "Drama",
+    "Komedie",
+    "Fantasy"
+   ],
+   "len": "1 time 55 min",
+   "age": "12 år",
+   "cinemas": [
+    "Klingenberg",
+    "Ringen"
+   ],
+   "shows": [
+    {
+     "d": "2026-12-28",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/4377591e-75c7-4441-b994-8c9126af057f"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/46beb599-667a-4273-a68a-fa5b4c1db49a"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/8d6a6c28-645d-4c9e-8647-c4e2d81d9ba8"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/e5bdf1c5-8404-4c84-8c95-36de7e6f1c6f"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "12:00",
+     "c": "Klingenberg",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2583/01c948d2-fe7f-4e36-94df-e486225dd265"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/01f581cc-09a5-4652-ab7a-1dac084876f1"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "11:45",
+     "c": "Ringen",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/93f3e5d6-3805-4ffa-982f-f01a952a3c41"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/c6cb6ff7-3468-45f5-b42e-813ebfa75ca3"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "20:45",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/3582d2ff-44c2-4eaf-a590-0ca009733e62"
+    },
+    {
+     "d": "2027-01-02",
+     "t": "21:00",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/36b817cf-9cbc-46bb-a6f2-92f57db4597e"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "20:15",
+     "c": "Ringen",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2439/3efaa9eb-4373-48bb-a918-1b9380e30fe7"
+    }
+   ],
+   "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002085-1000033842.mp4",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "Ebenezer",
+   "year": "",
+   "rt": "55%",
+   "imdb": "7.2",
+   "imdbId": "tt38773219",
+   "ratingsAt": "2026-12-27T23:52:55.203Z",
    "city": "Oslo"
   },
   {
    "title": "DAR-E-NIJAAT - The Movie (Final Conclusion)",
-   "url": "https://www.nfkino.no/film/dar-e-nijaat-movie-final-conclusion",
+   "url": "https://www.nfkino.no/film/dar-e-nijaat-movie-final-conclusion?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003645-1000037702.jpg?itok=Ttm-Ca9l",
    "genres": [
     "Drama",
@@ -5933,12 +5971,12 @@
    "origChecked": true,
    "orig": "Dar-E-Nijaat - The Movie",
    "year": "",
-   "ratingsAt": "2026-12-26T20:53:37.634Z",
+   "ratingsAt": "2026-12-27T23:52:55.403Z",
    "city": "Oslo"
   },
   {
    "title": "Velkommen til familien",
-   "url": "https://www.nfkino.no/film/velkommen-til-familien",
+   "url": "https://www.nfkino.no/film/velkommen-til-familien?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002109-1000036116.jpg?itok=9Xyi5YXg",
    "genres": [
     "Drama",
@@ -6048,12 +6086,13 @@
    "year": "",
    "rt": "",
    "imdb": "7.6",
-   "ratingsAt": "2026-12-26T20:53:37.690Z",
+   "imdbId": "tt6041174",
+   "ratingsAt": "2026-12-27T23:52:55.449Z",
    "city": "Oslo"
   },
   {
    "title": "Hexe: det magiske riket",
-   "url": "https://www.nfkino.no/film/hexe-det-magiske-riket",
+   "url": "https://www.nfkino.no/film/hexe-det-magiske-riket?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001702-1000036810.jpg?itok=mWbGAlSx",
    "genres": [
     "Familiefilm"
@@ -6120,12 +6159,13 @@
    "year": "",
    "rt": "10%",
    "imdb": "5.5",
-   "ratingsAt": "2026-12-26T20:53:37.745Z",
+   "imdbId": "tt0107107",
+   "ratingsAt": "2026-12-27T23:52:55.493Z",
    "city": "Oslo"
   },
   {
    "title": "Wild Horse Nine",
-   "url": "https://www.nfkino.no/film/wild-horse-nine",
+   "url": "https://www.nfkino.no/film/wild-horse-nine?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-10/gmnt-e9ae32721e-176680-vst-6adb411219e8f.jpeg?itok=vdWIe-OD",
    "genres": [
     "Drama",
@@ -6211,12 +6251,13 @@
    "year": "",
    "rt": "93%",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:37.800Z",
+   "imdbId": "tt15799564",
+   "ratingsAt": "2026-12-27T23:52:55.538Z",
    "city": "Oslo"
   },
   {
    "title": "Katten med hatten",
-   "url": "https://www.nfkino.no/film/katten-med-hatten",
+   "url": "https://www.nfkino.no/film/katten-med-hatten?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1117595-1000028340.jpg?itok=YBsWxZl5",
    "genres": [
     "Komedie",
@@ -6276,12 +6317,13 @@
    "year": "",
    "rt": "11%",
    "imdb": "4.2",
-   "ratingsAt": "2026-12-26T20:53:37.861Z",
+   "imdbId": "tt0312528",
+   "ratingsAt": "2026-12-27T23:52:55.590Z",
    "city": "Oslo"
   },
   {
    "title": "You Can See Everything",
-   "url": "https://www.nfkino.no/film/you-can-see-everything",
+   "url": "https://www.nfkino.no/film/you-can-see-everything?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003489-1000036510.jpg?itok=lioxRD8E",
    "genres": [
     "Dokumentar",
@@ -6342,12 +6384,13 @@
    "year": "",
    "rt": "97%",
    "imdb": "7.9",
-   "ratingsAt": "2026-12-26T20:53:37.936Z",
+   "imdbId": "tt45368240",
+   "ratingsAt": "2026-12-27T23:52:55.640Z",
    "city": "Oslo"
   },
   {
    "title": "Everybody Digs Bill Evans",
-   "url": "https://www.nfkino.no/film/everybody-digs-bill-evans",
+   "url": "https://www.nfkino.no/film/everybody-digs-bill-evans?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002636-1000035809.jpg?itok=0u0zjGby",
    "genres": [
     "Drama"
@@ -6383,12 +6426,13 @@
    "year": "",
    "rt": "97%",
    "imdb": "7.0",
-   "ratingsAt": "2026-12-26T20:53:38.050Z",
+   "imdbId": "tt34347792",
+   "ratingsAt": "2026-12-27T23:52:55.685Z",
    "city": "Oslo"
   },
   {
    "title": "The Met Opera: SAMSON ET DALILA (Saint-Saëns)",
-   "url": "https://www.nfkino.no/film/met-opera-samson-et-dalila-saint-saens",
+   "url": "https://www.nfkino.no/film/met-opera-samson-et-dalila-saint-saens?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003083-1000031115.jpg?itok=Bz7L2tCN",
    "genres": [
     "Opera"
@@ -6413,12 +6457,12 @@
    "origChecked": true,
    "orig": "The Met Opera: SAMSON ET DALILA (Saint-Saëns)",
    "year": "",
-   "ratingsAt": "2026-12-27T00:46:58.868Z",
+   "ratingsAt": "2026-12-27T23:52:55.888Z",
    "city": "Oslo"
   },
   {
    "title": "Focker In-Law",
-   "url": "https://www.nfkino.no/film/focker-law",
+   "url": "https://www.nfkino.no/film/focker-law?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100001367-1000033786.jpg?itok=2Olpz6t-",
    "genres": [
     "Komedie"
@@ -6533,12 +6577,13 @@
    "year": "",
    "rt": "38%",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:37.995Z",
+   "imdbId": "tt34966140",
+   "ratingsAt": "2026-12-27T23:52:55.940Z",
    "city": "Oslo"
   },
   {
    "title": "King - Hindi",
-   "url": "https://www.nfkino.no/film/king-hindi",
+   "url": "https://www.nfkino.no/film/king-hindi?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003584-1000036857.jpg?itok=xk2WNIjo",
    "genres": [
     "Action",
@@ -6582,12 +6627,13 @@
    "year": "",
    "rt": "94%",
    "imdb": "9.0",
-   "ratingsAt": "2026-12-26T20:53:37.414Z",
+   "imdbId": "tt0167260",
+   "ratingsAt": "2026-12-27T23:52:56.025Z",
    "city": "Oslo"
   },
   {
    "title": "Málagagaten",
-   "url": "https://www.nfkino.no/film/malagagaten",
+   "url": "https://www.nfkino.no/film/malagagaten?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002184-1000034178.jpg?itok=dC5oReiU",
    "genres": [
     "Drama",
@@ -6615,12 +6661,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:38.106Z",
+   "imdbId": "tt32429174",
+   "ratingsAt": "2026-12-27T23:52:56.074Z",
    "city": "Oslo"
   },
   {
    "title": "Markens grøde",
-   "url": "https://www.nfkino.no/film/markens-grode",
+   "url": "https://www.nfkino.no/film/markens-grode?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-12/gmnt-169f91a1d2-176680-vst-6b1277ed91cb3.jpeg?itok=FeWAt8Z9",
    "genres": [
     "Drama"
@@ -6672,12 +6719,13 @@
    "year": "",
    "rt": "",
    "imdb": "6.5",
-   "ratingsAt": "2026-12-26T20:53:38.162Z",
+   "imdbId": "tt0011440",
+   "ratingsAt": "2026-12-27T23:52:56.128Z",
    "city": "Oslo"
   },
   {
    "title": "Violent Night 2",
-   "url": "https://www.nfkino.no/film/violent-night-2",
+   "url": "https://www.nfkino.no/film/violent-night-2?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1158545-1000032917.jpg?itok=jnVnC55w",
    "genres": [
     "Komedie",
@@ -6689,14 +6737,6 @@
     "Saga"
    ],
    "shows": [
-    {
-     "d": "2026-12-27",
-     "t": "21:00",
-     "c": "Saga",
-     "r": "6",
-     "v": "Eng. tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/0c2c9a09-8b49-48bb-95b0-32ce0cc45241"
-    },
     {
      "d": "2026-12-30",
      "t": "21:00",
@@ -6721,12 +6761,13 @@
    "year": "",
    "rt": "43%",
    "imdb": "6.4",
-   "ratingsAt": "2026-12-26T20:53:38.220Z",
+   "imdbId": "tt32432428",
+   "ratingsAt": "2026-12-27T23:52:56.173Z",
    "city": "Oslo"
   },
   {
    "title": "Primetime",
-   "url": "https://www.nfkino.no/film/primetime",
+   "url": "https://www.nfkino.no/film/primetime?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003305-1000034515.jpg?itok=udnRnitM",
    "genres": [
     "Drama"
@@ -6802,12 +6843,13 @@
    "year": "",
    "rt": "87%",
    "imdb": "7.0",
-   "ratingsAt": "2026-12-26T20:53:38.273Z",
+   "imdbId": "tt34206385",
+   "ratingsAt": "2026-12-27T23:52:56.218Z",
    "city": "Oslo"
   },
   {
    "title": "Jul med Astrid Lindgren",
-   "url": "https://www.nfkino.no/film/jul-med-astrid-lindgren-0",
+   "url": "https://www.nfkino.no/film/jul-med-astrid-lindgren-0?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-1149207-1000001999.png?itok=YJslNZsj",
    "genres": [],
    "len": "52 min",
@@ -6848,12 +6890,13 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "ratingsAt": "2026-12-26T20:53:38.326Z",
+   "imdbId": "tt22148456",
+   "ratingsAt": "2026-12-27T23:52:56.266Z",
    "city": "Oslo"
   },
   {
    "title": "Nyttårskonsert med Berliner Philharmoniker 2026",
-   "url": "https://www.nfkino.no/film/nyttarskonsert-med-berliner-philharmoniker-2026",
+   "url": "https://www.nfkino.no/film/nyttarskonsert-med-berliner-philharmoniker-2026?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/media-images/2026-07/gmnt-3027f812b8-26-vst-6a4cf469c0523.jpeg?itok=v11vv7x-",
    "genres": [
     "Musikkfilm"
@@ -6878,12 +6921,12 @@
    "origChecked": true,
    "orig": "New Year’s Eve Concert with the Berliner Philharmoniker",
    "year": "",
-   "ratingsAt": "2026-12-26T20:53:38.546Z",
+   "ratingsAt": "2026-12-27T23:52:56.505Z",
    "city": "Oslo"
   },
   {
    "title": "Suser avgårde",
-   "url": "https://www.nfkino.no/film/suser-avgarde",
+   "url": "https://www.nfkino.no/film/suser-avgarde?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100000645-1000034180.jpg?itok=GJm4lG7C",
    "genres": [
     "Drama",
@@ -6895,14 +6938,6 @@
     "Saga"
    ],
    "shows": [
-    {
-     "d": "2026-12-27",
-     "t": "21:00",
-     "c": "Saga",
-     "r": "5",
-     "v": "Norsk tale, Norsk tekst",
-     "u": "https://www.nfkino.no/screening/1001/376cd1d7-948b-486d-94c9-9b6d44c9aa2e"
-    },
     {
      "d": "2026-12-28",
      "t": "21:00",
@@ -6933,12 +6968,12 @@
    "origChecked": true,
    "orig": "Suser avgårde",
    "year": "",
-   "ratingsAt": "2026-12-26T20:53:38.762Z",
+   "ratingsAt": "2026-12-27T23:52:56.686Z",
    "city": "Oslo"
   },
   {
    "title": "Sangen fra skogene",
-   "url": "https://www.nfkino.no/film/sangen-fra-skogene",
+   "url": "https://www.nfkino.no/film/sangen-fra-skogene?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100002619-1000031742.jpg?itok=kdA9ZJFm",
    "genres": [
     "Dokumentar"
@@ -6971,12 +7006,12 @@
    "origChecked": true,
    "orig": "Le chant des forêts",
    "year": "",
-   "ratingsAt": "2026-12-26T20:53:38.979Z",
+   "ratingsAt": "2026-12-27T23:52:56.883Z",
    "city": "Oslo"
   },
   {
    "title": "Pavalakkili – Ponkal hos Bestemor",
-   "url": "https://www.nfkino.no/film/pavalakkili-ponkal-hos-bestemor",
+   "url": "https://www.nfkino.no/film/pavalakkili-ponkal-hos-bestemor?city=oslo",
    "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003619-1000037753.jpg?itok=M6uUUmx6",
    "genres": [
     "Familiefilm"
@@ -7009,7 +7044,7 @@
    "origChecked": true,
    "orig": "பவழக்கிளி – அம்மம்மா வீட்டுப் பொங்கல்",
    "year": "",
-   "ratingsAt": "2026-12-26T20:53:39.332Z",
+   "ratingsAt": "2026-12-27T23:52:57.070Z",
    "city": "Oslo"
   }
  ],
@@ -9828,7 +9863,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Kurt Nilsen",
+   "title": "Kurt Nilsen - 2027",
    "venue": "Kilden",
    "url": "https://kilden.com/program/52685-kurt-nilsen/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F52685%2Fsquare.webp?version=07mBELGpPRODLX64Ts/JWg==",
@@ -9893,7 +9928,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Adam Douglas - An American Holiday",
+   "title": "Adam Douglas - An American Holiday - 10-årsjubileum 2027",
    "venue": "Kilden",
    "url": "https://kilden.com/program/52372-adam-douglas-an-american-holiday/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F52372%2Fsquare.webp?version=79sCZD8l3CF5iym6dmb0pA==",
@@ -10835,11 +10870,6 @@
  },
  "sun": [
   {
-   "date": "2026-12-26",
-   "rise": "2026-12-26T09:19+01:00",
-   "set": "2026-12-26T15:15+01:00"
-  },
-  {
    "date": "2026-12-27",
    "rise": "2026-12-27T09:19+01:00",
    "set": "2026-12-27T15:16+01:00"
@@ -10853,6 +10883,11 @@
    "date": "2026-12-29",
    "rise": "2026-12-29T09:19+01:00",
    "set": "2026-12-29T15:18+01:00"
+  },
+  {
+   "date": "2026-12-30",
+   "rise": "2026-12-30T09:19+01:00",
+   "set": "2026-12-30T15:19+01:00"
   }
  ],
  "latter": [
@@ -11080,7 +11115,7 @@
  "waste": [
   {
    "type": "Restavfall",
-   "next": "2026-12-27",
+   "next": "2026-12-28",
    "freq": "3 ganger i uken",
    "estimated": true
   },
@@ -11741,13 +11776,12 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": null,
-  "time": "2026-12-27T19:41:00.000Z"
+  "time": "2026-12-27T23:45:00.000Z"
  },
  "loppis": [
   {
    "title": "Birkelunden Marked",
    "dates": [
-    "2026-12-27",
     "2027-01-03"
    ],
    "time": "12–16",
@@ -11758,7 +11792,6 @@
   {
    "title": "Søndagsmarkedet ved Blå",
    "dates": [
-    "2026-12-27",
     "2027-01-03"
    ],
    "time": "12–17",
@@ -12188,72 +12221,6 @@
   }
  ],
  "grieghallen": [
-  {
-   "title": "Beyond the Gates XV - Grieghallen Wednesday",
-   "venue": "Grieghallen, Griegsalen",
-   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-wednesday-tickets/811901603?language=en-us",
-   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
-   "times": [
-    "2027-07-28T17:30"
-   ],
-   "hint": "Music",
-   "city": "Bergen"
-  },
-  {
-   "title": "Beyond the Gates XV - 4 Day Festival Pass SILVER",
-   "venue": "Grieghallen, Griegsalen",
-   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-4-day-festival-pass-silver-tickets/1610392042?language=en-us",
-   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
-   "times": [
-    "2027-07-28T19:00"
-   ],
-   "hint": "Music Rock",
-   "city": "Bergen"
-  },
-  {
-   "title": "Beyond the Gates XV - 4 Day Festival Pass GOLD",
-   "venue": "Grieghallen, Griegsalen",
-   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-4-day-festival-pass-gold-tickets/1758961517?language=en-us",
-   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
-   "times": [
-    "2027-07-28T19:00"
-   ],
-   "hint": "Music Rock",
-   "city": "Bergen"
-  },
-  {
-   "title": "Beyond the Gates XV - Grieghallen Thursday",
-   "venue": "Grieghallen, Griegsalen",
-   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-thursday-tickets/1750948998?language=en-us",
-   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
-   "times": [
-    "2027-07-29T17:30"
-   ],
-   "hint": "Music",
-   "city": "Bergen"
-  },
-  {
-   "title": "Beyond the Gates XV - Grieghallen Friday",
-   "venue": "Grieghallen, Griegsalen",
-   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-friday-tickets/1757908723?language=en-us",
-   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
-   "times": [
-    "2027-07-30T17:30"
-   ],
-   "hint": "Music",
-   "city": "Bergen"
-  },
-  {
-   "title": "Beyond the Gates XV - Grieghallen Saturday",
-   "venue": "Grieghallen, Griegsalen",
-   "url": "https://www.ticketmaster.no/event/beyond-the-gates-xv-grieghallen-saturday-tickets/207659191?language=en-us",
-   "img": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_3_2.jpg",
-   "times": [
-    "2027-07-31T17:30"
-   ],
-   "hint": "Music Rock",
-   "city": "Bergen"
-  },
   {
    "title": "Eikanger-Bjørsvik : Nyttårskonsert på sjølvaste nyttårsaften",
    "venue": "Grieghallen",
@@ -13310,18 +13277,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Slomosa",
-   "venue": "Sentrum Scene",
-   "url": "https://www.ticketmaster.no/event/1097631582?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Slomosa_300127_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Slomosa_300127_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_YW1wzW9gB?tr=w-600",
-   "times": [
-    "2027-01-30T19:00"
-   ],
-   "hint": "tundrarock stonerrock",
-   "about": "Med det Spellemann-vinnende andrealbumet *Tundra Rock* i bagasjen spilte Slomosa hele 100 konserter i Europa og Nord-Amerika i 2025, med egne utsolgte headlinerkonserter og turneer med blant andre Alkaline Trio, Helmet, ",
-   "city": "Oslo"
-  },
-  {
    "title": "Lumsk",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/62035846?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Lumsk_300127_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Lumsk_300127_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -13331,6 +13286,18 @@
    ],
    "hint": "folkrock progressivemetal",
    "about": "Siden starten i Trondheim i 1999 har Lumsk skapt sitt helt eget musikalske univers – der norsk kulturarv, litteratur og folkemusikk møter tunge riff, progressive arrangementer og sterke atmosfæriske landskap. Fra den mar",
+   "city": "Oslo"
+  },
+  {
+   "title": "Slomosa",
+   "venue": "Sentrum Scene",
+   "url": "https://www.ticketmaster.no/event/1097631582?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Slomosa_300127_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Slomosa_300127_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_YW1wzW9gB?tr=w-600",
+   "times": [
+    "2027-01-30T19:00"
+   ],
+   "hint": "tundrarock stonerrock",
+   "about": "Med det Spellemann-vinnende andrealbumet *Tundra Rock* i bagasjen spilte Slomosa hele 100 konserter i Europa og Nord-Amerika i 2025, med egne utsolgte headlinerkonserter og turneer med blant andre Alkaline Trio, Helmet, ",
    "city": "Oslo"
   },
   {
@@ -13430,18 +13397,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Elder",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1271421081",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_wuxIGZ3OG?tr=w-600",
-   "times": [
-    "2027-02-09T19:00"
-   ],
-   "hint": "stonermetal psychedelicrock prog",
-   "about": "Elder har en unik evne til å absorbere og utforske impulser fra et mangfold av sjangre, uten å falle i fellen av ren pastisj eller miste sitt eget særpreg. Gjennom de siste tjue årene har Elder perfeksjonert kunsten å ko",
-   "city": "Oslo"
-  },
-  {
    "title": "Signs of the Swarm",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/1782300199?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Signs_Of_The_Swarm_090227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Signs_Of_The_Swarm_090227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -13451,6 +13406,18 @@
    ],
    "hint": "deathcore metal",
    "about": "Signs of the Swarm er aktuelle med sitt kritikerroste sjettealbum *To Rid Myself of Truth*, som ble sluppet i fjor. Albumet viser et band som nå henter like mye inspirasjon fra Meshuggah, Gojira og Fear Factory som fra d",
+   "city": "Oslo"
+  },
+  {
+   "title": "Elder",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/1271421081",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_wuxIGZ3OG?tr=w-600",
+   "times": [
+    "2027-02-09T19:00"
+   ],
+   "hint": "stonermetal psychedelicrock prog",
+   "about": "Elder har en unik evne til å absorbere og utforske impulser fra et mangfold av sjangre, uten å falle i fellen av ren pastisj eller miste sitt eget særpreg. Gjennom de siste tjue årene har Elder perfeksjonert kunsten å ko",
    "city": "Oslo"
   },
   {
@@ -13490,18 +13457,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Ondt Blod",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1071046363?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Ondt_Blod_120227_Billettsalg&utm_campaign=NO_Rockefeller_Ondt_Blod_120227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_YFb2MTc4_?tr=w-600",
-   "times": [
-    "2027-02-12T19:00"
-   ],
-   "hint": "hardcore rock",
-   "about": "Rett fra levra og rett fra hjertet. Ondt Blod spiller kokforbanna hardcore og fengende rock på nordnorsk. Full av nordnorsk jævelskap og samisk stolthet, spiller bandet låter om politisk undertrykkelse, rasisme og annen ",
-   "city": "Oslo"
-  },
-  {
    "title": "Pernille Haaland",
    "venue": "Sentrum Scene",
    "url": "https://www.ticketmaster.no/event/973941915?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Pernille_Haaland_120227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Pernille_Haaland_120227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -13511,6 +13466,18 @@
    ],
    "hint": "standup comedy",
    "about": "Showet er på engelsk. -- Award winning comedian Pernille Haaland (HBO Max, Netflix, Discovery, NRK, TV2) returns with a brand-new hour of stand-up – cool, cutting, and unapologetically Nordic. From the surreal experience",
+   "city": "Oslo"
+  },
+  {
+   "title": "Ondt Blod",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/1071046363?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Ondt_Blod_120227_Billettsalg&utm_campaign=NO_Rockefeller_Ondt_Blod_120227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_YFb2MTc4_?tr=w-600",
+   "times": [
+    "2027-02-12T19:00"
+   ],
+   "hint": "hardcore rock",
+   "about": "Rett fra levra og rett fra hjertet. Ondt Blod spiller kokforbanna hardcore og fengende rock på nordnorsk. Full av nordnorsk jævelskap og samisk stolthet, spiller bandet låter om politisk undertrykkelse, rasisme og annen ",
    "city": "Oslo"
   },
   {
@@ -13610,18 +13577,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Tarja",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/194887206?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Tarja_180227_Billettsalg&utm_campaign=NO_Rockefeller_Tarja_180227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_TRwmXbBO6?tr=w-600",
-   "times": [
-    "2027-02-18T19:00"
-   ],
-   "hint": "symphonicmetal heavymetal",
-   "about": "Tarja regnes som en av de mest definerende stemmene innen symfonisk- og heavy metal, og fikk først internasjonal anerkjennelse som grunnlegger og frontvokalist i Nightwish. Som klassisk utdannet sopran kombinerte hun ope",
-   "city": "Oslo"
-  },
-  {
    "title": "The Flower Kings",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/909404968?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_The_Flower_Kings_180227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_The_Flower_Kings_180227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -13634,15 +13589,15 @@
    "city": "Oslo"
   },
   {
-   "title": "Uncle Acid and the Deadbeats",
+   "title": "Tarja",
    "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1551932915?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Uncle_Acid_and_the_Deadbeats_190227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Uncle_Acid_and_the_Deadbeats_190227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_ZkR4dxBgT?tr=w-600",
+   "url": "https://www.ticketmaster.no/event/194887206?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Tarja_180227_Billettsalg&utm_campaign=NO_Rockefeller_Tarja_180227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_TRwmXbBO6?tr=w-600",
    "times": [
-    "2027-02-19T19:00"
+    "2027-02-18T19:00"
    ],
-   "hint": "psychedelicrock doom stoner",
-   "about": "Etter debuten i 2010 kom gjennombruddet med *Blood Lust* i 2011, og både fans og kritikere har fortsatt å juble over bandets utgivelser. Uncle Acid and the Deadbeats, som også er kjent for sine fantastiske livekonserter,",
+   "hint": "symphonicmetal heavymetal",
+   "about": "Tarja regnes som en av de mest definerende stemmene innen symfonisk- og heavy metal, og fikk først internasjonal anerkjennelse som grunnlegger og frontvokalist i Nightwish. Som klassisk utdannet sopran kombinerte hun ope",
    "city": "Oslo"
   },
   {
@@ -13670,15 +13625,15 @@
    "city": "Oslo"
   },
   {
-   "title": "Bloodred Hourglass",
-   "venue": "John Dee",
-   "url": "https://www.ticketmaster.no/event/1436068332?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bloodred%2BHourglass_200227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bloodred%2BHourglass_200227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_znbXeyaDg?tr=w-600",
+   "title": "Uncle Acid and the Deadbeats",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/1551932915?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Uncle_Acid_and_the_Deadbeats_190227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Uncle_Acid_and_the_Deadbeats_190227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_ZkR4dxBgT?tr=w-600",
    "times": [
-    "2027-02-20T19:00"
+    "2027-02-19T19:00"
    ],
-   "hint": "melodicdeathmetal metalcore",
-   "about": "**Bloodred Hourglass:** Fra Mikkeli i Finland kommer Bloodred Hourglass (BRHG) – et band som har utviklet seg fra thrash og groove metal til å bli en markant kraft innen moderne melodisk death metal. Med seks album bak s",
+   "hint": "psychedelicrock doom stoner",
+   "about": "Etter debuten i 2010 kom gjennombruddet med *Blood Lust* i 2011, og både fans og kritikere har fortsatt å juble over bandets utgivelser. Uncle Acid and the Deadbeats, som også er kjent for sine fantastiske livekonserter,",
    "city": "Oslo"
   },
   {
@@ -13706,15 +13661,15 @@
    "city": "Oslo"
   },
   {
-   "title": "Amble",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/537509382?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Amble_210227_Billettsalg&utm_campaign=NO_Rockefeller_Amble_210227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_4tevkyqfx?tr=w-600",
+   "title": "Bloodred Hourglass",
+   "venue": "John Dee",
+   "url": "https://www.ticketmaster.no/event/1436068332?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bloodred%2BHourglass_200227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bloodred%2BHourglass_200227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_znbXeyaDg?tr=w-600",
    "times": [
-    "2027-02-21T19:00"
+    "2027-02-20T19:00"
    ],
-   "hint": "folk",
-   "about": "De slapp sitt etterlengtede debutalbum *Reverie* i mai 2025, og fulgte opp med EP-en *Hand Me Downs* senere på året. Nå har de nettopp sluppet singelen «Moral Victory», og mer ny musikk er på vei! Amble består av Robbie ",
+   "hint": "melodicdeathmetal metalcore",
+   "about": "**Bloodred Hourglass:** Fra Mikkeli i Finland kommer Bloodred Hourglass (BRHG) – et band som har utviklet seg fra thrash og groove metal til å bli en markant kraft innen moderne melodisk death metal. Med seks album bak s",
    "city": "Oslo"
   },
   {
@@ -13727,6 +13682,18 @@
    ],
    "hint": "rock metal prog",
    "about": "Den østerrikske gitaristen, komponisten og kreatøren Bernth har beveget seg mellom ekstrem metal, soundtrackarbeid, sessionjobber og virtuos instrumentalmusikk. Han har turnert med Belphegor, spilt inn gitar for Seiler u",
+   "city": "Oslo"
+  },
+  {
+   "title": "Amble",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/537509382?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Amble_210227_Billettsalg&utm_campaign=NO_Rockefeller_Amble_210227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_4tevkyqfx?tr=w-600",
+   "times": [
+    "2027-02-21T19:00"
+   ],
+   "hint": "folk",
+   "about": "De slapp sitt etterlengtede debutalbum *Reverie* i mai 2025, og fulgte opp med EP-en *Hand Me Downs* senere på året. Nå har de nettopp sluppet singelen «Moral Victory», og mer ny musikk er på vei! Amble består av Robbie ",
    "city": "Oslo"
   },
   {
@@ -13790,6 +13757,18 @@
    "city": "Oslo"
   },
   {
+   "title": "Rammsund",
+   "venue": "Sentrum Scene",
+   "url": "https://www.ticketmaster.no/event/1894912511?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Rammsund_260227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Rammsund_260227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_dSy_4NLzu?tr=w-600",
+   "times": [
+    "2027-02-26T19:00"
+   ],
+   "hint": "metal industrial",
+   "about": "**Rammsund** I over 20 år har Rammsund tatt i bruk Rammsteins musikk og beinføring, med tekster på klingende nynorsk. Kultfenomenet er hardt, fett og brutalt, og har en større dose godt humør enn metalband flest. Du tren",
+   "city": "Oslo"
+  },
+  {
    "title": "Johndoe",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/543393956?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Johndoe_260227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Johndoe_260227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -13811,18 +13790,6 @@
    ],
    "hint": "indiepop",
    "about": "APHACA består av barndomsvennene Rumle, Bertram, Bertil og Noah, som fant hverandre musikalsk i Københavns brokvarterer. Med en upolert, analog rockelyd, sterke popmelodier og tekster som har truffet en hel generasjon, f",
-   "city": "Oslo"
-  },
-  {
-   "title": "Rammsund",
-   "venue": "Sentrum Scene",
-   "url": "https://www.ticketmaster.no/event/1894912511?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Rammsund_260227_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Rammsund_260227_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_dSy_4NLzu?tr=w-600",
-   "times": [
-    "2027-02-26T19:00"
-   ],
-   "hint": "metal industrial",
-   "about": "**Rammsund** I over 20 år har Rammsund tatt i bruk Rammsteins musikk og beinføring, med tekster på klingende nynorsk. Kultfenomenet er hardt, fett og brutalt, og har en større dose godt humør enn metalband flest. Du tren",
    "city": "Oslo"
   },
   {
@@ -13926,18 +13893,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Jacob Banks",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1502836727?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Jacob_Banks_040327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Jacob_Banks_040327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_FmK_VJoVK?tr=w-600",
-   "times": [
-    "2027-03-04T19:00"
-   ],
-   "hint": "soul rnb gospel",
-   "about": "Jacob Banks er født i Nigeria og oppvokst i London, og ble tidlig lagt merke til for sin gripende stemme og sine følelsesladde tekster. Musikken hans utforsker ofte temaer som identitet, kjærlighet og tilhørighet. Etter ",
-   "city": "Oslo"
-  },
-  {
    "title": "Bare Egil Band",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/544147356?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bare_Egil_Band_040327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bare_Egil_Band_040327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -13947,6 +13902,18 @@
    ],
    "hint": "singersongwriter comedy",
    "about": "Han har stått støtt på stedet hvil siden 1990. Nå kommer han tilbake til John Dee med nøyaktig det samme showet som for to år siden, som igjen var identisk med pre-corona-showet «Nå blir det snart corona-epidemi» fra 201",
+   "city": "Oslo"
+  },
+  {
+   "title": "Jacob Banks",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/1502836727?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Jacob_Banks_040327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Jacob_Banks_040327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_FmK_VJoVK?tr=w-600",
+   "times": [
+    "2027-03-04T19:00"
+   ],
+   "hint": "soul rnb gospel",
+   "about": "Jacob Banks er født i Nigeria og oppvokst i London, og ble tidlig lagt merke til for sin gripende stemme og sine følelsesladde tekster. Musikken hans utforsker ofte temaer som identitet, kjærlighet og tilhørighet. Etter ",
    "city": "Oslo"
   },
   {
@@ -14118,18 +14085,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Senjahopen",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1106210117?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Senjahopen_110327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Senjahopen_110327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_X1Eh5syneT?tr=w-600",
-   "times": [
-    "2027-03-11T19:00"
-   ],
-   "hint": "rock",
-   "about": "De har gitt ut en god stabel med låter som mer eller mindre beskriver et liv du enten skulle ønske at du levde eller som du er glad for at du slipper, og hvis du reiser hjem etter en konsert med dette orkesteret uten å h",
-   "city": "Oslo"
-  },
-  {
    "title": "Dagny",
    "venue": "Sentrum Scene",
    "url": "https://www.ticketmaster.no/event/1958383666?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Dagny_110327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Dagny_110327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -14141,6 +14096,18 @@
    ],
    "hint": "pop",
    "about": "Turneen følger Dagnys kritikerroste nyeste album, *Dancefloor Erotica*, et fryktløst og dansedrevet kapittel fra en artist som fortsetter å flytte grensene for sitt eget pop-univers. Aftenposten ga albumet terningkast 6 ",
+   "city": "Oslo"
+  },
+  {
+   "title": "Senjahopen",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/1106210117?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Senjahopen_110327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Senjahopen_110327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_X1Eh5syneT?tr=w-600",
+   "times": [
+    "2027-03-11T19:00"
+   ],
+   "hint": "rock",
+   "about": "De har gitt ut en god stabel med låter som mer eller mindre beskriver et liv du enten skulle ønske at du levde eller som du er glad for at du slipper, og hvis du reiser hjem etter en konsert med dette orkesteret uten å h",
    "city": "Oslo"
   },
   {
@@ -14216,6 +14183,18 @@
    "city": "Oslo"
   },
   {
+   "title": "Bokassa",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/249200124?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bokassa_200327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bokassa_200327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_9AwISbkQd?tr=w-600",
+   "times": [
+    "2027-03-20T19:00"
+   ],
+   "hint": "Rock",
+   "about": "Punkmetal-trioen har i en årrekke fusjonert flere av rockens undersjangre til sitt helt egne sound. Med fire kritikerroste album bak seg har de turnert med band som Clutch, Lagwagon, Mastodon, Therapy? og Metallica, og s",
+   "city": "Oslo"
+  },
+  {
    "title": "Chase Matthew",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/388185113?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Chase_Matthew_200327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Chase_Matthew_200327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -14240,18 +14219,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Bokassa",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/249200124?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bokassa_200327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Bokassa_200327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_9AwISbkQd?tr=w-600",
-   "times": [
-    "2027-03-20T19:00"
-   ],
-   "hint": "Rock",
-   "about": "Punkmetal-trioen har i en årrekke fusjonert flere av rockens undersjangre til sitt helt egne sound. Med fire kritikerroste album bak seg har de turnert med band som Clutch, Lagwagon, Mastodon, Therapy? og Metallica, og s",
-   "city": "Oslo"
-  },
-  {
    "title": "King Buffalo",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/1590739107?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_King_Buffalo_210327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_King_Buffalo_210327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -14264,18 +14231,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Eve",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1958764140?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Eve_121026_Billettsalg&utm_campaign=NO_Rockefeller_Eve_121026_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_IM1tag5PI?tr=w-600",
-   "times": [
-    "2027-03-23T19:00"
-   ],
-   "hint": "hiphop rap",
-   "about": "Med hits som «Who’s That Girl» og den Grammy-vinnende «Let Me Blow Ya Mind», tok *Scorpion* verden med storm og toppet albumlister verden over. Albumet befestet posisjonen hennes blant de aller største, og hadde et impon",
-   "city": "Oslo"
-  },
-  {
    "title": "Palaye Royale",
    "venue": "Sentrum Scene",
    "url": "https://www.ticketmaster.no/event/854370510?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Palaye_Royale_230327_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Palaye_Royale_230327_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -14285,6 +14240,18 @@
    ],
    "hint": "avantgarde rock deltalder",
    "about": "På den kommende turneen skal brødrene Remington Leith, Sebastian Danzig og Emerson Barrett fylle arenaer verden over og spille for over 80.000 publikummere. Det nye albumet slippes 22. januar, og første smakebit, «Lost I",
+   "city": "Oslo"
+  },
+  {
+   "title": "Eve",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/1958764140?brand=rockefeller&camefrom=CFC_NO_Rockefeller_Eve_121026_Billettsalg&utm_campaign=NO_Rockefeller_Eve_121026_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_IM1tag5PI?tr=w-600",
+   "times": [
+    "2027-03-23T19:00"
+   ],
+   "hint": "hiphop rap",
+   "about": "Med hits som «Who’s That Girl» og den Grammy-vinnende «Let Me Blow Ya Mind», tok *Scorpion* verden med storm og toppet albumlister verden over. Albumet befestet posisjonen hennes blant de aller største, og hadde et impon",
    "city": "Oslo"
   },
   {
@@ -14544,18 +14511,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Petra Marklund",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/2019520801?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Petra_Marklund_160427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Petra_Marklund_160427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_LrkjrYstL?tr=w-600",
-   "times": [
-    "2027-04-16T19:00"
-   ],
-   "hint": "pop",
-   "about": "Petra Marklund har gitt oss noen av svensk pops mest gjenkjennelige refrenger. Som September slo hun gjennom internasjonalt med «Cry for You», før hun under eget navn ga ut allsangfavoritten «Händerna mot himlen». I somm",
-   "city": "Oslo"
-  },
-  {
    "title": "RY X",
    "venue": "Sentrum Scene",
    "url": "https://www.ticketmaster.no/event/1938295720?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_RY_X_160427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_RY_X_160427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -14565,6 +14520,18 @@
    ],
    "hint": "singersongwriter indiefolk alternativepop",
    "about": "Den populære australske singer-songwriteren har passert 1 milliard streams på musikken sin, og har turnert og opptrådt verden over – på noen av klodens mest ikoniske scener. Han har samarbeidet med orkestre og institusjo",
+   "city": "Oslo"
+  },
+  {
+   "title": "Petra Marklund",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/2019520801?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Petra_Marklund_160427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Petra_Marklund_160427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_LrkjrYstL?tr=w-600",
+   "times": [
+    "2027-04-16T19:00"
+   ],
+   "hint": "pop",
+   "about": "Petra Marklund har gitt oss noen av svensk pops mest gjenkjennelige refrenger. Som September slo hun gjennom internasjonalt med «Cry for You», før hun under eget navn ga ut allsangfavoritten «Händerna mot himlen». I somm",
    "city": "Oslo"
   },
   {
@@ -14736,18 +14703,6 @@
    "city": "Oslo"
   },
   {
-   "title": "Ministry",
-   "venue": "Rockefeller",
-   "url": "https://www.ticketmaster.no/event/1304173100?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Ministry_280427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Ministry_280427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_2djIZg3T2?tr=w-600",
-   "times": [
-    "2027-04-28T19:00"
-   ],
-   "hint": "industrial metal",
-   "about": "Alt kulminerer på Ministrys avskjedsalbum *Hate To Go (Take Out Or Delivery)*, som slippes 30. oktober. Første smakebit er singelen «Burned Out», som slippes sammen med en tilhørende musikkvideo. Onsdag 28. april 2027 in",
-   "city": "Oslo"
-  },
-  {
    "title": "Ben Caplan",
    "venue": "John Dee",
    "url": "https://www.ticketmaster.no/event/253342560?brand=johndee&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Ben_Caplan_280427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Ben_Caplan_280427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
@@ -14760,15 +14715,15 @@
    "city": "Oslo"
   },
   {
-   "title": "Lukas Graham",
-   "venue": "Sentrum Scene",
-   "url": "https://www.ticketmaster.no/event/298364638?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Lukas_Graham_290427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Lukas_Graham_290427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_MsiWqfQ6g?tr=w-600",
+   "title": "Ministry",
+   "venue": "Rockefeller",
+   "url": "https://www.ticketmaster.no/event/1304173100?brand=rockefeller&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Ministry_280427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Ministry_280427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_2djIZg3T2?tr=w-600",
    "times": [
-    "2027-04-29T19:00"
+    "2027-04-28T19:00"
    ],
-   "hint": "pop",
-   "about": "Lukas Graham har for lengst etablert seg som en av Danmarks største internasjonale musikksuksesser. Med sin karakteristiske stemme, personlige låter og globale hits har Lukas Forchhammer og bandet nådd et publikum langt ",
+   "hint": "industrial metal",
+   "about": "Alt kulminerer på Ministrys avskjedsalbum *Hate To Go (Take Out Or Delivery)*, som slippes 30. oktober. Første smakebit er singelen «Burned Out», som slippes sammen med en tilhørende musikkvideo. Onsdag 28. april 2027 in",
    "city": "Oslo"
   },
   {
@@ -14793,6 +14748,18 @@
    ],
    "hint": "indie-rock indie-pop",
    "about": "Få skriver om rus, ensomhet og livet på byens skyggeside slik Charlie Skien gjør. Han ser på folk som faller utenfor med et blikk som aldri dømmer, med humor og knivskarp presisjon, og med en av de mest gjenkjennelige st",
+   "city": "Oslo"
+  },
+  {
+   "title": "Lukas Graham",
+   "venue": "Sentrum Scene",
+   "url": "https://www.ticketmaster.no/event/298364638?brand=sentrumscene&camefrom=CFC_NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Lukas_Graham_290427_Billettsalg&utm_campaign=NO_Rockefeller%2BSentrum%2BScene%2BJohn%2BDee_Lukas_Graham_290427_Billettsalg&utm_content=NO&utm_medium=referral&utm_source=Website",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_MsiWqfQ6g?tr=w-600",
+   "times": [
+    "2027-04-29T19:00"
+   ],
+   "hint": "pop",
+   "about": "Lukas Graham har for lengst etablert seg som en av Danmarks største internasjonale musikksuksesser. Med sin karakteristiske stemme, personlige låter og globale hits har Lukas Forchhammer og bandet nådd et publikum langt ",
    "city": "Oslo"
   },
   {
