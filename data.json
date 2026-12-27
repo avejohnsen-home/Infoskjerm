@@ -1,90 +1,45 @@
 {
- "updated": "2026-12-26T20:52:59.963Z",
+ "updated": "2026-12-27T00:46:51.268Z",
  "errors": [],
  "weather": {
   "now": {
-   "date": "2026-12-26",
-   "h": 21,
+   "date": "2026-12-27",
+   "h": 1,
    "temp": 8,
-   "wind": 7,
-   "sym": "lightrain",
-   "rain": 0.1,
+   "wind": 6,
+   "sym": "heavyrain",
+   "rain": 1.7,
    "span": 1
   },
   "days": [
    {
-    "date": "2026-12-26",
-    "hours": [
-     {
-      "date": "2026-12-26",
-      "h": 21,
-      "temp": 8,
-      "wind": 7,
-      "sym": "lightrain",
-      "rain": 0.1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-26",
-      "h": 22,
-      "temp": 8,
-      "wind": 8,
-      "sym": "lightrain",
-      "rain": 0.2,
-      "span": 1
-     },
-     {
-      "date": "2026-12-26",
-      "h": 23,
-      "temp": 8,
-      "wind": 8,
-      "sym": "rain",
-      "rain": 0.4,
-      "span": 1
-     }
-    ],
-    "max": 8,
-    "min": 8,
-    "rain": 0.7,
-    "sym": "lightrain"
-   },
-   {
     "date": "2026-12-27",
     "hours": [
-     {
-      "date": "2026-12-27",
-      "h": 0,
-      "temp": 8,
-      "wind": 8,
-      "sym": "heavyrain",
-      "rain": 1.3,
-      "span": 1
-     },
      {
       "date": "2026-12-27",
       "h": 1,
       "temp": 8,
       "wind": 6,
       "sym": "heavyrain",
-      "rain": 1.4,
+      "rain": 1.7,
       "span": 1
      },
      {
       "date": "2026-12-27",
       "h": 2,
       "temp": 8,
-      "wind": 5,
+      "wind": 7,
       "sym": "heavyrain",
-      "rain": 2.1,
+      "rain": 2.4,
       "span": 1
      },
      {
       "date": "2026-12-27",
       "h": 3,
-      "temp": 7,
-      "wind": 4,
+      "temp": 8,
+      "wind": 5,
       "sym": "heavyrain",
-      "rain": 1.7,
+      "rain": 1.4,
       "span": 1
      },
      {
@@ -93,7 +48,7 @@
       "temp": 7,
       "wind": 1,
       "sym": "lightrain",
-      "rain": 0.2,
+      "rain": 0.3,
       "span": 1
      },
      {
@@ -128,14 +83,14 @@
       "h": 8,
       "temp": 6,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-27",
       "h": 9,
-      "temp": 4,
+      "temp": 5,
       "wind": 2,
       "sym": "fair_day",
       "rain": 0,
@@ -154,7 +109,7 @@
       "date": "2026-12-27",
       "h": 11,
       "temp": 4,
-      "wind": 1,
+      "wind": 2,
       "sym": "clearsky_day",
       "rain": 0,
       "span": 1
@@ -173,7 +128,7 @@
       "h": 13,
       "temp": 4,
       "wind": 2,
-      "sym": "fair_day",
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
@@ -191,7 +146,7 @@
       "h": 15,
       "temp": 3,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "clearsky_night",
       "rain": 0,
       "span": 1
      },
@@ -218,7 +173,7 @@
       "h": 18,
       "temp": 2,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -227,7 +182,7 @@
       "h": 19,
       "temp": 2,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -235,9 +190,9 @@
       "date": "2026-12-27",
       "h": 20,
       "temp": 3,
-      "wind": 3,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
       "span": 1
      },
      {
@@ -245,16 +200,16 @@
       "h": 21,
       "temp": 3,
       "wind": 2,
-      "sym": "lightrain",
-      "rain": 0.2,
+      "sym": "partlycloudy_night",
+      "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-27",
       "h": 22,
       "temp": 3,
-      "wind": 1,
-      "sym": "cloudy",
+      "wind": 2,
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
@@ -270,8 +225,8 @@
     ],
     "max": 8,
     "min": 2,
-    "rain": 7.2,
-    "sym": "fair_day"
+    "rain": 5.9,
+    "sym": "partlycloudy_day"
    },
    {
     "date": "2026-12-28",
@@ -279,7 +234,16 @@
      {
       "date": "2026-12-28",
       "h": 0,
-      "temp": 4,
+      "temp": 3,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-28",
+      "h": 1,
+      "temp": 3,
       "wind": 1,
       "sym": "lightrain",
       "rain": 0.2,
@@ -287,8 +251,26 @@
      },
      {
       "date": "2026-12-28",
-      "h": 1,
-      "temp": 4,
+      "h": 2,
+      "temp": 3,
+      "wind": 1,
+      "sym": "lightrain",
+      "rain": 0.2,
+      "span": 1
+     },
+     {
+      "date": "2026-12-28",
+      "h": 3,
+      "temp": 3,
+      "wind": 2,
+      "sym": "lightrain",
+      "rain": 0.2,
+      "span": 1
+     },
+     {
+      "date": "2026-12-28",
+      "h": 4,
+      "temp": 3,
       "wind": 1,
       "sym": "lightrain",
       "rain": 0.3,
@@ -296,35 +278,8 @@
      },
      {
       "date": "2026-12-28",
-      "h": 2,
-      "temp": 4,
-      "wind": 1,
-      "sym": "lightrain",
-      "rain": 0.4,
-      "span": 1
-     },
-     {
-      "date": "2026-12-28",
-      "h": 3,
-      "temp": 4,
-      "wind": 1,
-      "sym": "rain",
-      "rain": 0.5,
-      "span": 1
-     },
-     {
-      "date": "2026-12-28",
-      "h": 4,
-      "temp": 4,
-      "wind": 1,
-      "sym": "lightrain",
-      "rain": 0.1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-28",
       "h": 5,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -361,8 +316,8 @@
       "date": "2026-12-28",
       "h": 9,
       "temp": 3,
-      "wind": 2,
-      "sym": "partlycloudy_day",
+      "wind": 1,
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -370,8 +325,8 @@
       "date": "2026-12-28",
       "h": 10,
       "temp": 3,
-      "wind": 2,
-      "sym": "partlycloudy_day",
+      "wind": 1,
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -379,8 +334,8 @@
       "date": "2026-12-28",
       "h": 11,
       "temp": 3,
-      "wind": 2,
-      "sym": "partlycloudy_day",
+      "wind": 1,
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -396,7 +351,7 @@
      {
       "date": "2026-12-28",
       "h": 13,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
       "sym": "partlycloudy_day",
       "rain": 0,
@@ -406,35 +361,35 @@
       "date": "2026-12-28",
       "h": 14,
       "temp": 4,
-      "wind": 1,
-      "sym": "partlycloudy_day",
+      "wind": 2,
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 15,
-      "temp": 4,
+      "temp": 3,
       "wind": 1,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 16,
-      "temp": 4,
-      "wind": 2,
-      "sym": "partlycloudy_night",
+      "temp": 3,
+      "wind": 1,
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 17,
-      "temp": 4,
-      "wind": 2,
-      "sym": "fair_night",
+      "temp": 3,
+      "wind": 1,
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -443,14 +398,14 @@
       "h": 18,
       "temp": 4,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 19,
-      "temp": 3,
+      "temp": 4,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -461,7 +416,7 @@
       "h": 20,
       "temp": 3,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -470,7 +425,7 @@
       "h": 21,
       "temp": 3,
       "wind": 3,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -478,7 +433,7 @@
       "date": "2026-12-28",
       "h": 22,
       "temp": 3,
-      "wind": 4,
+      "wind": 3,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -486,16 +441,16 @@
      {
       "date": "2026-12-28",
       "h": 23,
-      "temp": 3,
-      "wind": 4,
-      "sym": "cloudy",
+      "temp": 2,
+      "wind": 3,
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      }
     ],
     "max": 4,
-    "min": 3,
-    "rain": 1.5,
+    "min": 2,
+    "rain": 0.9,
     "sym": "partlycloudy_day"
    },
    {
@@ -504,8 +459,8 @@
      {
       "date": "2026-12-29",
       "h": 0,
-      "temp": 3,
-      "wind": 4,
+      "temp": 2,
+      "wind": 3,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
@@ -513,17 +468,62 @@
      {
       "date": "2026-12-29",
       "h": 1,
-      "temp": 3,
+      "temp": 2,
       "wind": 3,
       "sym": "partlycloudy_night",
       "rain": 0,
-      "span": 6
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 2,
+      "temp": 2,
+      "wind": 3,
+      "sym": "partlycloudy_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 3,
+      "temp": 2,
+      "wind": 3,
+      "sym": "partlycloudy_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 4,
+      "temp": 2,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 5,
+      "temp": 1,
+      "wind": 2,
+      "sym": "partlycloudy_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 6,
+      "temp": 1,
+      "wind": 2,
+      "sym": "partlycloudy_night",
+      "rain": 0,
+      "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 7,
-      "temp": 2,
-      "wind": 2,
+      "temp": 1,
+      "wind": 1,
       "sym": "partlycloudy_day",
       "rain": 0,
       "span": 6
@@ -548,7 +548,7 @@
      }
     ],
     "max": 3,
-    "min": 2,
+    "min": 1,
     "rain": 0,
     "sym": "partlycloudy_day"
    },
@@ -684,6 +684,51 @@
     ],
     "max": 1,
     "min": 1,
+    "rain": 0,
+    "sym": "cloudy"
+   },
+   {
+    "date": "2027-01-02",
+    "hours": [
+     {
+      "date": "2027-01-02",
+      "h": 1,
+      "temp": 0,
+      "wind": 1,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-02",
+      "h": 7,
+      "temp": -1,
+      "wind": 1,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-02",
+      "h": 13,
+      "temp": 0,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     },
+     {
+      "date": "2027-01-02",
+      "h": 19,
+      "temp": 1,
+      "wind": 2,
+      "sym": "cloudy",
+      "rain": 0,
+      "span": 6
+     }
+    ],
+    "max": 1,
+    "min": -1,
     "rain": 0,
     "sym": "cloudy"
    }
@@ -1027,8 +1072,10 @@
    "len": "1 time 45 min",
    "age": "12 år",
    "cinemas": [
+    "Colosseum",
     "Gimle",
     "Ringen",
+    "Saga",
     "Symra",
     "Vika"
    ],
@@ -1232,6 +1279,30 @@
      "r": "2",
      "v": "4DX 2D, Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/32bccff5-9af8-4ef4-bb43-aeebf262f37e"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "10:30",
+     "c": "Saga",
+     "r": "6",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/cb392cfc-3cfa-4d2e-b2a1-fc6f52837e46"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "12:30",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst, Seniorkino",
+     "u": "https://www.nfkino.no/screening/1002/e4510e9e-5151-44c2-b437-655fc7ee0850"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:15",
+     "c": "Symra",
+     "r": "2",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/16462762-6d5f-4da3-ab6d-2bc3bf9808a5"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001524-1000030841.mp4",
@@ -1241,7 +1312,6 @@
    "year": "",
    "rt": "94%",
    "imdb": "7.4",
-   "imdbId": "tt29611136",
    "ratingsAt": "2026-12-26T20:53:36.307Z",
    "city": "Oslo"
   },
@@ -1256,6 +1326,7 @@
    "len": "2 timer 8 min",
    "age": "9 år",
    "cinemas": [
+    "Colosseum",
     "Gimle",
     "Ringen",
     "Saga",
@@ -1478,6 +1549,38 @@
      "r": "4",
      "v": "Eng. tale, Norsk tekst, Kinoklubb",
      "u": "https://www.nfkino.no/screening/1001/1d1275c0-b0e5-470a-afee-40d1fce1a775"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "12:00",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Eng. tale, Norsk tekst, Seniorkino, Kinoklubb",
+     "u": "https://www.nfkino.no/screening/1002/3f64f9c0-f1a7-4e10-af93-d6b21c22ff35"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "15:15",
+     "c": "Saga",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst, Kinoklubb",
+     "u": "https://www.nfkino.no/screening/1001/9e98c4ad-acd2-482a-8d92-f237f0ab8beb"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:30",
+     "c": "Vika",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst, Kinoklubb, Event, Panelsamtale",
+     "u": "https://www.nfkino.no/screening/2612/781000e4-f3b2-4129-b940-708382ad7ee7"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "21:00",
+     "c": "Saga",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst, Kinoklubb",
+     "u": "https://www.nfkino.no/screening/1001/28e972f5-6fe6-4965-92ea-04b285a7cd89"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100003125-1000034816.mp4",
@@ -1487,7 +1590,6 @@
    "year": "",
    "rt": "88%",
    "imdb": "",
-   "imdbId": "tt11995650",
    "ratingsAt": "2026-12-26T20:53:36.364Z",
    "city": "Oslo"
   },
@@ -1861,6 +1963,14 @@
      "r": "1",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/9122dd94-dbcc-469c-97f6-2582e7692e97"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:20",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/e9b4792b-928c-43d6-9c81-5815c81be88d"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001531-1000035137.mp4",
@@ -1870,7 +1980,6 @@
    "year": "",
    "rt": "",
    "imdb": "7.9",
-   "imdbId": "tt31378509",
    "ratingsAt": "2026-12-26T20:53:36.424Z",
    "city": "Oslo"
   },
@@ -2570,6 +2679,54 @@
      "r": "3",
      "v": "Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/d28a3d1f-ed47-431a-a2a7-0b40d42cf6c9"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "11:00",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/d8c562b8-3339-45b6-b5ab-6f103d5dc3c6"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "16:45",
+     "c": "Colosseum",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/5a1e2d3c-ef49-4171-8e7e-9d6a334ae1a5"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:00",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/8f5ae773-dcef-4b6a-aeae-bc2b9a522b67"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "19:45",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/b94f2d6d-e42b-4952-8e70-9ca156787e12"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/40cf8486-c013-4679-b0d8-0a149aa4790b"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:30",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/5a6852cb-f446-4710-974d-d89656ff8ead"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-410318-1000036576.mp4",
@@ -2579,7 +2736,6 @@
    "year": "",
    "rt": "",
    "imdb": "6.9",
-   "imdbId": "tt21357150",
    "ratingsAt": "2026-12-26T20:53:36.478Z",
    "city": "Oslo"
   },
@@ -3015,6 +3171,46 @@
      "r": "6",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/9902b5b4-2e4a-438f-bfc6-c7b223effac7"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "13:45",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/76a709b2-c901-4580-86f2-b9fbff8db04f"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "15:10",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/50f4a02a-cced-474d-8263-643f44228071"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:30",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/8cb64ef6-9cb3-4ef5-aebd-8be5cdda09ad"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:30",
+     "c": "Symra",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/2590/4eb3d626-2136-4cb1-a7c4-bc9eeef4730c"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "18:20",
+     "c": "Saga",
+     "r": "6",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/ef4f1470-b164-4f4b-83a9-4590699fad41"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000158-1000038174.mp4",
@@ -3024,7 +3220,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt38886307",
    "ratingsAt": "2026-12-26T20:53:36.538Z",
    "city": "Oslo"
   },
@@ -3770,6 +3965,46 @@
      "r": "3",
      "v": "Norsk tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/1002/082283cc-d243-4312-90c0-a7acff30df0e"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "12:30",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/f3115a6e-6c46-4e49-aa65-affd15d29cec"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "13:10",
+     "c": "Saga",
+     "r": "4",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/7dc10199-48cf-4692-af10-17bda10a6015"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "14:30",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/e434c727-d60f-4b18-8c25-8830728f1ee5"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "15:00",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/c645fb2f-2f09-477d-9a2a-f696879b546a"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:30",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/cb6d2d2c-1d93-48cf-b70b-fce03853e6e7"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-1154739-1000035826.mp4",
@@ -3779,7 +4014,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt37187878",
    "ratingsAt": "2026-12-26T20:53:36.592Z",
    "city": "Oslo"
   },
@@ -4204,6 +4438,22 @@
      "r": "5",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/2439/7eb2831a-16c0-4653-b136-19cafb6a974f"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "11:00",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/9c77ea38-65a1-4844-87fd-d3f3097420a0"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "15:00",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1002/f309888b-b004-492e-b7f7-265aee964314"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000982-1000035654.mp4",
@@ -4213,7 +4463,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt32557122",
    "ratingsAt": "2026-12-26T20:53:36.651Z",
    "city": "Oslo"
   },
@@ -4817,6 +5066,62 @@
      "r": "1",
      "v": "Norsk tekst",
      "u": "https://www.nfkino.no/screening/1001/6e00036a-a563-4b8c-9087-e4bbeec06be1"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "11:30",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/e75b8e5f-7063-4a82-b135-6cfcb6b369d2"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "14:30",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/6b2a0526-83bf-46bf-b088-8f016afe5dcf"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:10",
+     "c": "Colosseum",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/a8b00b49-d609-4efe-bf54-1af980d45ff0"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:30",
+     "c": "Saga",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/161fb5d6-00b7-460e-adac-7baeedd4586a"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "17:30",
+     "c": "Symra",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/2590/bae5f620-6db9-4865-b24c-0915a8b6bee2"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "19:45",
+     "c": "Colosseum",
+     "r": "3",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/482ccf18-5ce9-4727-9dd5-aca6a0eac404"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:40",
+     "c": "Saga",
+     "r": "1",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/a1131420-5cbc-4e59-9e92-d90795799d09"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000577-1000035201.mp4",
@@ -4826,7 +5131,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt26735127",
    "ratingsAt": "2026-12-26T20:53:36.705Z",
    "city": "Oslo"
   },
@@ -5174,6 +5478,22 @@
      "r": "6",
      "v": "Norsk tale, Norsk tekst, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/ce93d655-b680-4bf8-b20c-7fd0018a53b8"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "10:45",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/3381d7b5-1e97-40c3-85af-037d32993abf"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "16:05",
+     "c": "Saga",
+     "r": "6",
+     "v": "Norsk tale, Norsk tekst, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/89f7614f-f03b-4de1-94b3-53226c58dc9d"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-1071483-1000033195.mp4",
@@ -5183,7 +5503,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt41475646",
    "ratingsAt": "2026-12-26T20:53:36.758Z",
    "city": "Oslo"
   },
@@ -5317,7 +5636,6 @@
    "year": "",
    "rt": "50%",
    "imdb": "6.4",
-   "imdbId": "tt0109779",
    "ratingsAt": "2026-12-26T20:53:36.819Z",
    "city": "Oslo"
   },
@@ -5591,6 +5909,30 @@
      "r": "4",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/2439/b119b2a9-8522-4420-b81a-9570de4aecca"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "16:30",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/78634954-7806-4f2a-afd8-0f7c408cafd8"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:00",
+     "c": "Colosseum",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1002/914ac756-bd92-49b2-85b9-9e6afab76b23"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:15",
+     "c": "Saga",
+     "r": "2",
+     "v": "Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/8a153766-362f-4782-ab59-60798b39a4c4"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001535-1000032877.mp4",
@@ -5600,7 +5942,6 @@
    "year": "",
    "rt": "67%",
    "imdb": "7.6",
-   "imdbId": "tt32558705",
    "ratingsAt": "2026-12-26T20:53:36.877Z",
    "city": "Oslo"
   },
@@ -5633,7 +5974,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt35514120",
    "ratingsAt": "2026-12-26T20:53:36.934Z",
    "city": "Oslo"
   },
@@ -5723,6 +6063,14 @@
      "r": "5",
      "v": "Norsk tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/1001/3a98562b-6c67-43bc-8e46-1ed5ea138de1"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/60e4b7e3-ef82-4440-8267-5f2526d0cdc2"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100000896-1000030483.mp4",
@@ -5732,7 +6080,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt39453840",
    "ratingsAt": "2026-12-26T20:53:36.990Z",
    "city": "Oslo"
   },
@@ -5821,7 +6168,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt32888226",
    "ratingsAt": "2026-12-26T20:53:37.046Z",
    "city": "Oslo"
   },
@@ -5969,7 +6315,6 @@
    "year": "",
    "rt": "55%",
    "imdb": "7.2",
-   "imdbId": "tt38773219",
    "ratingsAt": "2026-12-26T20:53:37.100Z",
    "city": "Oslo"
   },
@@ -6235,6 +6580,22 @@
      "r": "5",
      "v": "Norsk tale, Barnefilm",
      "u": "https://www.nfkino.no/screening/1001/e2920c17-83eb-4793-a843-1d760b898e7f"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/979291ef-d13a-40d0-accd-cbec2919a2cb"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "15:45",
+     "c": "Saga",
+     "r": "5",
+     "v": "Norsk tale, Barnefilm",
+     "u": "https://www.nfkino.no/screening/1001/24385328-864e-492e-86ea-a9d7593a42d9"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100002810-1000035729.mp4",
@@ -6299,7 +6660,6 @@
    "year": "",
    "rt": "94%",
    "imdb": "9.0",
-   "imdbId": "tt0167260",
    "ratingsAt": "2026-12-26T20:53:37.414Z",
    "city": "Oslo"
   },
@@ -6504,7 +6864,6 @@
    "year": "",
    "rt": "",
    "imdb": "7.6",
-   "imdbId": "tt6041174",
    "ratingsAt": "2026-12-26T20:53:37.690Z",
    "city": "Oslo"
   },
@@ -6585,7 +6944,6 @@
    "year": "",
    "rt": "10%",
    "imdb": "5.5",
-   "imdbId": "tt0107107",
    "ratingsAt": "2026-12-26T20:53:37.745Z",
    "city": "Oslo"
   },
@@ -6693,7 +7051,6 @@
    "year": "",
    "rt": "93%",
    "imdb": "",
-   "imdbId": "tt15799564",
    "ratingsAt": "2026-12-26T20:53:37.800Z",
    "city": "Oslo"
   },
@@ -6759,7 +7116,6 @@
    "year": "",
    "rt": "11%",
    "imdb": "4.2",
-   "imdbId": "tt0312528",
    "ratingsAt": "2026-12-26T20:53:37.861Z",
    "city": "Oslo"
   },
@@ -6834,8 +7190,37 @@
    "year": "",
    "rt": "97%",
    "imdb": "7.9",
-   "imdbId": "tt45368240",
    "ratingsAt": "2026-12-26T20:53:37.936Z",
+   "city": "Oslo"
+  },
+  {
+   "title": "The Met Opera: SAMSON ET DALILA (Saint-Saëns)",
+   "url": "https://www.nfkino.no/film/met-opera-samson-et-dalila-saint-saens",
+   "img": "https://www.nfkino.no/sites/nfkino.no/files/styles/movie_poster/public/movie-posters/poster-100003083-1000031115.jpg?itok=Bz7L2tCN",
+   "genres": [
+    "Opera"
+   ],
+   "len": "3 timer 54 min",
+   "age": "Alle",
+   "cinemas": [
+    "Gimle"
+   ],
+   "shows": [
+    {
+     "d": "2027-01-04",
+     "t": "18:00",
+     "c": "Gimle",
+     "r": "1",
+     "v": "Opera",
+     "u": "https://www.nfkino.no/screening/2581/c7c51313-977c-44b9-bb75-a23967b0f34c"
+    }
+   ],
+   "trailer": "",
+   "trailerChecked": true,
+   "origChecked": true,
+   "orig": "The Met Opera: SAMSON ET DALILA (Saint-Saëns)",
+   "year": "",
+   "ratingsAt": "2026-12-27T00:46:58.868Z",
    "city": "Oslo"
   },
   {
@@ -6930,6 +7315,30 @@
      "r": "5",
      "v": "Eng. tale, Norsk tekst",
      "u": "https://www.nfkino.no/screening/1001/2c0ec4f9-640a-4277-a1cf-74862c4e8a9f"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "10:30",
+     "c": "Saga",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/caecfe1b-0d4d-400b-b5c9-f8d7b56ad4cf"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "18:15",
+     "c": "Saga",
+     "r": "4",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/74b09356-7825-4d00-82b0-ffe75cb0d849"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "21:00",
+     "c": "Saga",
+     "r": "5",
+     "v": "Eng. tale, Norsk tekst",
+     "u": "https://www.nfkino.no/screening/1001/e4c365d9-f1d5-47f2-920c-f02377f0f035"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100001367-1000032010.mp4",
@@ -6939,7 +7348,6 @@
    "year": "",
    "rt": "38%",
    "imdb": "",
-   "imdbId": "tt34966140",
    "ratingsAt": "2026-12-26T20:53:37.995Z",
    "city": "Oslo"
   },
@@ -6989,7 +7397,6 @@
    "year": "",
    "rt": "97%",
    "imdb": "7.0",
-   "imdbId": "tt34347792",
    "ratingsAt": "2026-12-26T20:53:38.050Z",
    "city": "Oslo"
   },
@@ -7031,7 +7438,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt32429174",
    "ratingsAt": "2026-12-26T20:53:38.106Z",
    "city": "Oslo"
   },
@@ -7097,7 +7503,6 @@
    "year": "",
    "rt": "",
    "imdb": "6.5",
-   "imdbId": "tt0011440",
    "ratingsAt": "2026-12-26T20:53:38.162Z",
    "city": "Oslo"
   },
@@ -7163,7 +7568,6 @@
    "year": "",
    "rt": "43%",
    "imdb": "6.4",
-   "imdbId": "tt32432428",
    "ratingsAt": "2026-12-26T20:53:38.220Z",
    "city": "Oslo"
   },
@@ -7220,6 +7624,22 @@
      "r": "6",
      "v": "Eng. tale, Utekstet",
      "u": "https://www.nfkino.no/screening/1001/5b8ef9c0-b336-415d-8ca0-ebaee02ea573"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "13:15",
+     "c": "Saga",
+     "r": "6",
+     "v": "Eng. tale, Utekstet",
+     "u": "https://www.nfkino.no/screening/1001/b634c118-4cc8-45a6-aaec-e64690354fb5"
+    },
+    {
+     "d": "2027-01-04",
+     "t": "20:50",
+     "c": "Saga",
+     "r": "6",
+     "v": "Eng. tale, Utekstet",
+     "u": "https://www.nfkino.no/screening/1001/7c01f0b6-0248-44d4-aa59-970ea6de9451"
     }
    ],
    "trailer": "https://www.nfkino.no/sites/nfkino.no/files/movie-trailers/video-100003305-1000034517.mp4",
@@ -7229,7 +7649,6 @@
    "year": "",
    "rt": "87%",
    "imdb": "7.0",
-   "imdbId": "tt34206385",
    "ratingsAt": "2026-12-26T20:53:38.273Z",
    "city": "Oslo"
   },
@@ -7284,7 +7703,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt22148456",
    "ratingsAt": "2026-12-26T20:53:38.326Z",
    "city": "Oslo"
   },
@@ -7442,7 +7860,6 @@
    "year": "",
    "rt": "",
    "imdb": "",
-   "imdbId": "tt37539458",
    "ratingsAt": "2026-12-26T20:53:39.035Z",
    "city": "Oslo"
   },
@@ -8802,7 +9219,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Barnas nyttårskonsert 2027 - med Kristiansand Symfoniorkester",
+   "title": "Barnas nyttårskonsert 2027",
    "venue": "Kilden",
    "url": "https://kilden.com/program/45963-barnas-nyttarskonsert-2027/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F45963%2Fsquare.webp?version=ZzKE4ZbmWPCl5QudfTgRUA==",
@@ -9022,7 +9439,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "1001 natt og Tsjajkovskijs fiolinkonsert - med Kristiansand Symfoniorkester",
+   "title": "1001 natt og Tsjajkovskijs fiolinkonsert",
    "venue": "Kilden",
    "url": "https://kilden.com/program/45974-1001-natt-og-tsjajkovskijs-fiolinkonsert/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F45974%2Fsquare.webp?version=loqXogN1Vsdbzzu6204w7g==",
@@ -9470,7 +9887,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Barokkens storverk – Bachs messe i h‑moll - med Kristiansand Symfoniorkester",
+   "title": "Barokkens storverk – Bachs messe i h‑moll",
    "venue": "Kilden",
    "url": "https://kilden.com/program/45980-barokkens-storverk-bachs-messe-i-h-moll/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F45980%2Fsquare.webp?version=u4AXEvnJOtFqEn6D/S3eew==",
@@ -10300,7 +10717,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Kurt Nilsen",
+   "title": "Kurt Nilsen - 2027",
    "venue": "Kilden",
    "url": "https://kilden.com/program/52685-kurt-nilsen/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F52685%2Fsquare.webp?version=07mBELGpPRODLX64Ts/JWg==",
@@ -10315,7 +10732,7 @@
    "city": "Kristiansand"
   },
   {
-   "title": "Sissels jul",
+   "title": "Sissels jul - 2027",
    "venue": "Kilden",
    "url": "https://kilden.com/program/52598-sissels-jul/",
    "img": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2FVRGxPdlyrQnBe9dD6DxX%2Fproductions%2F52598%2Fsquare.webp?version=8P5kLgCrae8dlZv+g26e/Q==",
@@ -11299,11 +11716,6 @@
  },
  "sun": [
   {
-   "date": "2026-12-25",
-   "rise": "2026-12-25T09:19+01:00",
-   "set": "2026-12-25T15:14+01:00"
-  },
-  {
    "date": "2026-12-26",
    "rise": "2026-12-26T09:19+01:00",
    "set": "2026-12-26T15:15+01:00"
@@ -11317,6 +11729,11 @@
    "date": "2026-12-28",
    "rise": "2026-12-28T09:19+01:00",
    "set": "2026-12-28T15:17+01:00"
+  },
+  {
+   "date": "2026-12-29",
+   "rise": "2026-12-29T09:19+01:00",
+   "set": "2026-12-29T15:18+01:00"
   }
  ],
  "latter": [
@@ -11544,15 +11961,15 @@
  "waste": [
   {
    "type": "Restavfall",
-   "next": "2026-12-28",
+   "next": "2026-12-27",
    "freq": "3 ganger i uken",
-   "estimated": false
+   "estimated": true
   },
   {
    "type": "Papir",
    "next": "2026-12-28",
    "freq": "hver uke",
-   "estimated": false
+   "estimated": true
   }
  ],
  "slm": [
@@ -12205,7 +12622,7 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": null,
-  "time": "2026-12-26T20:41:00.000Z"
+  "time": "2026-12-27T00:41:00.000Z"
  },
  "loppis": [
   {
@@ -12556,7 +12973,7 @@
    "venue": "Den Nationale Scene, Fana kulturhus",
    "url": "https://dns.no/forestillinger/legenden-om-narnia-loven-heksa-og-klesskapet/",
    "img": "https://dns.no/wp-content/uploads/2026-dnsno-Narnia.jpg.webp",
-   "from": "2026-12-26",
+   "from": "2026-12-28",
    "to": null,
    "about": "Spilles til og med 13. jan",
    "hint": "Fana kulturhus Spilles til og med 13. jan",
@@ -12611,7 +13028,7 @@
    "venue": "Den Nationale Scene, Marinehagen",
    "url": "https://dns.no/forestillinger/1349-det-kom-et-skip-til-bjorgvin/",
    "img": "https://dns.no/wp-content/uploads/1349-dns.no_.png.webp",
-   "from": "2026-12-26",
+   "from": "2026-12-28",
    "to": null,
    "about": "Utsolgt",
    "hint": "Marinehagen Utsolgt",
@@ -16037,18 +16454,6 @@
   }
  ],
  "k_blaa": [
-  {
-   "title": "Gundelach (DJ)",
-   "venue": "Blå",
-   "url": "https://www.ticketmaster.no/event/gundelach-dj-set-billetter/942084255",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_w7giTGU-9J?tr=w-600",
-   "times": [
-    "2026-12-26T23:00"
-   ],
-   "hint": "house techno electronic",
-   "about": "Gundelach er kjent for sin evne til å blande tilsynelatende motstridende musikalske stiler til noe bemerkelsesverdig. Ved å skape en flytende overgang mellom klubbmusikk, ambient musikk og country, tilfører han en rikdom",
-   "city": "Oslo"
-  },
   {
    "title": "Frank Znort Quartet",
    "venue": "Blå",
@@ -20342,7 +20747,7 @@
   },
   "https://cosmopolite.no/program/belleville/2027/mai/josefine-visescene-daniela-reyes": {
    "p": [],
-   "at": 1797718159227
+   "at": 1798332559771
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46238/": {
    "p": [],
@@ -20408,7 +20813,7 @@
   },
   "https://cosmopolite.no/program/cosmopolite/2027/september/mari-froes": {
    "p": [],
-   "at": 1797718159227
+   "at": 1798332559771
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52146/": {
    "p": [],
