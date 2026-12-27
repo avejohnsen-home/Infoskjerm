@@ -1,74 +1,22 @@
 {
- "updated": "2026-12-27T00:46:51.268Z",
- "errors": [],
+ "updated": "2026-12-27T07:13:41.865Z",
+ "errors": [
+  "slm: fant ingen oppføringer"
+ ],
  "weather": {
   "now": {
    "date": "2026-12-27",
-   "h": 1,
-   "temp": 8,
-   "wind": 6,
-   "sym": "heavyrain",
-   "rain": 1.7,
+   "h": 7,
+   "temp": 6,
+   "wind": 2,
+   "sym": "cloudy",
+   "rain": 0,
    "span": 1
   },
   "days": [
    {
     "date": "2026-12-27",
     "hours": [
-     {
-      "date": "2026-12-27",
-      "h": 1,
-      "temp": 8,
-      "wind": 6,
-      "sym": "heavyrain",
-      "rain": 1.7,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 2,
-      "temp": 8,
-      "wind": 7,
-      "sym": "heavyrain",
-      "rain": 2.4,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 3,
-      "temp": 8,
-      "wind": 5,
-      "sym": "heavyrain",
-      "rain": 1.4,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 4,
-      "temp": 7,
-      "wind": 1,
-      "sym": "lightrain",
-      "rain": 0.3,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 5,
-      "temp": 7,
-      "wind": 2,
-      "sym": "lightrain",
-      "rain": 0.1,
-      "span": 1
-     },
-     {
-      "date": "2026-12-27",
-      "h": 6,
-      "temp": 7,
-      "wind": 2,
-      "sym": "cloudy",
-      "rain": 0,
-      "span": 1
-     },
      {
       "date": "2026-12-27",
       "h": 7,
@@ -92,16 +40,16 @@
       "h": 9,
       "temp": 5,
       "wind": 2,
-      "sym": "fair_day",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-27",
       "h": 10,
-      "temp": 4,
+      "temp": 5,
       "wind": 2,
-      "sym": "clearsky_day",
+      "sym": "fair_day",
       "rain": 0,
       "span": 1
      },
@@ -128,7 +76,7 @@
       "h": 13,
       "temp": 4,
       "wind": 2,
-      "sym": "partlycloudy_day",
+      "sym": "clearsky_day",
       "rain": 0,
       "span": 1
      },
@@ -153,9 +101,9 @@
      {
       "date": "2026-12-27",
       "h": 16,
-      "temp": 3,
+      "temp": 2,
       "wind": 2,
-      "sym": "fair_night",
+      "sym": "clearsky_night",
       "rain": 0,
       "span": 1
      },
@@ -200,7 +148,7 @@
       "h": 21,
       "temp": 3,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -209,7 +157,7 @@
       "h": 22,
       "temp": 3,
       "wind": 2,
-      "sym": "partlycloudy_night",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
@@ -217,16 +165,16 @@
       "date": "2026-12-27",
       "h": 23,
       "temp": 3,
-      "wind": 1,
-      "sym": "cloudy",
+      "wind": 2,
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      }
     ],
-    "max": 8,
+    "max": 6,
     "min": 2,
-    "rain": 5.9,
-    "sym": "partlycloudy_day"
+    "rain": 0,
+    "sym": "clearsky_day"
    },
    {
     "date": "2026-12-28",
@@ -235,7 +183,7 @@
       "date": "2026-12-28",
       "h": 0,
       "temp": 3,
-      "wind": 2,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -246,7 +194,7 @@
       "temp": 3,
       "wind": 1,
       "sym": "lightrain",
-      "rain": 0.2,
+      "rain": 0.3,
       "span": 1
      },
      {
@@ -255,7 +203,7 @@
       "temp": 3,
       "wind": 1,
       "sym": "lightrain",
-      "rain": 0.2,
+      "rain": 0.4,
       "span": 1
      },
      {
@@ -263,23 +211,23 @@
       "h": 3,
       "temp": 3,
       "wind": 2,
+      "sym": "rain",
+      "rain": 0.4,
+      "span": 1
+     },
+     {
+      "date": "2026-12-28",
+      "h": 4,
+      "temp": 4,
+      "wind": 1,
       "sym": "lightrain",
       "rain": 0.2,
       "span": 1
      },
      {
       "date": "2026-12-28",
-      "h": 4,
-      "temp": 3,
-      "wind": 1,
-      "sym": "lightrain",
-      "rain": 0.3,
-      "span": 1
-     },
-     {
-      "date": "2026-12-28",
       "h": 5,
-      "temp": 3,
+      "temp": 4,
       "wind": 1,
       "sym": "cloudy",
       "rain": 0,
@@ -289,7 +237,7 @@
       "date": "2026-12-28",
       "h": 6,
       "temp": 4,
-      "wind": 1,
+      "wind": 2,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -316,8 +264,8 @@
       "date": "2026-12-28",
       "h": 9,
       "temp": 3,
-      "wind": 1,
-      "sym": "cloudy",
+      "wind": 2,
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
@@ -325,8 +273,8 @@
       "date": "2026-12-28",
       "h": 10,
       "temp": 3,
-      "wind": 1,
-      "sym": "cloudy",
+      "wind": 2,
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
@@ -335,7 +283,7 @@
       "h": 11,
       "temp": 3,
       "wind": 1,
-      "sym": "cloudy",
+      "sym": "partlycloudy_day",
       "rain": 0,
       "span": 1
      },
@@ -353,15 +301,15 @@
       "h": 13,
       "temp": 3,
       "wind": 1,
-      "sym": "partlycloudy_day",
+      "sym": "cloudy",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 14,
-      "temp": 4,
-      "wind": 2,
+      "temp": 3,
+      "wind": 1,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -371,7 +319,7 @@
       "h": 15,
       "temp": 3,
       "wind": 1,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
@@ -380,15 +328,15 @@
       "h": 16,
       "temp": 3,
       "wind": 1,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-28",
       "h": 17,
-      "temp": 3,
-      "wind": 1,
+      "temp": 4,
+      "wind": 2,
       "sym": "cloudy",
       "rain": 0,
       "span": 1
@@ -398,7 +346,7 @@
       "h": 18,
       "temp": 4,
       "wind": 2,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
@@ -414,7 +362,7 @@
      {
       "date": "2026-12-28",
       "h": 20,
-      "temp": 3,
+      "temp": 4,
       "wind": 2,
       "sym": "cloudy",
       "rain": 0,
@@ -423,9 +371,9 @@
      {
       "date": "2026-12-28",
       "h": 21,
-      "temp": 3,
+      "temp": 4,
       "wind": 3,
-      "sym": "cloudy",
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
@@ -441,17 +389,17 @@
      {
       "date": "2026-12-28",
       "h": 23,
-      "temp": 2,
-      "wind": 3,
+      "temp": 3,
+      "wind": 2,
       "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      }
     ],
     "max": 4,
-    "min": 2,
-    "rain": 0.9,
-    "sym": "partlycloudy_day"
+    "min": 3,
+    "rain": 1.3,
+    "sym": "cloudy"
    },
    {
     "date": "2026-12-29",
@@ -459,7 +407,7 @@
      {
       "date": "2026-12-29",
       "h": 0,
-      "temp": 2,
+      "temp": 3,
       "wind": 3,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -470,7 +418,7 @@
       "h": 1,
       "temp": 2,
       "wind": 3,
-      "sym": "partlycloudy_night",
+      "sym": "fair_night",
       "rain": 0,
       "span": 1
      },
@@ -496,15 +444,15 @@
       "date": "2026-12-29",
       "h": 4,
       "temp": 2,
-      "wind": 2,
-      "sym": "cloudy",
+      "wind": 3,
+      "sym": "partlycloudy_night",
       "rain": 0,
       "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 5,
-      "temp": 1,
+      "temp": 2,
       "wind": 2,
       "sym": "partlycloudy_night",
       "rain": 0,
@@ -522,17 +470,62 @@
      {
       "date": "2026-12-29",
       "h": 7,
-      "temp": 1,
-      "wind": 1,
-      "sym": "partlycloudy_day",
+      "temp": 2,
+      "wind": 2,
+      "sym": "partlycloudy_night",
       "rain": 0,
-      "span": 6
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 8,
+      "temp": 1,
+      "wind": 2,
+      "sym": "clearsky_night",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 9,
+      "temp": 1,
+      "wind": 2,
+      "sym": "clearsky_day",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 10,
+      "temp": 1,
+      "wind": 2,
+      "sym": "clearsky_day",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 11,
+      "temp": 1,
+      "wind": 2,
+      "sym": "clearsky_day",
+      "rain": 0,
+      "span": 1
+     },
+     {
+      "date": "2026-12-29",
+      "h": 12,
+      "temp": 2,
+      "wind": 1,
+      "sym": "clearsky_day",
+      "rain": 0,
+      "span": 1
      },
      {
       "date": "2026-12-29",
       "h": 13,
       "temp": 3,
-      "wind": 2,
+      "wind": 1,
       "sym": "partlycloudy_day",
       "rain": 0,
       "span": 6
@@ -1571,7 +1564,7 @@
      "t": "17:30",
      "c": "Vika",
      "r": "1",
-     "v": "Eng. tale, Norsk tekst, Kinoklubb, Event, Panelsamtale",
+     "v": "Eng. tale, Norsk tekst, Panelsamtale, Kinoklubb, Event",
      "u": "https://www.nfkino.no/screening/2612/781000e4-f3b2-4129-b940-708382ad7ee7"
     },
     {
@@ -11371,81 +11364,9 @@
   "place": "Grünerløkka Rode 5",
   "hours": [
    {
-    "date": "2026-12-26",
-    "h": 19,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 20,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 21,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 22,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-26",
-    "h": 23,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 0,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 1,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 2,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 3,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 4,
-    "aqi": 1.6,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 5,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
-    "date": "2026-12-27",
-    "h": 6,
-    "aqi": 1.5,
-    "main": "ozon"
-   },
-   {
     "date": "2026-12-27",
     "h": 7,
-    "aqi": 1.5,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
@@ -11469,13 +11390,13 @@
    {
     "date": "2026-12-27",
     "h": 11,
-    "aqi": 1.4,
-    "main": "NO₂ (eksos)"
+    "aqi": 1.5,
+    "main": "ozon"
    },
    {
     "date": "2026-12-27",
     "h": 12,
-    "aqi": 1.4,
+    "aqi": 1.5,
     "main": "ozon"
    },
    {
@@ -11493,13 +11414,13 @@
    {
     "date": "2026-12-27",
     "h": 15,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
     "date": "2026-12-27",
     "h": 16,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
@@ -11511,13 +11432,13 @@
    {
     "date": "2026-12-27",
     "h": 18,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
     "date": "2026-12-27",
     "h": 19,
-    "aqi": 1.5,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
@@ -11553,19 +11474,19 @@
    {
     "date": "2026-12-28",
     "h": 1,
-    "aqi": 1.5,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
     "date": "2026-12-28",
     "h": 2,
-    "aqi": 1.5,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
     "date": "2026-12-28",
     "h": 3,
-    "aqi": 1.5,
+    "aqi": 1.7,
     "main": "ozon"
    },
    {
@@ -11583,7 +11504,7 @@
    {
     "date": "2026-12-28",
     "h": 6,
-    "aqi": 1.7,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
@@ -11607,14 +11528,14 @@
    {
     "date": "2026-12-28",
     "h": 10,
-    "aqi": 1.5,
+    "aqi": 1.3,
     "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-28",
     "h": 11,
-    "aqi": 1.5,
-    "main": "NO₂ (eksos)"
+    "aqi": 1.3,
+    "main": "ozon"
    },
    {
     "date": "2026-12-28",
@@ -11638,7 +11559,7 @@
     "date": "2026-12-28",
     "h": 15,
     "aqi": 1.4,
-    "main": "ozon"
+    "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-28",
@@ -11649,14 +11570,14 @@
    {
     "date": "2026-12-28",
     "h": 17,
-    "aqi": 1.4,
-    "main": "ozon"
+    "aqi": 1.5,
+    "main": "NO₂ (eksos)"
    },
    {
     "date": "2026-12-28",
     "h": 18,
-    "aqi": 1.5,
-    "main": "NO₂ (eksos)"
+    "aqi": 1.4,
+    "main": "ozon"
    },
    {
     "date": "2026-12-28",
@@ -11667,13 +11588,13 @@
    {
     "date": "2026-12-28",
     "h": 20,
-    "aqi": 1.6,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
     "date": "2026-12-28",
     "h": 21,
-    "aqi": 1.7,
+    "aqi": 1.6,
     "main": "ozon"
    },
    {
@@ -11685,31 +11606,97 @@
    {
     "date": "2026-12-28",
     "h": 23,
-    "aqi": 1.8,
+    "aqi": 1.7,
     "main": "ozon"
    },
    {
     "date": "2026-12-29",
     "h": 0,
-    "aqi": 1.8,
+    "aqi": 1.7,
     "main": "ozon"
    },
    {
     "date": "2026-12-29",
     "h": 1,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 2,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 3,
     "aqi": 1.8,
     "main": "ozon"
    },
    {
-    "date": "2026-12-27",
-    "h": 0,
+    "date": "2026-12-29",
+    "h": 4,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 5,
+    "aqi": 1.7,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 6,
     "aqi": 1.6,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 7,
+    "aqi": 1.5,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 8,
+    "aqi": 1.4,
+    "main": "NO₂ (eksos)"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 9,
+    "aqi": 1.4,
+    "main": "NO₂ (eksos)"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 10,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 11,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 12,
+    "aqi": 1.4,
+    "main": "ozon"
+   },
+   {
+    "date": "2026-12-29",
+    "h": 13,
+    "aqi": 1.4,
     "main": "ozon"
    },
    {
     "date": "2026-12-28",
     "h": 0,
-    "aqi": 1.8,
+    "aqi": 1.7,
     "main": "ozon"
    }
   ]
@@ -12622,7 +12609,7 @@
  "snow": {
   "station": "Tryvannshøgda",
   "cm": null,
-  "time": "2026-12-27T00:41:00.000Z"
+  "time": "2026-12-27T06:41:00.000Z"
  },
  "loppis": [
   {
@@ -20306,7 +20293,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46226/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://www.nationaltheatret.no/forestillinger/majestetsfornaermelse": {
    "p": [],
@@ -20314,7 +20301,7 @@
   },
   "https://cosmopolite.no/program/cosmopolite/2027/februar/candura": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52931/": {
    "p": [],
@@ -20322,7 +20309,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/51319/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/mars/fergus-mccreadie": {
    "p": [],
@@ -20334,15 +20321,15 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/49435/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46367/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46282/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://latter.no/forestillinger/verdens-verste-menneske": {
    "p": [
@@ -20355,19 +20342,19 @@
   },
   "https://cosmopolite.no/program/cosmopolite/2027/mars/madison-mcferrin": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/mars/breath": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/49723/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/mars/paul-cornish-trio": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52930/": {
    "p": [],
@@ -20375,15 +20362,15 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46783/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/49747/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/49625/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://neuf.no/arrangementer/michael-starring-ben": {
    "p": [
@@ -20392,7 +20379,7 @@
      "kr": 645
     }
    ],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://neuf.no/arrangementer/viljeskallen-med-thor-gotaas-og-petter-northug": {
    "p": [
@@ -20409,11 +20396,11 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/47732/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/49772/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/mars/jembaa-groove": {
    "p": [],
@@ -20438,7 +20425,7 @@
      "kr": 540
     }
    ],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/mars/josefine-visescene-elias-akselsen-og-stian-carstensen": {
    "p": [],
@@ -20446,7 +20433,7 @@
   },
   "https://www.nationaltheatret.no/forestillinger/gjengangere": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/mars/orchestra-baobab": {
    "p": [],
@@ -20454,7 +20441,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46227/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/mars/josefine-visescene-tuva-bergenheim-band": {
    "p": [],
@@ -20462,7 +20449,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46228/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/april/trina-new-room-album-release": {
    "p": [],
@@ -20470,7 +20457,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46229/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/april/mariam-amadou-mariam": {
    "p": [],
@@ -20482,11 +20469,11 @@
   },
   "https://christianiateaterscene.no/sagenogelvestad": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46698/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/april/josefine-visescene-vildebjonns-selskap-wold-wiggen": {
    "p": [],
@@ -20494,19 +20481,19 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/49437/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46230/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46283/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://www.nationaltheatret.no/forestillinger/fugler": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/april/taylor-eigsti-quartet": {
    "p": [],
@@ -20514,11 +20501,11 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46232/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://christianiateaterscene.no/dramatisk": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/april/justin-adams-mauro-durante": {
    "p": [],
@@ -20526,7 +20513,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46592/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/52928/": {
    "p": [],
@@ -20534,7 +20521,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/51755/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://neuf.no/arrangementer/mat-kropp-helse-og-sann-med-marit-kolby-trond-viggo": {
    "p": [
@@ -20543,11 +20530,11 @@
      "kr": 560
     }
    ],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://christianiateaterscene.no/greatplacetowork": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://latter.no/forestillinger/glows-in-the-dark": {
    "p": [
@@ -20564,7 +20551,7 @@
   },
   "https://christianiateaterscene.no/isabelskolmen": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/cosmopolite/2027/april/king-king": {
    "p": [],
@@ -20580,15 +20567,15 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/45360/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/48690/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/48632/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/april/josefine-visescene-qvamplassen": {
    "p": [],
@@ -20596,7 +20583,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46586/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://neuf.no/arrangementer/folkeeventyrene-the-musical": {
    "p": [
@@ -20605,7 +20592,7 @@
      "kr": 350
     }
    ],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/april/arsen-petrosyan-trio": {
    "p": [],
@@ -20613,7 +20600,7 @@
   },
   "https://billetter.okh.no/nb/buyingflow/tickets/46233/": {
    "p": [],
-   "at": 1797747647570
+   "at": 1798355735633
   },
   "https://cosmopolite.no/program/belleville/2027/april/silver-lining-bygones-releasekonsert": {
    "p": [],
